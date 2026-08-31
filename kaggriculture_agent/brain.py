@@ -6,6 +6,8 @@ from . import planner
 from .constants import ANIMALS, CROPS, MARKET_PARAMS, PRODUCTS, hire_cost, market_price
 
 # reserve price as a fraction of base, per product; premium goods hold firmer
+# v2: wheat lowered 0.68→0.55 to sell into meta-driven feed demand (price stays
+# high when they buy), fertilizer 0.62→0.55 to monetize the 14-animal stream
 RESERVE_FRAC = {
     "MELON": 0.72,
     "STRAWBERRY": 0.75,
@@ -14,8 +16,8 @@ RESERVE_FRAC = {
     "EGG": 0.60,
     "TOMATO": 0.65,
     "CARROT": 0.70,
-    "WHEAT": 0.68,
-    "FERTILIZER": 0.62,
+    "WHEAT": 0.55,
+    "FERTILIZER": 0.55,
 }
 
 LIQUIDATION_START = 576  # step at which reserves begin decaying (day 24)
@@ -38,23 +40,14 @@ def _plan_sells(ctx):
     n_animals = len(ctx["animals_owned"])
     step = ctx["step"]
     liq = _liquidation_frac(step)
+    # front-run town drain: town consumes at step%4==0 and %24==0, pushing
+    # price up afterwards. Sell more aggressively in the two steps right after
+    # a drain when the quote is best.
+    if step % 4 in (1, 2):
+        liq *= 0.95
 
-    # keep fertilizer for upcoming fertilize tasks (melon/wheat windows + ongoing crops)
+    # keep fertilizer for upcoming fertilize tasks (currently disabled, reserve 0)
     fert_reserve = 0
-    if liq > 0.2:
-        # count fertilize-eligible plants today
-        try:
-            from .ops import _needs_fertilizer
-
-            fert_reserve = sum(
-                1
-                for row in ctx["tiles"]
-                for t in row
-                if isinstance(t, dict) and t.get("kind") == "PLANT" and _needs_fertilizer(t, ctx["day"])
-            )
-            fert_reserve = min(fert_reserve + 2, 8)
-        except Exception:
-            fert_reserve = 3
 
     candidates = []
     for item in ("MELON", "WOOL", "MILK", "STRAWBERRY", "FERTILIZER", "TOMATO", "CARROT", "EGG"):

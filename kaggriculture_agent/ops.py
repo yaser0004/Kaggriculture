@@ -60,10 +60,6 @@ def _fert_carried(private, idx):
 
 
 def _needs_fertilizer(tile, day):
-    # Disabled for v1: fertilizer use on ongoing crops is theoretically
-    # profitable (+$380/tile strawberry, +$140 tomato) but in practice our
-    # labour-constrained fleet loses more harvests/waters than it gains. Keep
-    # fertilizer as a pure cash crop until labour headroom is proven.
     return False
 
 
@@ -191,7 +187,7 @@ def route(ctx):
         "water": 2,
         "build": 3,
         "harvest": 4,
-        "fertilize": 4,
+        "fertilize": 6,
         "plant": 5,
         "care": 6,
         "fert": 7,
