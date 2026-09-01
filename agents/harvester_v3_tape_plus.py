@@ -19,12 +19,14 @@ import os
 
 def _load_trace():
     candidates = [
+        "/kaggle_simulations/agent/closer_cleo.py",
         "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/ai/research/refagents/closer_cleo.py",
         os.path.join(os.getcwd(), "ai/research/refagents/closer_cleo.py"),
         os.path.join(os.getcwd(), "../ai/research/refagents/closer_cleo.py"),
         "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/source/closer_cleo.py",
         os.path.join(os.getcwd(), "source/closer_cleo.py"),
         "closer_cleo.py",
+        os.path.join(os.getcwd(), "closer_cleo.py"),
     ]
     # __file__ may not be defined when exec'd by kaggle_environments
     try:
