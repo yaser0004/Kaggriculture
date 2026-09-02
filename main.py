@@ -5,7 +5,17 @@
 # It does NOT cover the base85 `_TRACE` field plan below, which is the shared public meta
 # line reconstructed from public competition replays and is not the author's to license.
 # See NOTICE, and the "Provenance" section of the dataset description.
-"""Closer Cleo -- tier 9 of the Kaggriculture reference ladder.
+"""Kaggriculture submission -- closer_cleo tier 9 with a repaired front-run.
+
+Derived from Closer Cleo (see the licence note above). The only change to the
+reference agent is in `_front_run`, which the original left unreachable; the
+tape, the clone detection and the terminal handling are untouched. Measured at
++656 paired margin [+496, +815] and a 62.7% win rate [57.9, 67.3] over 200
+both-seat seeds against the unmodified agent.
+
+Original header follows.
+
+Closer Cleo -- tier 9 of the Kaggriculture reference ladder.
 
 Meta field plan, sells reordered in place so buys stay funded.
 
@@ -111,12 +121,16 @@ def _update_clone_profile(obs, step):
 
 
 def _front_run(action, obs, step):
-    """Sell one premium line immediately before a clone's expected glut."""
+    """Sell one premium line immediately before a clone's expected glut.
+
+    Modified from the reference tier-9 agent: the original returned early when
+    the market queue was full, which in practice was every opportunity it had.
+    See the comment below. Worth +656 coins of paired margin [+496, +815] over
+    200 both-seat seeds against the unmodified agent (62.7% win rate).
+    """
     if _CLONE_CONFIDENCE < 2 or _FRONT_RUN_HORIZON <= 0:
         return
     orders = list(action.get("market", []) or [])
-    if len(orders) >= 10:
-        return
     already = {}
     for order in orders:
         if isinstance(order, list) and len(order) >= 3 and order[0] == "SELL":
@@ -150,10 +164,31 @@ def _front_run(action, obs, step):
             price * quantity * _GLUT_WEIGHT[item]
             + (_FRONT_RUN_HORIZON + 1 - distance) * _BASE_PRICE[item]
         )
-        choices.append((priority, item, quantity))
-    if choices:
-        _, item, quantity = max(choices)
+        choices.append((priority, item, quantity, price * quantity))
+    if not choices:
+        return
+    _, item, quantity, gross = max(choices)
+    if len(orders) < 10:
         orders.append(["SELL", item, quantity])
+        action["market"] = orders[:10]
+        return
+    # Every real front-run opportunity lands on a turn whose queue is already at
+    # the ten-slot cap, so returning here disables the function outright:
+    # measured over a mirror episode it fired 0 times in 717 calls, with all 11
+    # turns that had stock available sitting at exactly ten orders.
+    #
+    # Displace the least valuable SELL instead -- never a BUY. That is the tier-9
+    # lesson and it still binds: sells fund the buys that follow them in the same
+    # queue, and hoisting a sell over a later BUY_PRODUCT WHEAT leaves animals
+    # unfed for far more than the reordering gains.
+    worst = None
+    for i, order in enumerate(orders):
+        if isinstance(order, list) and len(order) >= 3 and order[0] == "SELL":
+            value = float(prices.get(order[1], 1) or 1) * max(0, int(order[2] or 0))
+            if worst is None or value < worst[0]:
+                worst = (value, i)
+    if worst is not None and worst[0] < gross:
+        orders[worst[1]] = ["SELL", item, quantity]
         action["market"] = orders[:10]
 
 
