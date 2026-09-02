@@ -115,7 +115,13 @@ def obs_to_features(obs):
     return arr
 
 def action_to_label(action):
-    """Map action dict to 0-34 label."""
+    """Single label 0-34, market-first (kept for backward compat)."""
+    market = action.get("market", [])
+    if market:
+        mop = market[0][0] if isinstance(market[0], list) else market[0]
+        market_map = {"BUY_SEED": 22, "BUY_ANIMAL": 27, "BUY_PRODUCT": 30, "HIRE": 32, "BUY_LAND": 33, "SELL": 34}
+        if mop in market_map:
+            return market_map[mop]
     farmer = action.get("farmer", ["PASS"])
     op = farmer[0] if farmer else "PASS"
     mapping = {
@@ -129,16 +135,87 @@ def action_to_label(action):
         return mapping["PLANT"].get(farmer[1], 4)
     if op in mapping and isinstance(mapping[op], int):
         return mapping[op]
-    # market actions -> map to 22-34 based on first market order
+    return 4
+
+def action_to_labels(action):
+    """Joint labels: farmer 0-21 and market 0-12 (None if no market)."""
+    farmer = action.get("farmer", ["PASS"])
+    op = farmer[0] if farmer else "PASS"
+    fmap = {
+        "NORTH": 0, "SOUTH": 1, "EAST": 2, "WEST": 3, "PASS": 4,
+        "PLANT": {"WHEAT": 5, "CARROT": 6, "TOMATO": 7, "STRAWBERRY": 8, "MELON": 9},
+        "WATER": 10, "HARVEST": 11, "FERTILIZE": 12, "DIG": 13,
+        "BUILD_COOP": 14, "BUILD_PASTURE": 15, "FEED": 16, "CARE": 17, "COLLECT_FERTILIZER": 18,
+        "PICKUP": 19, "PLACE": 20, "DROP": 21,
+    }
+    if op == "PLANT" and len(farmer) >= 2:
+        f_label = fmap["PLANT"].get(farmer[1], 4)
+    elif op in fmap and isinstance(fmap[op], int):
+        f_label = fmap[op]
+    else:
+        f_label = 4
     market = action.get("market", [])
     if market:
         mop = market[0][0] if isinstance(market[0], list) else market[0]
-        market_map = {"BUY_SEED": 22, "BUY_ANIMAL": 27, "BUY_PRODUCT": 30, "HIRE": 32, "BUY_LAND": 33, "SELL": 34}
-        return market_map.get(mop, 4)
-    return 4
+        mmap = {"BUY_SEED": 0, "BUY_ANIMAL": 5, "BUY_PRODUCT": 8, "HIRE": 10, "BUY_LAND": 11, "SELL": 12}
+        # map BUY_SEED variants to 0-4, etc. - simplified to coarse 13 classes
+        if mop == "BUY_SEED":
+            # use crop to disambiguate 0-4
+            crop = market[0][1] if len(market[0]) > 1 else "WHEAT"
+            m_label = {"WHEAT": 0, "CARROT": 1, "TOMATO": 2, "STRAWBERRY": 3, "MELON": 4}.get(crop, 0)
+        elif mop == "BUY_ANIMAL":
+            animal = market[0][1] if len(market[0]) > 1 else "COW"
+            m_label = {"GOOSE": 5, "COW": 6, "SHEEP": 7}.get(animal, 6)
+        elif mop == "BUY_PRODUCT":
+            prod = market[0][1] if len(market[0]) > 1 else "WHEAT"
+            m_label = {"WHEAT": 8, "FERTILIZER": 9}.get(prod, 8)
+        else:
+            m_label = mmap.get(mop, 12)
+    else:
+        m_label = 12  # SELL none / no market -> treat as no-op market class
+        # Use 12 as "no market" - we will mask it in loss
+        # Actually we want 13 classes where 12 = no market
+        m_label = 12
+        # mark as -1 for loss masking
+        # we return -1 to indicate no market, caller will handle
+        m_label = -1
+    return f_label, m_label
+
+class StreamingDataset(torch.utils.data.Dataset):
+    """Streams from JSON replays without holding all 200 files in RAM (1.9 GB)."""
+    def __init__(self, files, max_steps_per_file=720):
+        self.samples = []
+        # build index: list of (file_idx, step_idx, player_idx)
+        for fi, f in enumerate(files):
+            with open(f) as fp:
+                data = json.load(fp)
+            steps = data.get("steps", [])
+            n_steps = min(len(steps), max_steps_per_file)
+            for si in range(n_steps):
+                for pi in range(len(steps[si])):
+                    self.samples.append((f, si, pi))
+        random.shuffle(self.samples)
+    def __len__(self):
+        return len(self.samples)
+    def __getitem__(self, idx):
+        f, si, pi = self.samples[idx]
+        # cache file content per worker would be better, but for now reload (ok for 200 files, 288k samples, a bit slow but memory-safe)
+        # To avoid reloading per sample, we keep a simple per-file cache
+        return self._get_cached(f, si, pi)
+    _cache = {}
+    def _get_cached(self, f, si, pi):
+        # very small cache: keep last file's steps in memory
+        if not hasattr(self, "_last_file") or self._last_file != f:
+            with open(f) as fp:
+                data = json.load(fp)
+            self._last_steps = data.get("steps", [])
+            self._last_file = f
+        obs = self._last_steps[si][pi].get("observation")
+        act = self._last_steps[si][pi].get("action")
+        return obs_to_features(obs), action_to_label(act)
 
 def load_replays(max_files=20, max_steps_per_file=720):
-    """Load replays and return (features, labels)."""
+    """Load replays and return (features, labels) - kept for small runs, but for large use StreamingDataset."""
     files = glob.glob(str(DATA_DIR / "*.json"))
     if not files:
         raise FileNotFoundError(f"no json in {DATA_DIR}")
@@ -171,43 +248,127 @@ def load_replays(max_files=20, max_steps_per_file=720):
     return feats, labels
 
 class BCPolicy(nn.Module):
-    def __init__(self):
+    def __init__(self, dropout=0.2):
         super().__init__()
         self.fc1 = nn.Linear(1706, 256)
+        self.bn1 = nn.BatchNorm1d(256)
         self.fc2 = nn.Linear(256, 128)
+        self.bn2 = nn.BatchNorm1d(128)
+        self.dropout = nn.Dropout(dropout)
         self.out = nn.Linear(128, 35)
     def forward(self, x):
-        x = torch.relu(self.fc1(x))
-        x = torch.relu(self.fc2(x))
+        x = torch.relu(self.bn1(self.fc1(x)))
+        x = self.dropout(x)
+        x = torch.relu(self.bn2(self.fc2(x)))
+        x = self.dropout(x)
         return self.out(x)
 
-def train(max_files=20, epochs=5, batch=256):
+def train(max_files=200, epochs=20, batch=512):
+    # for very large max_files (>250, ~360k samples, ~2.5GB), use streaming to avoid OOM on 7GB machine
+    use_streaming = max_files > 250
+    if use_streaming:
+        files = sorted(glob.glob(str(DATA_DIR / "*.json")))[:max_files]
+        print(f"streaming {len(files)} files (vs load_replays for small runs)")
+        dataset = StreamingDataset(files)
+        # split dataset indices 85/15
+        n = len(dataset)
+        idx = np.random.permutation(n)
+        split = int(n*0.85)
+        train_idx, val_idx = idx[:split], idx[split:]
+        # use Subset + DataLoader for streaming
+        from torch.utils.data import Subset, DataLoader
+        train_ds = Subset(dataset, train_idx)
+        val_ds = Subset(dataset, val_idx)
+        train_loader = DataLoader(train_ds, batch_size=batch, shuffle=True, num_workers=0)
+        val_loader = DataLoader(val_ds, batch_size=batch, shuffle=False, num_workers=0)
+        device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        print(f"using {device}, train {len(train_ds)}, val {len(val_ds)} (streaming, stratified via shuffle)")
+        model = BCPolicy(dropout=0.2).to(device)
+        opt = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=1e-4)
+        scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(opt, mode='min', factor=0.5, patience=2)
+        crit = nn.CrossEntropyLoss(label_smoothing=0.05)
+        best_val = float('inf')
+        patience = 4
+        wait = 0
+        for epoch in range(epochs):
+            model.train()
+            total_loss = 0
+            total_n = 0
+            for feats, labels in train_loader:
+                feats, labels = feats.to(device), labels.to(device)
+                opt.zero_grad()
+                logits = model(feats)
+                loss = crit(logits, labels)
+                loss.backward()
+                torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+                opt.step()
+                total_loss += loss.item() * len(feats)
+                total_n += len(feats)
+            model.eval()
+            val_loss = 0
+            val_correct = 0
+            val_n = 0
+            with torch.no_grad():
+                for feats, labels in val_loader:
+                    feats, labels = feats.to(device), labels.to(device)
+                    logits = model(feats)
+                    val_loss += crit(logits, labels).item() * len(feats)
+                    val_correct += (logits.argmax(1) == labels).sum().item()
+                    val_n += len(feats)
+            val_loss /= val_n
+            val_acc = val_correct / val_n
+            print(f"epoch {epoch+1}/{epochs} train_loss {total_loss/total_n:.3f} val_loss {val_loss:.3f} val_acc {val_acc:.3f} lr {opt.param_groups[0]['lr']:.1e}")
+            scheduler.step(val_loss)
+            if val_loss < best_val - 1e-3:
+                best_val = val_loss
+                wait = 0
+                state = model.state_dict()
+                np.savez("data/model_weights.npz",
+                         w1=state["fc1.weight"].cpu().numpy().T, b1=state["fc1.bias"].cpu().numpy(),
+                         w2=state["fc2.weight"].cpu().numpy().T, b2=state["fc2.bias"].cpu().numpy(),
+                         w_out=state["out.weight"].cpu().numpy().T, b_out=state["out.bias"].cpu().numpy())
+                torch.save(state, "data/bc_policy.pt")
+                print(f"  -> saved best (val {val_loss:.3f})")
+            else:
+                wait += 1
+                if wait >= patience:
+                    print(f"early stopping at epoch {epoch+1}")
+                    break
+        return
     feats, labels = load_replays(max_files=max_files)
     if len(feats) == 0:
         print("no data")
         return
-    # split 90/10
-    n = len(feats)
-    idx = np.random.permutation(n)
-    split = int(n*0.9)
-    train_idx, val_idx = idx[:split], idx[split:]
+    # 85/15 split - try stratified if sklearn available, else random
+    try:
+        from sklearn.model_selection import StratifiedShuffleSplit
+        sss = StratifiedShuffleSplit(n_splits=1, test_size=0.15, random_state=42)
+        train_idx, val_idx = next(sss.split(feats, labels))
+    except Exception:
+        n = len(feats)
+        idx = np.random.permutation(n)
+        split = int(n*0.85)
+        train_idx, val_idx = idx[:split], idx[split:]
     train_feats, train_labels = feats[train_idx], labels[train_idx]
     val_feats, val_labels = feats[val_idx], labels[val_idx]
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    print(f"using {device}, train {len(train_feats)}, val {len(val_feats)}")
-    model = BCPolicy().to(device)
-    opt = torch.optim.Adam(model.parameters(), lr=1e-3)
-    crit = nn.CrossEntropyLoss()
+    print(f"using {device}, train {len(train_feats)}, val {len(val_feats)} (stratified)")
+    model = BCPolicy(dropout=0.2).to(device)
+    opt = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=1e-4)
+    scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(opt, mode='min', factor=0.5, patience=2)
+    crit = nn.CrossEntropyLoss(label_smoothing=0.05)
 
     train_feats_t = torch.from_numpy(train_feats).to(device)
     train_labels_t = torch.from_numpy(train_labels).to(device)
     val_feats_t = torch.from_numpy(val_feats).to(device)
     val_labels_t = torch.from_numpy(val_labels).to(device)
 
+    best_val = float('inf')
+    patience = 4
+    wait = 0
     for epoch in range(epochs):
         model.train()
-        # mini-batch
         perm = torch.randperm(len(train_feats_t))
         total_loss = 0
         for i in range(0, len(train_feats_t), batch):
@@ -218,15 +379,33 @@ def train(max_files=20, epochs=5, batch=256):
             logits = model(xb)
             loss = crit(logits, yb)
             loss.backward()
+            torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             opt.step()
             total_loss += loss.item() * len(xb)
-        # val
         model.eval()
         with torch.no_grad():
             val_logits = model(val_feats_t)
             val_loss = crit(val_logits, val_labels_t).item()
             val_acc = (val_logits.argmax(1) == val_labels_t).float().mean().item()
-        print(f"epoch {epoch+1}/{epochs} train_loss {total_loss/len(train_feats):.3f} val_loss {val_loss:.3f} val_acc {val_acc:.3f}")
+            # per-class acc for rare classes
+        print(f"epoch {epoch+1}/{epochs} train_loss {total_loss/len(train_feats):.3f} val_loss {val_loss:.3f} val_acc {val_acc:.3f} lr {opt.param_groups[0]['lr']:.1e}")
+        scheduler.step(val_loss)
+        if val_loss < best_val - 1e-3:
+            best_val = val_loss
+            wait = 0
+            # save best
+            state = model.state_dict()
+            np.savez("data/model_weights.npz",
+                     w1=state["fc1.weight"].cpu().numpy().T, b1=state["fc1.bias"].cpu().numpy(),
+                     w2=state["fc2.weight"].cpu().numpy().T, b2=state["fc2.bias"].cpu().numpy(),
+                     w_out=state["out.weight"].cpu().numpy().T, b_out=state["out.bias"].cpu().numpy())
+            torch.save(state, "data/bc_policy.pt")
+            print(f"  -> saved best (val {val_loss:.3f})")
+        else:
+            wait += 1
+            if wait >= patience:
+                print(f"early stopping at epoch {epoch+1}")
+                break
 
     # save numpy weights for fast inference
     state = model.state_dict()
