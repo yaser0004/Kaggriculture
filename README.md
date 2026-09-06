@@ -80,9 +80,16 @@ long run of benchmark numbers that meant nothing, in three separate ways. All th
 fixed; do not reintroduce them.
 
 **1. Never benchmark against `pass`.** A "150k vs pass" figure is the standalone proxy, and
-the table above shows it inverts against head-to-head. Benchmark against `closer_cleo.py`.
-The leaderboard is full of clones of this tape, so the mirror match is the match that
-matters.
+the table above shows it inverts against head-to-head.
+
+**1b. And do not benchmark against `closer_cleo` either.** This file used to say "the
+leaderboard is full of clones of this tape, so the mirror match is the match that matters."
+**That was false**, and it cost a whole phase. `closer_cleo` is a reference-*dataset* agent;
+nobody near the top of the ladder runs it. The live meta is a family of 719-action routes
+harvested from top players' public episode replays, wrapped in a router that switches
+continuation on observable public events. Benchmark against `data/episodes/` -- the opponents we
+actually faced -- with `tools/run_panel.py`. The statistics in this section were always right;
+for a long time the *opponent* was wrong, which is the same failure one level up.
 
 **2. Always play both seats of every seed.** Seating alone decides individual games — in a
 cleo mirror, one seed hands seat 1 a ~3,100-coin win and another is a dead tie, regardless
@@ -118,7 +125,124 @@ effect.
 **Acceptance bar**, both at 95%: Wilson lower bound on win rate above 50% **and** the
 paired-margin CI excluding 0.
 
+### The opponent panel
+
+Kaggle publishes a replay of every episode including each submission's actions -- the competition
+rules say so in Section 2.11, and `kaggle competitions replay` serves them. Our own submissions
+have played a few hundred ranked games, so our match history is a ready-made panel of real
+opponents.
+
+```bash
+.venv/bin/python tools/harvest_episodes.py --out data/episodes   # ~29 MB each, reduced and discarded
+.venv/bin/python tools/verify_replay.py 'data/episodes/*.json'   # the panel's self-test
+.venv/bin/python tools/run_panel.py --a main.py --workers 4
+```
+
+Each record holds both players' action streams, the episode seed, the team names, the seat each
+side played, and the banks Kaggle recorded. `run_panel.py` replays the opponent **in the seat it
+actually held**, at that episode's own seed, with the candidate in the other seat -- so a route
+recorded in seat 0 is never transplanted into seat 1, which would be a different policy.
+
+**A replay row pairs an action with the observation that action produced, not the one it was
+chosen from.** Row 1's observation already shows row 1's purchases settled, so the action to take
+at `obs.step == i` is raw row `i + 1`, and row 0 is a placeholder. That leaves 719 real actions in
+a 720-row replay. `kaggriculture_agent/replay_agent.py` holds the single definition of that
+offset (`_ROW_OFFSET`) and `tools/verify_replay.py` imports it, so the panel and its self-test
+cannot drift apart. At the correct offset a harvested episode reproduces its recorded banks *to
+the coin*; at offset 0 it does not, which is how the bug was found.
+
+**The panel has a free control.** Each record also stores what the shipped agent scored against
+that same opponent, seed and seat, so `run_panel.py` reports a `delta` against it. Replaying
+`main.py` itself must come back at exactly `+0 [+0, +0]` on every game -- the same structural-zero
+self-test that `run_league.py --a closer_cleo.py --pool closer_cleo.py` provides. A non-zero
+delta there means the harvest, the seed, or the agent is nondeterministic, and nothing downstream
+is trustworthy.
+
+**Its limit, which is real.** A replayed opponent cannot react to us. It issues its recorded
+orders on the recorded turns whatever we do, and prices in this game are driven by *both*
+players' volume on shared curves -- so every price realised against a replayed opponent is off by
+an amount whose sign is not predictable in advance. The panel is a **screen**. The ladder is the
+verdict. Do not let it become the new `vs pass`.
+
+## What the live meta actually runs
+
+Read this before assuming anything about the opposition. Decoded from public Kaggle notebooks
+(`RESOURCES/notebooks_from_other_participants/`), not from their prose.
+
+The top of the ladder replays **719-action routes harvested from other players' public episode
+replays**, selected at runtime by a small router. One published artifact embeds six complete
+routes and switches between them on which town shop unlocked and when:
+
+| route | diverges from default at step | differing steps |
+|---|---|---|
+| `yarn_fast` | 88 | 577 |
+| `farm_fast` | 120 | 262 |
+| `yarn_second` | 153 | 561 |
+| `yarn_third` | 216 | 498 |
+| `bakery_capital` | 185 | 185 |
+
+That is the adaptivity `closer_cleo`'s fixed tape lacks. The opening has converged -- one notebook
+measures 26 of 30 top teams sharing the same 1-COW/4-SHEEP core -- so the edge lives entirely in
+continuation and market execution.
+
+Its production line beats ours everywhere:
+
+| line | published route | `closer_cleo` |
+|---|---:|---:|
+| SELL STRAWBERRY | 432 | 270 |
+| SELL FERTILIZER | 400 | 236 |
+| SELL MILK | 335 | 230 |
+| SELL WHEAT | 326 | 191 |
+| SELL WOOL | 179 | 164 |
+| SELL CARROT | 57 | 0 |
+| SELL MELON | 72 | 132 |
+| **BUY_PRODUCT WHEAT** | **105** | **275** |
+| **BUY_SEED WHEAT** | **140** | **68** |
+| BUY_ANIMAL COW / SHEEP | 11 / 4 | 8 / 6 |
+
+The structural difference is feed. It **grows** wheat (140 seeds, 105 bought) and sells 326 units
+net; cleo buys 275 into the sqrt/0.80 scarcity side and grows 68. That is a large cash gap before
+any market-layer subtlety.
+
+Neither route places a single `GOOSE`, which is consistent with -- not evidence against -- the
+egg findings recorded below.
+
+**Rules position.** Using these replays is contemplated by the competition rules: Section 2.11
+states that a replay of each episode "which includes the actions taken by your Submission" may be
+publicly available and downloadable; 2.6.a permits External Data that is "publicly available and
+equally accessible to use by all Participants... at no cost"; 2.6.b permits it "unless
+specifically prohibited by the Host", and no such prohibition appears. 2.5.d bans *private*
+sharing and explicitly blesses public sharing. The one binding constraint is **2.12, No Ingress
+or Egress** -- a submission may not pull in or send out anything at runtime, which is the same
+self-containment rule this file already enforces. Section 2.8 obliges a winner to open-source
+their solution, so record provenance (episode id, team, seat) for anything reused.
+
 ## What has been tested
+
+### Panel baseline
+
+The shipped `main.py`, scored by `tools/run_panel.py` against the real opponents we faced:
+
+```
+43 panel games
+
+  candidate   15W 0T 28L   winrate  34.9% [22.4, 49.8]
+  margin      mean -9,883 [-15,768, -3,998]
+  delta       mean     +0 [+0, +0]        <- control: exact reproduction, all 43
+    seat 0: 8/27 wins    seat 1: 7/16 wins
+```
+
+We lose by roughly ten thousand coins a game, and one-sidedly: opponents bank 100-130k where we
+bank 50-86k, with worst cases past -50k. That margin is the target any candidate has to close,
+and it is the same order as the production gap in the table above -- not something a market-layer
+knob reaches.
+
+### Older results, measured against the wrong opponent
+
+Everything below was measured against `closer_cleo`, before the panel existed. The statistics are
+sound; the opponent was not representative of the ladder, so treat these as facts about cleo
+rather than as evidence about competitiveness. The front-run repair in particular cleared this
+bar and moved the leaderboard by nothing.
 
 Recorded so the next session does not repeat it. All figures are paired margin against a
 stock `closer_cleo.py` clone, mean over firing seeds with a 95% CI.
@@ -135,6 +259,9 @@ stock `closer_cleo.py` clone, mean over firing seeds with a 95% CI.
 | `_FRONT_RUN_HORIZON` 2/3/6, with displace | 40 | 65% | +567 / +595 / +494 | no gain over horizon 1 |
 | `_SHED_PRESSURE=40` | 20 | 0% | exactly +0 | never binds |
 | `_RAMP_START=480`, `_RAMP_END=700` | 40 | 0% | exactly +0 | never binds |
+| goose/egg field plan, `feed_float_days=16` | 4 (probe) | — | bank 7,496 vs cleo's 138,866 | flock deadlocks at 11 |
+| goose/egg field plan, `feed_float_days=4` | 4 (probe) | — | bank 0 | herd starves, reproduces rita's own lesson |
+| goose/egg field plan, coop `share=1.0` | 4 (probe) | — | bank 5,675 | 25 coops carry *fewer* birds than 12 |
 
 Three things worth keeping from that table. `_SORT_KEY='impact'` is a genuinely good default
 and both alternatives are far worse. The `_SELLS_FIRST` row is the tier-8-loses-to-tier-9
@@ -143,6 +270,67 @@ argues hardest for itself — does nothing; it is disabled for a reason.
 
 Raising the front-run horizon does not help even once displacement unblocks it, so it stays at
 its default of 1.
+
+## The egg thesis, and why it died on the feed/land tradeoff
+
+Recorded because the market analysis behind it is sound and reusable, while the agent that was
+supposed to exploit it is not.
+
+Total revenue from selling N units into a fresh market, computed from the engine's own
+`MARKET_PARAMS`:
+
+| product | 100 units | 500 | 1200 | 2000 | avg @2000 |
+|---|---|---|---|---|---|
+| **EGG** | 4,371 | 20,504 | 47,399 | **77,221** | **$39** |
+| **WHEAT** | 2,193 | 10,313 | 23,843 | 39,043 | $20 |
+| MELON | 21,721 | 26,827 | 27,527 | 28,327 | $14 |
+| FERTILIZER | 9,010 | 25,052 | 25,752 | 26,552 | $13 |
+| WOOL | 7,969 | 8,369 | 9,069 | 9,869 | $5 |
+| MILK | 6,205 | 6,605 | 7,305 | 8,105 | $4 |
+| STRAWBERRY | 3,847 | 4,247 | 4,947 | 5,747 | $3 |
+
+Egg and wheat are the only two products with `above_func: log` at `above_target: 0.20`. Their
+revenue keeps climbing with volume; everything else saturates, and strawberry's entire lifetime
+addressable market is under $6k. The tape's sell mix is strawberry 270, fertilizer 236, milk
+230, wheat 191, wool 164, melon 132 — **zero eggs** — so four of its five lines are the
+saturating products, and in a mirror both sides double the volume onto the same curves.
+
+**The price half of the thesis is confirmed.** A probed goose farm sold 380-417 eggs at a
+realised average of **$42.6-43.1**, matching the table's prediction at that volume.
+
+**The production half fails.** The authored scheduler cannot bootstrap a goose flock. Three
+probes, each varying a different suspected constraint, all land an order of magnitude below the
+~40 birds the thesis needs:
+
+| probe | live geese, day 20 | final bank (vs cleo) |
+|---|---|---|
+| rita's rails unchanged (`feed_float_days=16`, coop `share=0.5`) | 11 of a targeted 40 | 7,496 vs 138,866 |
+| feed reserve cut to 4 days (plus 4 other rails loosened) | 0 — herd starved | 0 |
+| coop cap lifted (`share=1.0`, 25 coops built by day 10) | 6 | 5,675 vs 135,767 |
+
+The three rule out the easy explanations in turn. **Action budget is not the constraint** — the
+scheduler builds the structures it is asked for, 40 coops against `fallow_finn` and 25 by day 10
+once `share` allows it. **Wheat price is not the constraint** — the flock caps at exactly 11
+against both opponents, identically, and against `fallow_finn` wheat never leaves its $25 base.
+**No single rail is the constraint** — loosening the feed reserve reproduces `rancher_rita`'s own
+manifest lesson verbatim (bankrupt early, herd starves, score zero), and lifting the coop cap
+makes things *worse*, not better.
+
+That last result is the informative one, and the scheduler's own comment predicts it: "Never
+pave over every tile: an animal eats a wheat unit a day, and that wheat has to be grown
+somewhere." Coops and wheat compete for the same tiles. More coops means less feed land, which
+means a costlier flock, which means fewer geese affordable — 25 coops carried *fewer* birds than
+12 did. The binding constraint is the coupled feed/land/capital economy, not any one number in
+`POLICY`, so it is not reachable by the policy sweep this axis was opened to run.
+
+Single-variable attribution beyond that was not pursued: with every probe landing at 0-11 birds
+against a requirement of ~40, the authored scheduler's economy is the wrong vehicle and the
+sweep was called off rather than run. A future attempt at eggs needs a financing and feed model
+the ladder does not have — buying feed rather than growing it, which changes the tile arithmetic
+entirely.
+
+`kaggriculture_agent/policy_variant.py` is kept regardless. It is a verified no-op over the
+ladder scheduler and it is the cheap way to test any future field plan.
 
 The mutual-play row matters for what actually gets submitted. The leaderboard will hold patched
 clones as readily as stock ones, and two agents contending for the same slot is a different game
@@ -158,12 +346,18 @@ main.py                          the submission (self-contained; see "Building" 
 closer_cleo.py                   tier-9 reference agent: the tape and the market layer
 kaggriculture_agent/             original heuristic agent (constants, economy, planner, ops, brain)
   market_variant.py              parameterised market layer over the cleo tape, for sweeps
+  policy_variant.py              parameterised field plan over the authored ladder scheduler
+  replay_agent.py                replays a harvested action stream as an opponent
   tape_variant.py                earlier tape-replay variant wrapper
 agents/                          historical experiments (harvester v0-v4)
-tools/run_league.py              paired both-seat league harness -- the only trusted metric
+tools/run_league.py              paired both-seat league harness (reference agents)
+tools/run_panel.py               scores an agent against the real opponents we faced
+tools/harvest_episodes.py        pulls our ranked episodes, keeps both action streams
+tools/verify_replay.py           panel self-test: a replay must reproduce its own banks
 tools/build_submission.py        flattens kaggriculture_agent/ into a single-file main.py
 tests/                           engine-constant parity and agent robustness
 data/                            replays and model weights (gitignored, large)
+  episodes/                      harvested opponent records, one json per episode
 ```
 
 `kaggriculture_agent/` is written flatten-safe: modules may import only the standard library
@@ -192,6 +386,33 @@ silently ignored. `MV_DISPLACE=1` additionally enables the front-run repair desc
 With no overrides the variant is a verified no-op: it reproduces stock cleo's banks and
 win/tie/loss split exactly, which is the control every sweep should start from.
 
+## Sweeping the field plan
+
+A second, independent axis. Tiers 0-5 of the reference dataset share a **byte-identical**
+scheduler -- md5 `9210a779009d` over all six files -- and differ only in a `POLICY` dict, whose
+entry point already takes it as a parameter (`def act(obs, policy)`). So a field-plan variant is
+also a rebind rather than a reimplementation, and `kaggriculture_agent/policy_variant.py` does
+for `POLICY` what `market_variant.py` does for the market constants:
+
+```bash
+.venv/bin/python tools/run_league.py --a kaggriculture_agent/policy_variant.py \
+    --pool closer_cleo.py --games 40 --seeds 9000 --workers 4 \
+    --env PV_POLICY='{"animals": ["GOOSE"], "animal_target": {"GOOSE": 40}}'
+```
+
+`PV_POLICY` is a JSON object merged onto the loaded `POLICY`; nested dicts merge key by key,
+lists and scalars replace. The 47 keys the scheduler actually reads are scraped from its source
+at import, and an unknown key raises rather than being silently ignored -- a typo in a sweep
+otherwise produces a whole table of meaningless rows. With no override it is a verified no-op
+against `rancher_rita`: identical banks, every seed pairing to exactly 0.
+
+Note this scheduler is cleanly MIT with an SPDX header, unlike the tape's `_TRACE`.
+
+**Mind the worker count.** One episode is about 3s and 240 MB resident. On a 7 GB box
+`--workers 12` exceeds RAM, and the run does not fail -- it swaps, and 12 episodes that should
+take 13s sit at 1% CPU for a quarter of an hour. Size `--workers` against free memory, not
+against `nproc`.
+
 ## Running and building
 
 ```bash
@@ -199,7 +420,7 @@ win/tie/loss split exactly, which is the control every sweep should start from.
 .venv/bin/python tools/build_submission.py --out dist/main.py
 ```
 
-**A submission must be self-contained.** `errors/104635987.json` is a real Kaggle failure:
+**A submission must be self-contained.** `../ai/analysis/errors/104635987.json` is a real Kaggle failure:
 `FileNotFoundError: closer_cleo.py not found`, from an agent that loaded the tape at runtime.
 Embed the base85 `_TRACE` inline the way `closer_cleo.py` does; never import it at inference.
 Verify any built artifact from a directory containing no `closer_cleo.py`, so the loader path
