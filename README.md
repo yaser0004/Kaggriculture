@@ -8,8 +8,44 @@ opponent decides the match.
 
 `main.py` is the submission: tier 9 of the public
 [Kaggriculture Reference Agents](https://www.kaggle.com/datasets/raykkretzschmar/kaggriculture-reference-agents)
-dataset (`closer_cleo.py`), with one repaired function. The tape, the clone detection and the
-terminal handling are untouched; the diff is three hunks, all in `_front_run`.
+dataset (`closer_cleo.py`), with its field plan replaced by a harvested ladder route and one
+repaired function. The clone detection, the terminal handling and the market layer are the
+reference agent's, untouched.
+
+**The route is what wins.** `_TRACE` no longer holds the dataset's shared meta line. It holds
+the 719-action stream team *Kaggriculture Agent* played from seat 1 of episode 105940728,
+downloaded with `kaggle competitions replay`. Scored against the opponents our own
+submissions actually faced:
+
+| panel band | n | win rate | margin | paired delta vs the old tape |
+|---|---:|---:|---:|---|
+| 55969317 (selected on) | 92 | 95.7% | +46,160 | **+50,707 [+45,509, +55,904]** |
+| 55948314 (held out) | 102 | 98.0% | +45,495 | +48,615 [+43,462, +53,769] |
+| 55935528 (held out) | 62 | **100.0%** (62-0) | +46,889 | +48,680 [+43,033, +54,328] |
+
+The first row is the shipped artifact; the two held-out rows were measured on the bare route,
+which differs from it by the +68 coins the market layer contributes (below). The tape scored
+41.3% on the first of those bands. Both held-out bands land within ~2,000 coins of the band
+the route was selected on, so the effect is not selection bias, and the
+baked artifact reproduces its own measurement to the coin: `run_panel.py --a main.py` returns
+the same 88W-4L and +50,707 as the `route_variant.py` it was baked from. That equality is the
+artifact's self-test -- a bake that decodes to a different stream fails it.
+
+**cleo's market layer is along for the ride.** The same route with the market layer stripped
+scores +50,639 against +50,707 with it: **+68 coins**, on a ~50,000 effect. It is kept because
+keeping it is the smaller diff and it is already tested, not because it earns its place. A
+future session wanting a smaller artifact can delete it on this evidence.
+
+Its code is untouched, but two of its premises are not. `_front_run` predicts an opponent's
+glut by reading *our own* `_TRACE` a turn ahead, which was sound while the tape was the shared
+meta line a clone would also be running; it is now one team's route that nobody else runs, so
+that lookahead models an opponent who does not exist. And `agent()` still hands steps 717+ to
+cleo's `_terminal_action`, so the route's own last two actions never execute. Both are covered
+by the +68 measurement in aggregate -- neither has been verified against this route on its own,
+and neither is worth chasing while the layer is worth 0.1% of the effect.
+
+**Still a screen, not a verdict.** Every panel opponent is a frozen replay that cannot react
+to us, and prices here move on both players' volume. See "Measurement discipline" below.
 
 **The repair.** `_front_run` is cleo's anti-clone mechanism: when it detects a mirrored build
 it sells a premium line one turn ahead of the clone's expected glut. It began with
@@ -41,8 +77,13 @@ paired   fired 115/200 (57%)  mean +656 [+496, +815]   sign p=0.000
 Regression over the ladder, 12 paired seeds each: broker_bea 95.8%, ledger_lena 95.8%,
 slotter_silas 91.7%, rancher_rita 100%, melon_mateo 100%.
 
-Cleo is the right base, and not for the obvious reason. Standalone bank and head-to-head
-strength invert in this game — from the dataset's own `baseline_league.csv`:
+Every one of those figures was taken against `closer_cleo` and its reference ladder, which is
+not the opposition this competition runs. The repair shipped, cleared its acceptance bar, and
+moved the leaderboard by nothing. It stays because it is already in the file and measures
+neutral-to-positive, not because it is evidence about the ladder.
+
+Cleo is the right *machinery* to keep, and not for the obvious reason. Standalone bank and
+head-to-head strength invert in this game — from the dataset's own `baseline_league.csv`:
 
 | agent | tier | standalone bank | vs closer_cleo |
 |---|---|---|---|
@@ -54,16 +95,45 @@ strength invert in this game — from the dataset's own `baseline_league.csv`:
 Cleo banks the least of the four and beats all three head-to-head. Anything that optimises
 standalone bank is optimising the wrong number.
 
+The route sweep reproduced that lesson one level up. Across ten harvested routes, recorded
+bank spanned 132k-167k while panel delta spanned -2,525 to +50,707, and the highest-banking
+route of all placed second. Bank is a prior for choosing which routes to *test*. It is never
+the selector.
+
 ## Provenance and licensing
 
 Tiers 6-9 of the reference dataset are not entirely the dataset author's work, and the
 licence is correspondingly split. Read `ai/research/refagents/NOTICE` before reusing any of
 it. In short:
 
-- The base85 `_TRACE` — the shared public meta line, a 712-turn farmer/hand sequence played
-  by 104 distinct teams — is **not** under the MIT grant. It belongs to no one team.
+- The base85 `_TRACE` is **not** under the MIT grant, and no longer even the dataset's
+  content. It is now one team's recorded play (below); what shipped before was the shared
+  public meta line, a 712-turn farmer/hand sequence played by 104 distinct teams, which
+  belonged to no one team.
 - The market/SELL layer, the scheduler and everything written around the plan **are** MIT
   (SPDX-FileCopyrightText: 2026 Rayk Kretzschmar).
+
+### The shipped route's provenance
+
+Recorded here and in the provenance block above the blob in `main.py`, because rule 2.8
+obliges a winner to open-source and describe their solution, and reconstructing where a route
+came from after the fact is impossible.
+
+| field | value |
+|---|---|
+| episode | 105940728 |
+| team | Kaggriculture Agent |
+| seat | 1 |
+| our submission in that episode | 55948314 |
+| episode seed | 1468242428 |
+| recorded banks | Mohammad Yaser Hussain 92,988 / Kaggriculture Agent 133,474 |
+
+This is **behavioural** provenance: a record of legal public play, not the other team's source
+code, which we have never seen. Rule 2.11 makes every episode replay -- "including the actions
+taken by your Submission" -- public and downloadable, and 2.6.a permits external data that is
+"publicly available and equally accessible to use by all Participants... at no cost". The one
+binding constraint is 2.12, No Ingress or Egress: the route ships baked into the file and is
+never read at runtime. `tools/bake_route.py` writes that block; do not hand-edit the blob.
 
 The market layer is therefore the part we may modify, and it is also the part that actually
 separates tiers 6-9 from each other. Keep the SPDX header on any derived file.
@@ -122,6 +192,11 @@ statistics are computed **over firing seeds only**, and fire rate is reported se
 config that fires on 3 of 40 seeds cannot move a leaderboard however large its conditional
 effect.
 
+**4. Recorded bank does not rank agents either.** The same inversion that makes "vs pass"
+useless applies to picking a route out of the panel: across ten harvested routes, bank ran
+132k-167k while paired delta ran -2,525 to +50,707, and the highest-banking route placed
+second. Bank is how you choose what to *test*; the panel is how you choose what to ship.
+
 **Acceptance bar**, both at 95%: Wilson lower bound on win rate above 50% **and** the
 paired-margin CI excluding 0.
 
@@ -136,7 +211,19 @@ opponents.
 .venv/bin/python tools/harvest_episodes.py --out data/episodes   # ~29 MB each, reduced and discarded
 .venv/bin/python tools/verify_replay.py 'data/episodes/*.json'   # the panel's self-test
 .venv/bin/python tools/run_panel.py --a main.py --workers 4
+
+# a harvested route as the candidate, rather than as the opposition
+RA_RECORD=data/episodes/105940728.json RA_SEAT=1 \
+    .venv/bin/python tools/run_panel.py --a kaggriculture_agent/replay_agent.py --workers 4
+RV_RECORD=data/episodes/105940728.json RV_SEAT=1 \
+    .venv/bin/python tools/run_panel.py --a kaggriculture_agent/route_variant.py --workers 4
 ```
+
+`--seat 0|1` restricts the panel to episodes where our side held that seat. A candidate that
+replays a recorded stream is only that policy in the seat it was recorded in; the flag exists
+so a seat-0 route is never scored on games our side played from seat 1. In practice routes
+transferred across seats -- the first one tested won 10/12 in the opposite seat -- so the
+default is to score on the whole band and read the seat split the panel already prints.
 
 Each record holds both players' action streams, the episode seed, the team names, the seat each
 side played, and the banks Kaggle recorded. `run_panel.py` replays the opponent **in the seat it
@@ -151,12 +238,22 @@ offset (`_ROW_OFFSET`) and `tools/verify_replay.py` imports it, so the panel and
 cannot drift apart. At the correct offset a harvested episode reproduces its recorded banks *to
 the coin*; at offset 0 it does not, which is how the bug was found.
 
-**The panel has a free control.** Each record also stores what the shipped agent scored against
-that same opponent, seed and seat, so `run_panel.py` reports a `delta` against it. Replaying
-`main.py` itself must come back at exactly `+0 [+0, +0]` on every game -- the same structural-zero
-self-test that `run_league.py --a closer_cleo.py --pool closer_cleo.py` provides. A non-zero
-delta there means the harvest, the seed, or the agent is nondeterministic, and nothing downstream
-is trustworthy.
+**The panel has a free control, and it belongs to one specific agent.** Each record stores what
+we scored against that same opponent, seed and seat, so `run_panel.py` reports a `delta`
+against it. Replaying **the agent that actually played the band** must come back at exactly
+`+0 [+0, +0]` on every game -- the same structural-zero self-test that
+`run_league.py --a closer_cleo.py --pool closer_cleo.py` provides. A non-zero delta there means
+the harvest, the seed, or the agent is nondeterministic, and nothing downstream is trustworthy.
+
+That agent is no longer `main.py`. The bands here were played by the pre-route-swap submission
+(cleo's tape plus the front-run repair), built at 2c16da0 and unchanged through 6b7b1f9, so
+`git show 2c16da0:main.py` is the control file; run the control
+against that file, not against whatever `main.py` currently holds. Every new submission
+re-points this control at itself once its episodes are harvested.
+
+**Sizing the run.** Memory is the constraint, not cores: one episode holds ~240 MB, and on a
+box with under a gigabyte free the run does not fail, it swaps. A full band at one worker is
+about eight minutes.
 
 **Its limit, which is real.** A replayed opponent cannot react to us. It issues its recorded
 orders on the recorded turns whatever we do, and prices in this game are driven by *both*
@@ -219,10 +316,50 @@ their solution, so record provenance (episode id, team, seat) for anything reuse
 
 ## What has been tested
 
-### Panel baseline
+### The route backbone
 
-The shipped `main.py`, scored by `tools/run_panel.py` against the opponents the current
-submission actually faced:
+Ten harvested routes, chosen as the highest recorded bank per team across all 276 records,
+each scored as our candidate against the full 92-game latest band. Every route replays through
+`kaggriculture_agent/replay_agent.py`; the sweep is the pure route with no market layer.
+
+| route | team | seat | bank | win rate | paired delta |
+|---|---|---:|---:|---:|---|
+| 105940728 | Kaggriculture Agent | 1 | 133,474 | **95.7%** | **+50,707** (with layer) / +50,639 |
+| 105649651 | Hiro Nomo | 1 | 148,088 | 96.7% | +42,567 [+37,886, +47,248] |
+| 104737135 | Milan Leonard | 1 | **167,489** | 91.3% | +34,777 [+29,768, +39,787] |
+| 104960576 | LLE | 0 | 132,460 | 83.7% | +24,331 [+19,928, +28,734] |
+| 104653437 | Kameron Green | 1 | 136,307 | 87.0% | +22,309 [+16,898, +27,721] |
+| 104972731 | Pranjal Ranjan | 1 | 148,880 | 67.4% | +15,590 [+11,542, +19,637] |
+| 104650099 | Kole Duncan Robertson | 1 | 131,980 | 59.8% | +14,984 [+10,159, +19,809] |
+| 105512381 | Tim McGarvey | 0 | 138,050 | 33.7% | +123 [-4,445, +4,691] |
+| 104968408 | Thu Nguyen | 0 | 147,375 | 41.3% | -1,020 [-6,049, +4,008] |
+| 105442586 | Hawkeye | 0 | 136,915 | 23.9% | -2,525 [-8,068, +3,018] |
+
+Read the bank column against the delta column: they are close to unrelated. That is the
+finding, not the winner.
+
+**The two things checked before baking anything.** A route replayed off its own episode must
+still be executable: `align_hands` (which pads or trims the hand list to the hands the episode
+actually has) fired **0 times in 719 turns** across four games with the winning route, so its
+measured strength is the route itself and not a repair layer. And a route must not be
+seed-locked: the engine's seed drives only weed spawns and the town's shop-unlock draw, so a
+route transfers, which the first probe confirmed at +21,329 in the seat opposite the one it
+was recorded in.
+
+**Why there is no event router.** The published meta switches between continuations on
+observable shop unlocks, and that structure exists in our panel too: the 276 harvested routes
+fall into lineage families sharing exact action prefixes -- the largest is 26 routes identical
+through step 88, branching at steps 96, 118, 162, 229, 260 and 288, which track the day-3,
+day-6 and day-8 shop unlocks. Route-switching is only safe inside such a family, because two
+routes with a common action prefix have built the same farm. But the family is headed by
+104972731 at +15,590, and **both leading routes have zero siblings**. A continuation tree here
+would have to be built over a backbone starting ~35,000 behind. Recorded so the next session
+does not rediscover the families and assume they are an opportunity.
+
+### Panel baseline, before the route swap
+
+The `main.py` that shipped through Phase A -- cleo's tape plus the front-run repair -- scored
+by `tools/run_panel.py` against the opponents the current submission actually faced:
 
 ```
 band latest: submission 55969317  (92 records)
@@ -367,13 +504,15 @@ closer_cleo.py                   tier-9 reference agent: the tape and the market
 kaggriculture_agent/             original heuristic agent (constants, economy, planner, ops, brain)
   market_variant.py              parameterised market layer over the cleo tape, for sweeps
   policy_variant.py              parameterised field plan over the authored ladder scheduler
-  replay_agent.py                replays a harvested action stream as an opponent
+  replay_agent.py                replays a harvested action stream, as opponent or candidate
+  route_variant.py               a harvested route under main.py's market layer, for sweeps
   tape_variant.py                earlier tape-replay variant wrapper
 agents/                          historical experiments (harvester v0-v4)
 tools/run_league.py              paired both-seat league harness (reference agents)
 tools/run_panel.py               scores an agent against the real opponents we faced
 tools/harvest_episodes.py        pulls our ranked episodes, keeps both action streams
 tools/verify_replay.py           panel self-test: a replay must reproduce its own banks
+tools/bake_route.py              writes a harvested route into main.py's _TRACE, with provenance
 tools/build_submission.py        flattens kaggriculture_agent/ into a single-file main.py
 tests/                           engine-constant parity and agent robustness
 data/                            replays and model weights (gitignored, large)
@@ -436,12 +575,27 @@ against `nproc`.
 ## Running and building
 
 ```bash
-.venv/bin/python -m pytest tests/ -q          # parity + robustness
-.venv/bin/python tools/build_submission.py --out dist/main.py
+.venv/bin/python -m pytest tests/ -q                    # parity, robustness, the baked route
+.venv/bin/python tools/bake_route.py \
+    --record data/episodes/105940728.json --seat 1      # rewrite main.py's field plan
+tar czf submission.tar.gz main.py                       # the submission is that one file
 ```
+
+`tools/build_submission.py` flattens `kaggriculture_agent/` into a single file. That is the
+build for the original heuristic agent and is not what ships; the submission is `main.py`
+alone.
 
 **A submission must be self-contained.** `../ai/analysis/errors/104635987.json` is a real Kaggle failure:
 `FileNotFoundError: closer_cleo.py not found`, from an agent that loaded the tape at runtime.
 Embed the base85 `_TRACE` inline the way `closer_cleo.py` does; never import it at inference.
-Verify any built artifact from a directory containing no `closer_cleo.py`, so the loader path
-cannot silently rescue it.
+Verify the built artifact from a directory containing nothing else, so no loader path can
+silently rescue it:
+
+```bash
+mkdir -p /tmp/iso && tar xzf submission.tar.gz -C /tmp/iso && cd /tmp/iso
+python -c "from kaggle_environments import make; \
+    e=make('kaggriculture', configuration={'episodeSteps':720,'seed':9000}); \
+    e.run(['main.py','main.py']); \
+    print([s.reward for s in e.steps[-1]], [s.status for s in e.steps[-1]])"
+# both seats DONE, first action non-PASS, and a mirror pairs to an exact tie
+```

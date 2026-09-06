@@ -99,6 +99,8 @@ def main():
     ap.add_argument("--panel", default="data/episodes", help="directory of harvested records")
     ap.add_argument("--me", default="Mohammad Yaser Hussain", help="our team name in the records")
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--seat", type=int, choices=(0, 1), default=None,
+                    help="only score episodes where our side held this seat")
     ap.add_argument("--band", default="latest",
                     help="which submissions' episodes to score: 'latest' (default, the "
                          "current rating band), 'all', or a comma-separated list of ids")
@@ -113,9 +115,13 @@ def main():
         ap.error(f"no records in {args.panel}")
 
     submission_of = {}
+    seat_of = {}
     for path in records:
         with open(path) as fh:
-            submission_of[path] = str(json.load(fh).get("submission_id", "?"))
+            record = json.load(fh)
+        submission_of[path] = str(record.get("submission_id", "?"))
+        teams = record.get("teams") or []
+        seat_of[path] = teams.index(args.me) if args.me in teams else None
     if args.band == "latest":
         keep = {max(submission_of.values())}
     elif args.band == "all":
@@ -125,6 +131,13 @@ def main():
     records = [r for r in records if submission_of[r] in keep]
     if not records:
         ap.error(f"no records for band {args.band!r}")
+    # A candidate that replays a recorded route is only valid in the seat that route
+    # held; the same stream in the other seat is a different policy. --seat keeps the
+    # panel to the records where our side sat there.
+    if args.seat is not None:
+        records = [r for r in records if seat_of[r] == args.seat]
+        if not records:
+            ap.error(f"no records in band {args.band!r} where we held seat {args.seat}")
     records = records[:args.limit]
     print(f"band {args.band}: submissions {', '.join(sorted(keep))}  ({len(records)} records)")
     agent_path = os.path.abspath(args.a)
