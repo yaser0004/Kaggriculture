@@ -20,10 +20,13 @@ actually faced (`tools/run_panel.py`), the field-plan swap is worth **+50,707
 [+45,509, +55,904]** of paired margin at a 95.7% win rate, confirmed on two
 rating bands the route was not selected on. The market layer on top of it is
 worth +68 -- see "The route backbone" in README.md before assuming it earns its
-place. Its code is untouched but its premises moved: `_front_run` predicts a
-clone's glut by reading `_TRACE` a turn ahead, which assumed the tape was the
-shared line an opponent would also run, and `_terminal_action` still takes over
-at step 717 so the route's own last two actions never execute.
+place. Its two premises were checked against the new field plan rather than
+assumed: `_front_run` reads `_TRACE` to predict a clone's glut, and it gates on
+clone confidence, so it only fires when the opponent is running our plan -- over
+six panel games it was called 4,302 times, opened its gate 0 times and appended
+0 orders. `_terminal_action` still takes over at step 717, which is deliberate:
+it liquidates from the observation, where the route's own rows 717-718 assume
+the farm its episode had.
 
 The `_front_run` repair is worth +656 paired margin [+496, +815] over 200
 both-seat seeds, but that was measured against `closer_cleo` itself, which is

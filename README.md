@@ -36,13 +36,25 @@ scores +50,639 against +50,707 with it: **+68 coins**, on a ~50,000 effect. It i
 keeping it is the smaller diff and it is already tested, not because it earns its place. A
 future session wanting a smaller artifact can delete it on this evidence.
 
-Its code is untouched, but two of its premises are not. `_front_run` predicts an opponent's
-glut by reading *our own* `_TRACE` a turn ahead, which was sound while the tape was the shared
-meta line a clone would also be running; it is now one team's route that nobody else runs, so
-that lookahead models an opponent who does not exist. And `agent()` still hands steps 717+ to
-cleo's `_terminal_action`, so the route's own last two actions never execute. Both are covered
-by the +68 measurement in aggregate -- neither has been verified against this route on its own,
-and neither is worth chasing while the layer is worth 0.1% of the effect.
+Two of its premises looked like they had moved with the tape. Measured, they had not.
+
+`_front_run` predicts an opponent's glut by reading *our own* `_TRACE` a turn ahead, which
+reads like a broken inference now that `_TRACE` is one team's route rather than a line many
+teams run. It is not, because the mechanism gates itself: it fires only at clone confidence
+>= 2, and confidence only rises when the opponent's public farm signature matches ours -- which
+happens when they are running our field plan, which is exactly when reading our own `_TRACE`
+predicts them correctly. Instrumented over six panel games (wrap `_front_run`, count calls and
+appends): **4,302 calls, the gate opened 0 times, 0 orders appended, peak clone confidence 0.**
+Against real ladder opponents the mechanism is inert, and the one case where it fires is the
+case where its assumption holds.
+
+`agent()` does still hand steps 717+ to cleo's `_terminal_action`, so the route's own last two
+rows never execute. That is deliberate, not an oversight: both paths liquidate, but
+`_terminal_action` is observation-driven -- harvest standing yield, drop to the shed, sell by
+value -- while the route's rows 717-718 are fixed `CARE`/movement plus blanket `SELL`s written
+for the farm *its* episode had. After 717 turns against a different opponent, that is not our
+farm. The observation-driven controller is the more robust of the two, and its contribution is
+inside the measured +68.
 
 **Still a screen, not a verdict.** Every panel opponent is a frozen replay that cannot react
 to us, and prices here move on both players' volume. See "Measurement discipline" below.
@@ -355,6 +367,27 @@ routes with a common action prefix have built the same farm. But the family is h
 104972731 at +15,590, and **both leading routes have zero siblings**. A continuation tree here
 would have to be built over a backbone starting ~35,000 behind. Recorded so the next session
 does not rediscover the families and assume they are an opportunity.
+
+### Against opponents that react
+
+The panel cannot test one thing: a replayed opponent never responds to us, so a fixed
+719-action route might be collapsing against reactivity in a way no panel game can show. The
+reference ladder is the wrong opposition for predicting rank -- that is this file's first
+lesson -- but it *is* reactive, so a collapse there would be real evidence even though a win
+there is not. `main.py`, 12 paired seeds each, both seats:
+
+| opponent | record | paired margin | bank, us vs them |
+|---|---|---|---:|
+| `closer_cleo` | 24-0 | +81,624 [+74,432, +88,817] | 110,126 vs 69,313 |
+| `broker_bea` | 24-0 | +75,305 [+72,771, +77,838] | 97,315 vs 59,663 |
+| `ledger_lena` | 24-0 | +73,306 [+70,542, +76,070] | 96,268 vs 59,615 |
+| `slotter_silas` | 24-0 | +72,365 [+69,904, +74,825] | 95,597 vs 59,415 |
+| `rancher_rita` | 24-0 | +228,392 [+210,815, +245,969] | 131,056 vs 16,860 |
+| `melon_mateo` | 24-0 | +285,298 [+260,572, +310,025] | 151,995 vs 9,346 |
+
+144-0, every fire rate 12/12, every sign test p=0.000. **Do not read this as strength.** It is
+one negative result: the frozen route does not fall apart when the opponent reacts. For scale,
+the agent this replaced beat stock cleo by +656 on the same harness.
 
 ### Panel baseline, before the route swap
 
