@@ -18,6 +18,14 @@ recorded turns whatever we do, and market prices here are driven by both players
 volume on shared curves, so every price realised against it is off by an amount
 whose sign is not predictable. Treat the panel as a screen. The ladder is the
 verdict. See "Measurement discipline" in README.md.
+
+**Mind the rating band.** Matchmaking is rating-aware, so each submission met the
+opposition its own score deserved. Our 379-rated first submission drew opponents
+the current agent beats 19-0 at +116k a game; pooling those with the real ones
+moved the headline margin from -4,547 to +4,982 and flipped its sign. So the
+default is the newest submission's episodes -- the band we actually face now --
+and the per-submission table is always printed, because a panel that silently
+mixes bands is the same error as averaging structural zeros.
 """
 
 import argparse
@@ -74,6 +82,7 @@ def _episode(job):
     recorded = [float(r or 0.0) for r in record["rewards"]]
     return {
         "episode_id": record["episode_id"],
+        "submission": str(record.get("submission_id", "?")),
         "opponent": teams[opp_seat],
         "our_seat": our_seat,
         "me": rewards[our_seat],
@@ -90,15 +99,34 @@ def main():
     ap.add_argument("--panel", default="data/episodes", help="directory of harvested records")
     ap.add_argument("--me", default="Mohammad Yaser Hussain", help="our team name in the records")
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--band", default="latest",
+                    help="which submissions' episodes to score: 'latest' (default, the "
+                         "current rating band), 'all', or a comma-separated list of ids")
     # Memory, not cores, is the constraint: one episode holds ~240 MB and the box
     # swaps long before it saturates nproc. See README, "Sweeping the field plan".
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--json-out", default=None)
     args = ap.parse_args()
 
-    records = sorted(glob.glob(os.path.join(args.panel, "*.json")))[:args.limit]
+    records = sorted(glob.glob(os.path.join(args.panel, "*.json")))
     if not records:
         ap.error(f"no records in {args.panel}")
+
+    submission_of = {}
+    for path in records:
+        with open(path) as fh:
+            submission_of[path] = str(json.load(fh).get("submission_id", "?"))
+    if args.band == "latest":
+        keep = {max(submission_of.values())}
+    elif args.band == "all":
+        keep = set(submission_of.values())
+    else:
+        keep = {b.strip() for b in args.band.split(",") if b.strip()}
+    records = [r for r in records if submission_of[r] in keep]
+    if not records:
+        ap.error(f"no records for band {args.band!r}")
+    records = records[:args.limit]
+    print(f"band {args.band}: submissions {', '.join(sorted(keep))}  ({len(records)} records)")
     agent_path = os.path.abspath(args.a)
     jobs = [(agent_path, r, args.me) for r in records]
 
@@ -143,6 +171,22 @@ def main():
             continue
         w = sum(1 for r in rows if r["me"] > r["opp"])
         print(f"    seat {seat}: {w}/{len(rows)} wins")
+
+    # Always break the result down by the submission that played the episode.
+    # The delta control is only meaningful for episodes the candidate itself
+    # played: elsewhere it measures the candidate against an older agent.
+    by_sub = {}
+    for r in ok:
+        by_sub.setdefault(r["submission"], []).append(r)
+    if len(by_sub) > 1:
+        print("\n  by source submission (rating bands differ -- do not pool blindly):")
+        for sub, rows in sorted(by_sub.items(), key=lambda kv: -len(kv[1])):
+            m = [r["me"] - r["opp"] for r in rows]
+            d = [(r["me"] - r["opp"]) - (r["recorded_me"] - r["recorded_opp"]) for r in rows]
+            w = sum(1 for x in m if x > 0)
+            ctrl = "control +0" if not any(d) else f"delta {sum(d)/len(d):+.0f}"
+            print(f"    {sub}  n={len(rows):>4}  {w/len(rows)*100:5.1f}%  "
+                  f"margin {sum(m)/len(m):+8.0f}  {ctrl}")
 
     worst = sorted(ok, key=lambda r: r["me"] - r["opp"])[:5]
     print("\n  worst 5 matchups:")

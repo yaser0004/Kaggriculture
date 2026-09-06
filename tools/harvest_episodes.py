@@ -21,6 +21,12 @@ so a re-run only fetches what is new.
 Downloaded replays cross a trust boundary: shapes are checked before a record is
 written, and a replay that does not look like a 720-step two-player Kaggriculture
 episode is skipped with a warning rather than poisoning the panel.
+
+Two skip reasons are deliberate. An episode where either agent hit an engine ERROR
+is dropped: the engine feeds a dead agent PASS for the rest of the game, so
+replaying it is a free win that would inflate the panel. Unit actions that are not
+well-formed lists are *not* a skip reason -- the engine treats those as silent
+no-ops, and they are stored verbatim so the replay reproduces that same no-op.
 """
 
 import argparse
@@ -69,9 +75,19 @@ def list_episodes(submission_id):
 
 
 def _valid_action(action):
+    """Accept anything the engine itself would accept.
+
+    Only the top-level shape is required. A unit action that is not a non-empty
+    list -- a bare "PASS" string, say, which real submissions do emit -- is a
+    *silent no-op* to the engine, not an error: `_apply_unit_action` returns
+    early on `not isinstance(action, list) or not action`. Rejecting those
+    discarded three perfectly good opponent records.
+
+    Such entries are stored verbatim and never normalised. Rewriting a bare
+    "WATER" into ["WATER"] would make the replay act where the original episode
+    did nothing, so the reproduction would silently diverge.
+    """
     if not isinstance(action, dict):
-        return False
-    if not isinstance(action.get("farmer"), list):
         return False
     return isinstance(action.get("hands"), list) and isinstance(action.get("market"), list)
 
@@ -93,6 +109,14 @@ def extract(replay, submission_id):
     for row in steps:
         for seat in (0, 1):
             action = row[seat].get("action")
+            if action is None or row[seat].get("status") == "ERROR":
+                # The agent died mid-episode and the engine fed it PASS from here
+                # on. Replaying that is a free win, so the record is dropped rather
+                # than quietly inflating the panel's win rate.
+                raise ValueError(
+                    f"seat {seat} errored at step {len(actions[seat])}; "
+                    "crashed-agent episodes are excluded from the panel"
+                )
             if not _valid_action(action):
                 raise ValueError(f"malformed action at step {len(actions[seat])} seat {seat}")
             actions[seat].append(action)

@@ -221,21 +221,41 @@ their solution, so record provenance (episode id, team, seat) for anything reuse
 
 ### Panel baseline
 
-The shipped `main.py`, scored by `tools/run_panel.py` against the real opponents we faced:
+The shipped `main.py`, scored by `tools/run_panel.py` against the opponents the current
+submission actually faced:
 
 ```
-43 panel games
+band latest: submission 55969317  (92 records)
 
-  candidate   15W 0T 28L   winrate  34.9% [22.4, 49.8]
-  margin      mean -9,883 [-15,768, -3,998]
-  delta       mean     +0 [+0, +0]        <- control: exact reproduction, all 43
-    seat 0: 8/27 wins    seat 1: 7/16 wins
+  candidate   38W 0T 54L   winrate  41.3% [31.8, 51.5]
+  margin      mean -4,547 [-9,297, +203]
+  delta       mean     +0 [+0, +0]        <- control: exact reproduction, all 92
+    seat 0: 25/53 wins    seat 1: 13/39 wins
 ```
 
-We lose by roughly ten thousand coins a game, and one-sidedly: opponents bank 100-130k where we
-bank 50-86k, with worst cases past -50k. That margin is the target any candidate has to close,
-and it is the same order as the production gap in the table above -- not something a market-layer
-knob reaches.
+Roughly at equilibrium for this rating band, which is what rating-aware matchmaking produces --
+so a near-50% panel result is the expected state, not an achievement. The signal is in the
+spread: the worst matchups lose by 41k to 53k against opponents banking 100-130k where we bank
+50-86k. Those are the meta routes, and they are what a candidate has to beat.
+
+**Do not pool rating bands.** The panel spans four submissions, and matchmaking gave each the
+opposition its score deserved. Our first submission scored 379.2 and drew opponents the current
+agent beats **19-0 at +116k a game**. Pooling all 274 records moved the headline margin from
+-4,547 to **+4,982** and flipped its sign:
+
+| source submission | n | winrate | margin | delta control |
+|---|---:|---:|---:|---|
+| front-run repair (887.8), current | 92 | 41.3% | **-4,547** | **exact +0** |
+| harvester v3 (897.9) | 102 | 45.1% | -3,098 | +22 |
+| harvester v2 (940.6) | 61 | 52.5% | -1,673 | +1 |
+| harvester v1 (379.2) | 19 | **100.0%** | **+115,867** | +125,042 |
+
+`run_panel.py` therefore defaults to `--band latest` and always prints this table. Pooling bands
+is the same error as averaging structural zeros: it inflates `n` with games that carry no
+information about the opposition we actually face.
+
+The `delta` control is only meaningful for episodes the candidate itself played. Against the
+other bands it is not a control at all -- it measures the current agent against an older one.
 
 ### Older results, measured against the wrong opponent
 
