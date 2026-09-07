@@ -295,6 +295,13 @@ Mind its coverage -- crawling is priority-based, not uniform, so a given team's 
 be near-complete or nearly absent, and per-submission counts must be weighted with
 `per_submission_coverage.csv` before being read as frequencies.
 
+`--split a|b` scores only half the band, taking alternating records from the id-sorted list, so
+a config chosen on one half can be confirmed on the other. Alternating rather than cutting the
+band in two: a submission starts at rating 600 and climbs, so a band's two halves *in time
+order* are different opposition -- sampling a band's first 24 games once showed 17W-7L against
+the band's true 48.3%. Sweeping many configs against one band and shipping the best is the
+selection bias this file already documents one level up.
+
 `--seat 0|1` restricts the panel to episodes where our side held that seat. A candidate that
 replays a recorded stream is only that policy in the seat it was recorded in; the flag exists
 so a seat-0 route is never scored on games our side played from seat 1. In practice routes
@@ -628,10 +635,13 @@ tools/run_panel.py               scores an agent against the real opponents we f
 tools/harvest_episodes.py        pulls our ranked episodes, keeps both action streams
 tools/verify_replay.py           panel self-test: a replay must reproduce its own banks
 tools/bake_route.py              writes a harvested route into main.py's _TRACE, with provenance
+tools/corpus_records.py          pulls action streams out of the public corpus's replay shards
 tools/build_submission.py        flattens kaggriculture_agent/ into a single-file main.py
 tests/                           engine-constant parity and agent robustness
 data/                            replays and model weights (gitignored, large)
   episodes/                      harvested opponent records, one json per episode
+  corpus/                        public corpus replay shards (replays_*.parquet)
+  corpus_routes/                 candidate backbones extracted from those shards
 ```
 
 `kaggriculture_agent/` is written flatten-safe: modules may import only the standard library
