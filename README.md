@@ -19,22 +19,39 @@ submissions actually faced:
 
 | panel band | n | win rate | margin | paired delta vs the old tape |
 |---|---:|---:|---:|---|
+| **56063196 (the band we play now)** | **87** | **48.3%** | **+5,750** | — (this agent played it) |
 | 55969317 (selected on) | 92 | 95.7% | +46,160 | **+50,707 [+45,509, +55,904]** |
 | 55948314 (held out) | 102 | 98.0% | +45,495 | +48,615 [+43,462, +53,769] |
 | 55935528 (held out) | 62 | **100.0%** (62-0) | +46,889 | +48,680 [+43,033, +54,328] |
 
-The first row is the shipped artifact; the two held-out rows were measured on the bare route,
-which differs from it by the +68 coins the market layer contributes (below). The tape scored
+**Read the first row, not the second.** The route scored 1,836.9 on the ladder against the
+previous submission's 897.8, and then matchmaking handed it opposition to match. The three
+lower rows describe bands this agent no longer plays; they are the selection evidence, kept
+because a selection record is worth keeping, not a description of current strength. Near 50%
+on your own band is the equilibrium rating-aware matchmaking produces, not an achievement
+and not a failure -- see `../ai/analysis/gap-diagnosis.md` for what the in-band spread says.
+
+The second row is the shipped artifact; the two held-out rows were measured on the bare route,
+which differs from it by the +68 coins the market layer contributed **on that band** (below).
+That +68 is an old-band number and is not evidence about current strength; see
+`../ai/analysis/decomposition.txt` for the same decomposition re-measured on band 56063196. The tape scored
 41.3% on the first of those bands. Both held-out bands land within ~2,000 coins of the band
 the route was selected on, so the effect is not selection bias, and the
 baked artifact reproduces its own measurement to the coin: `run_panel.py --a main.py` returns
 the same 88W-4L and +50,707 as the `route_variant.py` it was baked from. That equality is the
 artifact's self-test -- a bake that decodes to a different stream fails it.
 
-**cleo's market layer is along for the ride.** The same route with the market layer stripped
-scores +50,639 against +50,707 with it: **+68 coins**, on a ~50,000 effect. It is kept because
-keeping it is the smaller diff and it is already tested, not because it earns its place. A
-future session wanting a smaller artifact can delete it on this evidence.
+**cleo's market layer is along for the ride.** On the old band, the same route with the layer
+stripped scored +50,639 against +50,707 with it: **+68 coins** on a ~50,000 effect. On the
+current band the layer and the step-717 terminal handoff together are worth **+139 coins and
+flip zero games** -- 42W-45L either way, game for game -- which fails this file's own
+acceptance bar on its first clause, since the win rate does not move at all. It is kept
+because keeping it is the smaller diff and it is already tested, not because it earns its
+place. A future session wanting a smaller artifact can delete it on this evidence.
+
+`route_variant.py` also reproduces `main.py` at exactly `+0` on band 56063196 -- the baked
+blob still decodes to the stream it was baked from, now checked on a band it was never
+measured on.
 
 Two of its premises looked like they had moved with the tape. Measured, they had not.
 
@@ -55,6 +72,39 @@ value -- while the route's rows 717-718 are fixed `CARE`/movement plus blanket `
 for the farm *its* episode had. After 717 turns against a different opponent, that is not our
 farm. The observation-driven controller is the more robust of the two, and its contribution is
 inside the measured +68.
+
+**A known defect: the farm can die and never recover.** In 2 of the 87 in-band panel games
+the agent banked ~0 and ~12,588 against opponents banking 157,635 and 118,780. Both finished
+`DONE`, not `ERROR`, and the panel's `+0` control means these are the ladder results, not a
+harness artifact.
+
+The chain is **queue order under cash scarcity**, not a missing re-hire. The engine clears
+`farm["hands"] = []` at the end of every day, so all agents re-hire each morning and the
+route does queue its `HIRE`s -- but on 29 of its days it queues `BUY_SEED` orders *ahead* of
+them. A turn's market queue resolves in order and the engine silently drops whatever the farm
+cannot afford. So when the opening leaves the purse thin -- `BUY_PRODUCT WHEAT 43` at turn 1,
+then `SELL WHEAT 38` and five `HIRE`s at turn 2, landing at ~6 coins -- the seeds take the
+money and the hires fail on a cost of **1 coin** (`_hire_cost` is `fib(hires_today)`, from 1).
+A farm with no hands earns almost nothing, so the next morning is poorer still: the lock is
+bankruptcy below the price of a single hand. In the worst case 619 of 719 turns were spent
+commanding hands that no longer existed, plants decayed 18 -> 9 -> 0, livestock 4 -> 0.
+
+Measured frequency: 3 of 30 games show workforce loss, 1 of 30 is catastrophic. It is worth
+~1.1 points of win rate (48.3% -> 49.4% excluding those two games) but a large share of the
+mean margin (+5,750 -> +8,989), which is why it shows up as an outlier rather than as a
+trend. See `../ai/analysis/gap-diagnosis.md`.
+
+`_fund_labour` in `main.py` addresses this: when the arithmetic says the buys queued ahead of
+a `HIRE` would starve it, the hires are lifted past them. Sells keep the front of the queue --
+they fund everything behind them, which is the tier-9 lesson and it still binds. It is
+**prevention only**: it reorders a queue that already contains a `HIRE`, and does nothing for
+a farm already at zero with no `HIRE` queued. Recovery from that state is not implemented and
+remains open.
+
+Related, and separate: `main.py` has **no `align_hands`**, unlike `replay_agent.py` and
+`route_variant.py`. Every `align_hands` measurement in this file was taken through those
+variants, never through the shipped artifact. On healthy games the gap costs almost nothing
+(0 idle hand-turns across 30 games); it is the dead-farm games where it compounds.
 
 **Still a screen, not a verdict.** Every panel opponent is a frozen replay that cannot react
 to us, and prices here move on both players' volume. See "Measurement discipline" below.
@@ -231,6 +281,20 @@ RV_RECORD=data/episodes/105940728.json RV_SEAT=1 \
     .venv/bin/python tools/run_panel.py --a kaggriculture_agent/route_variant.py --workers 4
 ```
 
+**A second, much larger source of opponents.** `georgymamarin/kaggriculture-episodes` is a
+public, daily-refreshed collection of the same public episode data -- 100,027 public episodes
+with, per seat, the final bank, the **skill rating right after that game**, and prefix hashes
+over the action stream. Its small CSVs are mirrored into `../ai/research/corpus/`; the
+replays themselves live in monthly parquet shards that nothing here reads yet.
+
+It matters because our own match history can only ever contain opponents at our own rating.
+The corpus contains every band, so "which opponents does a candidate have to beat" stops
+being capped by our current score. Its rules standing is the same as the replays above:
+public episode data under 2.11, external data under 2.6.a, and nothing is read at runtime.
+Mind its coverage -- crawling is priority-based, not uniform, so a given team's history may
+be near-complete or nearly absent, and per-submission counts must be weighted with
+`per_submission_coverage.csv` before being read as frequencies.
+
 `--seat 0|1` restricts the panel to episodes where our side held that seat. A candidate that
 replays a recorded stream is only that policy in the seat it was recorded in; the flag exists
 so a seat-0 route is never scored on games our side played from seat 1. In practice routes
@@ -257,11 +321,15 @@ against it. Replaying **the agent that actually played the band** must come back
 `run_league.py --a closer_cleo.py --pool closer_cleo.py` provides. A non-zero delta there means
 the harvest, the seed, or the agent is nondeterministic, and nothing downstream is trustworthy.
 
-That agent is no longer `main.py`. The bands here were played by the pre-route-swap submission
-(cleo's tape plus the front-run repair), built at 2c16da0 and unchanged through 6b7b1f9, so
-`git show 2c16da0:main.py` is the control file; run the control
-against that file, not against whatever `main.py` currently holds. Every new submission
-re-points this control at itself once its episodes are harvested.
+**The control now points at `main.py` itself.** Submission `56063196`'s 87 episodes are
+harvested, and `run_panel.py --a main.py --band 56063196` returns `delta +0 [+0, +0]` on all
+87 -- the current artifact reproducing its own ladder games to the coin. That is the live
+control; run it before trusting any new panel number.
+
+The three older bands were played by the pre-route-swap submission (cleo's tape plus the
+front-run repair), built at 2c16da0 and unchanged through 6b7b1f9, so `git show
+2c16da0:main.py` is the control file *for those bands only*. Every new submission re-points
+this control at itself once its episodes are harvested.
 
 **Sizing the run.** Memory is the constraint, not cores: one episode holds ~240 MB, and on a
 box with under a gigabyte free the run does not fail, it swaps. A full band at one worker is
@@ -353,20 +421,34 @@ finding, not the winner.
 **The two things checked before baking anything.** A route replayed off its own episode must
 still be executable: `align_hands` (which pads or trims the hand list to the hands the episode
 actually has) fired **0 times in 719 turns** across four games with the winning route, so its
-measured strength is the route itself and not a repair layer. And a route must not be
+measured strength is the route itself and not a repair layer. *That check was run through
+`route_variant.py`, and it does not describe the shipped artifact* -- `main.py` has no
+`align_hands` at all. Re-measured on band 56063196 the shipped file mismatches its hand list
+on 3 of 30 games, always as surplus commands the engine drops, never as an idle hand we own;
+the one game where it runs away is the dead-farm case above. And a route must not be
 seed-locked: the engine's seed drives only weed spawns and the town's shop-unlock draw, so a
 route transfers, which the first probe confirmed at +21,329 in the seat opposite the one it
 was recorded in.
 
-**Why there is no event router.** The published meta switches between continuations on
-observable shop unlocks, and that structure exists in our panel too: the 276 harvested routes
-fall into lineage families sharing exact action prefixes -- the largest is 26 routes identical
-through step 88, branching at steps 96, 118, 162, 229, 260 and 288, which track the day-3,
-day-6 and day-8 shop unlocks. Route-switching is only safe inside such a family, because two
-routes with a common action prefix have built the same farm. But the family is headed by
-104972731 at +15,590, and **both leading routes have zero siblings**. A continuation tree here
-would have to be built over a backbone starting ~35,000 behind. Recorded so the next session
-does not rediscover the families and assume they are an opportunity.
+**Why there was thought to be no event router -- and what a larger sample says.** This file
+used to conclude that a continuation tree was not worth building. That conclusion was drawn
+from our own 276 harvested records: they fall into lineage families sharing exact action
+prefixes, the largest 26 routes identical through step 88, but the family was headed by
+104972731 at +15,590 and **both leading routes had zero siblings**, so a tree would sit on a
+backbone starting ~35,000 behind.
+
+**That was a small-sample result and it does not survive.** Measured over 92,342 seat-games
+in the public corpus (`georgymamarin/kaggriculture-episodes`, post-Aug-15 engine), the ladder
+shares one opening across **30,255 seat-games**, and 14,032 are still byte-identical at turn
+100. Families do not thin out until ~turn 300. The old reasoning was sound for 276 records;
+the sibling scarcity was an artifact of the sample, not a property of the ladder.
+
+What the corpus also shows is that the top of the ladder is **not** running a fixed tree of
+719-action routes. Grouping by `submission_id` at rating >=2600, a single submission emits a
+distinct action stream in **every game** by turn 719 (0 of 6 submissions frozen past turn
+200), and the divergence lands in the market/purchase queue with `farmer` and `hands`
+identical. The structure to copy is a frozen backbone plus a *reactive* endgame, not a router
+over more tapes. See `../ai/analysis/gap-diagnosis.md`.
 
 ### Against opponents that react
 

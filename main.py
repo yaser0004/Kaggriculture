@@ -632,8 +632,90 @@ def _sell_priority(order, obs, step=0):
     return float(unit) * float(qty) * race
 
 
-def agent(obs, config=None):
-    """c27 with its SELL layer partially replaced by the market controller."""
+def _hire_run_cost(hires_already_today, count):
+    """Cost of the next `count` hires. The engine prices the n-th hire of a day at
+    fib(n) with fib starting 1, 1, 2, 3, 5 -- so a morning's first hands are nearly
+    free and promoting them past a seed order costs almost nothing."""
+    total = 0
+    a, b = 1, 1
+    for _ in range(max(0, int(hires_already_today))):
+        a, b = b, a + b
+    for _ in range(max(0, int(count))):
+        total += a
+        a, b = b, a + b
+    return total
+
+
+def _cash_raised(orders, obs):
+    """Coins this turn's sell orders bring in, priced off the shared curve.
+
+    Deliberately optimistic: it quotes every unit at the current inventory rather than
+    sliding the price down as the sale proceeds, so it over-states proceeds slightly.
+    That is the safe direction here -- over-stating the purse makes the labour guard
+    *less* likely to fire, and firing when the queue was solvent is the failure mode
+    that costs games.
+    """
+    total = 0.0
+    inventory = ((obs.get("market") or {}).get("inventory") or {})
+    for order in orders:
+        if not (isinstance(order, list) and len(order) >= 3 and order[0] == "SELL"):
+            continue
+        item = order[1]
+        if item not in _MP:
+            continue
+        total += _mprice(item, int(inventory.get(item, _I0) or _I0)) * int(order[2] or 0)
+    return total
+
+
+def _fund_labour(action, obs):
+    """Keep the day's hires affordable when the queue's buys would eat the purse.
+
+    The engine resolves a turn's market queue in order and silently drops any order
+    the farm cannot pay for, and it clears every hand at end of day -- so all agents
+    re-hire each morning. This route opens 29 of its days with BUY_SEED orders ahead
+    of its HIREs. With cash to spare that ordering is free. Without it the seeds take
+    the money, the hires fail, and a farm with no hands earns too little to buy the
+    next morning's labour either: one in thirty in-band panel games spiralled that way
+    to a bank of ~0.
+
+    Sells keep the front of the queue. They fund everything behind them in the same
+    queue, which is the tier-9 lesson and it still binds -- this only lifts HIRE past
+    the discretionary buys, and only when the arithmetic says those buys would starve it.
+    """
+    try:
+        if int(obs.get("step", 0) or 0) >= 717:
+            return action          # terminal liquidation; labour no longer pays back
+        orders = list(action.get("market") or [])
+        sells, hires, rest = [], [], []
+        for order in orders:
+            op = order[0] if isinstance(order, list) and order else None
+            (sells if op == "SELL" else hires if op == "HIRE" else rest).append(order)
+        if not hires or not rest:
+            return action
+        farms = obs.get("farms") or []
+        player = int(obs.get("player", 0) or 0)
+        farm = farms[player] if player < len(farms) else {}
+        head = []
+        for order in orders:
+            if isinstance(order, list) and order and order[0] == "HIRE":
+                break
+            head.append(order)
+        # A SELL ahead of the hires funds them, so it has to be credited or the guard
+        # fires on queues that were never in trouble -- 29 of this route's mornings open
+        # with a sell, and treating those as starvation perturbed healthy games and cost
+        # two of them outright.
+        purse = (float(farm.get("money", 0) or 0)
+                 + _cash_raised(head, obs)
+                 - _cash_needed(head, obs))
+        if purse >= _hire_run_cost(farm.get("hires_today", 0), 1):
+            return action          # the first hire is funded: leave the route's order alone
+        action["market"] = (sells + hires + rest)[:10]
+    except Exception:
+        pass
+    return action
+
+
+def _market_agent(obs, config=None):
     action = _base_agent(obs, config)
     try:
         step = int(obs.get("step", 0) or 0)
@@ -698,3 +780,12 @@ def agent(obs, config=None):
         return action
     except Exception:
         return action
+
+
+# kaggle_environments loads a file agent as `[v for v in env.values() if callable(v)][-1]`
+# -- the LAST callable defined, not the one named `agent`. So this stays at the bottom of
+# the file, and anything defined after it silently becomes the submission. A guard in
+# tests/test_entrypoint.py asserts that; do not move this without reading it.
+def agent(obs, config=None):
+    """c27 with its SELL layer partially replaced by the market controller."""
+    return _fund_labour(_market_agent(obs, config), obs)
