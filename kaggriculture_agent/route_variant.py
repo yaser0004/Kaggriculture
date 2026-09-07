@@ -17,6 +17,7 @@ module global in the parent never reaches the workers:
 
     RV_RECORD=data/episodes/104972731.json    # required
     RV_SEAT=1                                 # whose stream in that record
+    RV_SET="_SORT_KEY=gross,_RACE_WEIGHT=0.5"  # rebind any main.py market constant
 
 This is a measurement tool and it reads a record from disk. A submission may not
 (competition rules 2.12, No Ingress or Egress); the route ships baked into the
@@ -76,8 +77,67 @@ def _load_route():
     return stream
 
 
+def _coerce(current, raw):
+    """Coerce a string to the type the constant currently holds."""
+    if isinstance(current, bool):
+        return raw.strip().lower() in ("1", "true", "yes", "on")
+    if isinstance(current, int) and not isinstance(current, bool):
+        return int(raw)
+    if isinstance(current, float):
+        return float(raw)
+    if isinstance(current, tuple):
+        return tuple(json.loads(raw))
+    if isinstance(current, (dict, list)):
+        return json.loads(raw)
+    return raw
+
+
+def _split_assignments(spec):
+    """Split on commas, except those inside a JSON value.
+
+    A fragment starts a new assignment only when it looks like `_NAME=`; anything
+    else is a continuation of the value being accumulated. Same rule as
+    market_variant.py's MV_SET, kept identical so one sweep syntax covers both.
+    """
+    parts, buf = [], ""
+    for fragment in spec.split(","):
+        if buf and not (fragment.lstrip()[:1] == "_" and "=" in fragment):
+            buf += "," + fragment
+            continue
+        if buf:
+            parts.append(buf)
+        buf = fragment
+    if buf:
+        parts.append(buf)
+    return parts
+
+
+def _apply_overrides(module):
+    """Rebind main.py's market constants from RV_SET, for sweeping the layer.
+
+    The knobs the reference layer ships -- _SORT_KEY, _RACE_WEIGHT, _SELLS_FIRST,
+    _PROMOTE, _SHED_PRESSURE and the rest -- were all swept once against closer_cleo,
+    which README.md now records as the wrong opponent. Re-running them against the
+    in-band panel needs no new controller, only a way to rebind the constants a
+    forked worker will see.
+    """
+    spec = os.environ.get("RV_SET", "").strip()
+    if not spec:
+        return {}
+    applied = {}
+    for part in _split_assignments(spec):
+        name, _, raw = part.partition("=")
+        name = name.strip()
+        if not name or not hasattr(module, name):
+            raise ValueError(f"RV_SET: no such constant {name!r} in main.py")
+        setattr(module, name, _coerce(getattr(module, name), raw.strip()))
+        applied[name] = getattr(module, name)
+    return applied
+
+
 _CC = _load_main()
 _CC._TRACE = _load_route()
+OVERRIDES = _apply_overrides(_CC)
 
 
 def agent(obs, config=None):

@@ -106,6 +106,8 @@ def main():
                          "current rating band), 'all', or a comma-separated list of ids")
     # Memory, not cores, is the constraint: one episode holds ~240 MB and the box
     # swaps long before it saturates nproc. See README, "Sweeping the field plan".
+    ap.add_argument("--split", choices=("a", "b"), default=None,
+                    help="score only half the band: 'a' selects on it, 'b' confirms")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--json-out", default=None)
     args = ap.parse_args()
@@ -138,8 +140,17 @@ def main():
         records = [r for r in records if seat_of[r] == args.seat]
         if not records:
             ap.error(f"no records in band {args.band!r} where we held seat {args.seat}")
+    # Sweeping many configs against one band and shipping the best is selection bias --
+    # the same error as picking a route on the band it was selected on. --split takes
+    # alternating records from the id-sorted band, so a config can be chosen on one half
+    # and confirmed on the other. Alternating rather than cutting in two on purpose: a
+    # submission starts at rating 600 and climbs, so the first and second halves of a band
+    # in time order are different opposition, while alternating halves are not.
+    if args.split:
+        records = records[0::2] if args.split == "a" else records[1::2]
     records = records[:args.limit]
-    print(f"band {args.band}: submissions {', '.join(sorted(keep))}  ({len(records)} records)")
+    half = f" split {args.split}" if args.split else ""
+    print(f"band {args.band}{half}: submissions {', '.join(sorted(keep))}  ({len(records)} records)")
     agent_path = os.path.abspath(args.a)
     jobs = [(agent_path, r, args.me) for r in records]
 
