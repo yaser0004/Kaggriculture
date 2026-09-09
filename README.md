@@ -12,46 +12,59 @@ dataset (`closer_cleo.py`), with its field plan replaced by a harvested ladder r
 repaired function. The clone detection, the terminal handling and the market layer are the
 reference agent's, untouched.
 
-**The route is what wins.** `_TRACE` no longer holds the dataset's shared meta line. It holds
-the 719-action stream team *Kaggriculture Agent* played from seat 1 of episode 105940728,
-downloaded with `kaggle competitions replay`. Scored against the opponents our own
-submissions actually faced:
+**The route is what wins.** `_TRACE` holds the 719-action stream team *Ryoya Tsuruoka*
+played from seat 1 of episode 105183038, replayed from whichever seat we are dealt. It
+replaces the 105940728 route the previous submission carried. Scored against the opponents
+our own submissions actually faced:
 
-| panel band | n | win rate | margin | paired delta vs the old tape |
-|---|---:|---:|---:|---|
-| **56063196 (the band we play now)** | **87** | **48.3%** | **+5,750** | — (this agent played it) |
-| 55969317 (selected on) | 92 | 95.7% | +46,160 | **+50,707 [+45,509, +55,904]** |
-| 55948314 (held out) | 102 | 98.0% | +45,495 | +48,615 [+43,462, +53,769] |
-| 55935528 (held out) | 62 | **100.0%** (62-0) | +46,889 | +48,680 [+43,033, +54,328] |
+| candidate on band 56063196 (n=87) | win rate | Wilson 95% | paired margin vs shipped |
+|---|---:|---:|---|
+| **105183038 (this artifact)** | **67.8%** (59W-28L) | [57.4%, 76.7%] | **+763 [-6,785, +8,310]** |
+| 105940728 (what is on the ladder now) | 48.3% (42W-45L) | [37.9%, 58.7%] | -- |
 
-**Read the first row, not the second.** The route scored 1,836.9 on the ladder against the
-previous submission's 897.8, and then matchmaking handed it opposition to match. The three
-lower rows describe bands this agent no longer plays; they are the selection evidence, kept
-because a selection record is worth keeping, not a description of current strength. Near 50%
-on your own band is the equilibrium rating-aware matchmaking produces, not an achievement
-and not a failure -- see `../ai/analysis/gap-diagnosis.md` for what the in-band spread says.
+McNemar over the paired games: **25 loss->win against 8 win->loss, p = 0.0046.**
 
-The second row is the shipped artifact; the two held-out rows were measured on the bare route,
-which differs from it by the +68 coins the market layer contributed **on that band** (below).
-That +68 is an old-band number and is not evidence about current strength; see
-`../ai/analysis/decomposition.txt` for the same decomposition re-measured on band 56063196. The tape scored
-41.3% on the first of those bands. Both held-out bands land within ~2,000 coins of the band
-the route was selected on, so the effect is not selection bias, and the
-baked artifact reproduces its own measurement to the coin: `run_panel.py --a main.py` returns
-the same 88W-4L and +50,707 as the `route_variant.py` it was baked from. That equality is the
-artifact's self-test -- a bake that decodes to a different stream fails it.
+**This clears the acceptance bar on one clause of two.** The Wilson lower bound is 57.4%,
+above 50%, so clause 1 passes. The paired-margin CI spans zero, so clause 2 fails. Read that
+as what it is: the candidate converts games without banking more coins. It is not trading
+coins for wins -- the margin point estimate is +763 -- it is coin-neutral and ahead on
+conversions.
+In a competition scored on wins rather than bank, that is the useful direction, but it is
+half a bar, not a whole one, and this file does not get to quietly redefine the bar it wrote.
+
+**The band is the soft half.** `data/episodes/` holds the first 87 of the 276 episodes
+submission 56063196 has now played -- the ones from its climb off the default 600, harvested
+when only 84 existed. The opposition in them is therefore weaker than what the agent draws
+today. The paired comparison is still valid, because both agents play identical records, but
+the *magnitude* above should not be read as a forecast. Re-harvesting the remaining ~189
+episodes is the honest next measurement and needs no new submission.
+
+**The ladder score is decaying.** 56063196 scored 1,841.7 on arrival and 1,836.9 once
+settled at 84 games; at 276 games it reads **1,744.2**. No resubmission happened in between,
+so that is 192 further games costing 93 points. Any comparison in this file against "1837"
+describes a number the agent no longer holds.
+
+**One route serves both seats, and the seat-0 route was worse.** A seat-0 recording
+(Ryoya Tsuruoka seat 0, episode 105134324) was baked alongside this one behind a `_trace(obs)`
+resolver. Removing it took seat 0 from **30/48 to 34/48** and the band from 55W-32L to
+59W-28L. Its source episode also finished 169,771/0 against an opponent that had died, which
+is the free-win contamination `tools/harvest_episodes.py` drops on purpose.
+
+**The control that said otherwise was not a control.** A `route_variant.py` sweep injecting
+105183038 scored 55W-32L and matched the two-seat artifact in all 87 games, which read as
+proof the seat split was neutral. It was not: `route_variant.py` patches `_TRACE` and only
+`_TRACE`, so while `main.py` carried a resolver, every seat-0 game ignored `RV_RECORD` and
+replayed the baked `_TRACE0`. The sweep agreed with the artifact because it *was* the
+artifact. This is the same failure shape as the entry-point landmine below -- an override that
+silently does nothing and reports a clean number -- and `route_variant.py` now raises on any
+`_TRACE*` global beside `_TRACE` rather than measuring a no-op.
 
 **cleo's market layer is along for the ride.** On the old band, the same route with the layer
-stripped scored +50,639 against +50,707 with it: **+68 coins** on a ~50,000 effect. On the
-current band the layer and the step-717 terminal handoff together are worth **+139 coins and
-flip zero games** -- 42W-45L either way, game for game -- which fails this file's own
-acceptance bar on its first clause, since the win rate does not move at all. It is kept
-because keeping it is the smaller diff and it is already tested, not because it earns its
-place. A future session wanting a smaller artifact can delete it on this evidence.
-
-`route_variant.py` also reproduces `main.py` at exactly `+0` on band 56063196 -- the baked
-blob still decodes to the stream it was baked from, now checked on a band it was never
-measured on.
+stripped scored +50,639 against +50,707 with it: **+68 coins** on a ~50,000 effect. On band
+56063196 the layer and the step-717 terminal handoff together were worth **+139 coins and
+flipped zero games** under the previous route -- 42W-45L either way, game for game -- which
+fails this file's own acceptance bar on its first clause. It is kept because keeping it is the
+smaller diff and it is already tested, not because it earns its place.
 
 Two of its premises looked like they had moved with the tape. Measured, they had not.
 
@@ -183,12 +196,15 @@ came from after the fact is impossible.
 
 | field | value |
 |---|---|
-| episode | 105940728 |
-| team | Kaggriculture Agent |
+| episode | 105183038 |
+| team | Ryoya Tsuruoka |
 | seat | 1 |
-| our submission in that episode | 55948314 |
-| episode seed | 1468242428 |
-| recorded banks | Mohammad Yaser Hussain 92,988 / Kaggriculture Agent 133,474 |
+| episode seed | 1160306773 |
+| recorded banks | maxout 130,519 / Ryoya Tsuruoka 130,322 |
+
+The route this replaced, kept for the record: episode 105940728, team *Kaggriculture Agent*,
+seat 1, seed 1468242428, recorded banks Mohammad Yaser Hussain 92,988 / Kaggriculture Agent
+133,474.
 
 This is **behavioural** provenance: a record of legal public play, not the other team's source
 code, which we have never seen. Rule 2.11 makes every episode replay -- "including the actions
@@ -275,9 +291,9 @@ opponents.
 .venv/bin/python tools/run_panel.py --a main.py --workers 4
 
 # a harvested route as the candidate, rather than as the opposition
-RA_RECORD=data/episodes/105940728.json RA_SEAT=1 \
+RA_RECORD=data/corpus_routes/105183038.json RA_SEAT=1 \
     .venv/bin/python tools/run_panel.py --a kaggriculture_agent/replay_agent.py --workers 4
-RV_RECORD=data/episodes/105940728.json RV_SEAT=1 \
+RV_RECORD=data/corpus_routes/105183038.json RV_SEAT=1 \
     .venv/bin/python tools/run_panel.py --a kaggriculture_agent/route_variant.py --workers 4
 ```
 
@@ -404,6 +420,11 @@ their solution, so record provenance (episode id, team, seat) for anything reuse
 ## What has been tested
 
 ### The route backbone
+
+This sweep is **superseded** for the current artifact: it selected 105940728 on band 55969317,
+and the route that ships now (105183038) was selected later out of the public corpus and scored
+on band 56063196 -- see *What ships today*. The table is kept because a selection record is
+worth keeping.
 
 Ten harvested routes, chosen as the highest recorded bank per team across all 276 records,
 each scored as our candidate against the full 92-game latest band. Every route replays through
@@ -702,7 +723,7 @@ against `nproc`.
 ```bash
 .venv/bin/python -m pytest tests/ -q                    # parity, robustness, the baked route
 .venv/bin/python tools/bake_route.py \
-    --record data/episodes/105940728.json --seat 1      # rewrite main.py's field plan
+    --record data/corpus_routes/105183038.json --seat 1  # rewrite main.py's field plan
 tar czf submission.tar.gz main.py                       # the submission is that one file
 ```
 

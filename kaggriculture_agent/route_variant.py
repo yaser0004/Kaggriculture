@@ -137,6 +137,17 @@ def _apply_overrides(module):
 
 _CC = _load_main()
 _CC._TRACE = _load_route()
+
+# main.py must read its field plan from `_TRACE` alone. A seat-conditioned resolver once
+# shadowed this injection: `_TRACE0` stayed unpatched, so every seat-0 game silently replayed
+# the baked route instead of RV_RECORD. The sweep still produced a clean-looking panel, which
+# is the dangerous part -- it read as a control that agreed with the artifact. Fail loudly.
+_shadow = [n for n in dir(_CC) if n.startswith("_TRACE") and n != "_TRACE"]
+if _shadow:
+    raise RuntimeError(
+        "main.py exposes " + ", ".join(_shadow) + " beside _TRACE; this variant patches only "
+        "_TRACE, so those seats would replay the baked route and the sweep would be a no-op"
+    )
 OVERRIDES = _apply_overrides(_CC)
 
 

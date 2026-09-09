@@ -49,7 +49,7 @@ def _ops(action):
     return [o[0] for o in (action.get("market") or []) if isinstance(o, list) and o]
 
 
-def _starved_step(submission):
+def _starved_step(submission, seat):
     """A route step that queues a BUY ahead of a HIRE -- the shape that traps."""
     for step, recorded in enumerate(submission._TRACE):
         ops = [o[0] for o in (recorded.get("market") or []) if isinstance(o, list) and o]
@@ -58,9 +58,10 @@ def _starved_step(submission):
     pytest.skip("this route never queues a BUY ahead of a HIRE")
 
 
-def test_hire_precedes_buys_when_cash_is_short(submission):
-    step = _starved_step(submission)
-    ops = _ops(submission.agent(_obs(step, money=1)))
+@pytest.mark.parametrize("seat", (0, 1))
+def test_hire_precedes_buys_when_cash_is_short(submission, seat):
+    step = _starved_step(submission, seat)
+    ops = _ops(submission.agent(_obs(step, money=1, player=seat)))
     assert "HIRE" in ops, "a handless farm must still try to hire"
     buys = [i for i, op in enumerate(ops) if op.startswith("BUY")]
     assert not buys or ops.index("HIRE") < min(buys), (
@@ -70,10 +71,11 @@ def test_hire_precedes_buys_when_cash_is_short(submission):
 def test_sells_still_lead_the_queue(submission):
     """Sells fund the hires that follow them, so promoting labour must not
     displace them -- that is the tier-9 lesson and it still binds."""
+    seat = 1
     for step, recorded in enumerate(submission._TRACE):
         ops_in = [o[0] for o in (recorded.get("market") or []) if isinstance(o, list) and o]
         if "SELL" in ops_in and "HIRE" in ops_in:
-            ops = _ops(submission.agent(_obs(step, money=1)))
+            ops = _ops(submission.agent(_obs(step, money=1, player=seat)))
             if "SELL" in ops and "HIRE" in ops:
                 assert ops.index("SELL") < ops.index("HIRE"), (
                     f"step {step}: a SELL must still resolve before a HIRE, got {ops}")
@@ -81,11 +83,12 @@ def test_sells_still_lead_the_queue(submission):
     pytest.skip("this route never queues a SELL and a HIRE on the same turn")
 
 
-def test_rich_farm_keeps_the_route_order(submission):
+@pytest.mark.parametrize("seat", (0, 1))
+def test_rich_farm_keeps_the_route_order(submission, seat):
     """The guard is for cash starvation only. With money to spare the queue must
     come back exactly as the route wrote it, or the fix is a behaviour change."""
-    step = _starved_step(submission)
+    step = _starved_step(submission, seat)
     recorded = [list(o) for o in (submission._TRACE[step].get("market") or [])]
-    got = submission.agent(_obs(step, money=100000)).get("market") or []
+    got = submission.agent(_obs(step, money=100000, player=seat)).get("market") or []
     assert [list(o) for o in got] == recorded, (
         f"step {step}: a solvent farm must keep the route's own order")
