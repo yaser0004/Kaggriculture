@@ -19,6 +19,22 @@ volume on shared curves, so every price realised against it is off by an amount
 whose sign is not predictable. Treat the panel as a screen. The ladder is the
 verdict. See "Measurement discipline" in README.md.
 
+**Scoring above our own band.** `--as-seat N` drops the `--me` lookup and plays seat N of
+every record against the other seat's recorded stream. That admits corpus episodes we
+never played, which is the only way to ask whether a candidate can *climb* rather than
+hold the band matchmaking hands it. Read the numbers differently there: `recorded_me` is
+the bank of the (stronger) player whose seat we took, so `delta` answers "did we beat the
+player who actually sat here, against this same opponent". It flatters us -- that player
+faced a live opponent and we face a recording that cannot react to us -- so treat it as a
+direction finder and let the own-band panel decide what ships.
+
+**`--sample` measures, `--limit` does not.** `--limit` slices `records[:n]` after the
+id sort, i.e. the band's *earliest* episodes -- and a submission enters the ladder at
+rating 600 and climbs, so those are its weakest opposition. It is a smoke-test knob and
+must never carry a number anyone reads. `--sample N` takes N evenly-spaced records from
+the same sorted list, deterministically, so a subset is representative of the band's whole
+rating arc. The two are mutually exclusive.
+
 **Mind the rating band.** Matchmaking is rating-aware, so each submission met the
 opposition its own score deserved. Our 379-rated first submission drew opponents
 the current agent beats 19-0 at +116k a game; pooling those with the real ones
@@ -47,16 +63,23 @@ from run_league import mean_ci, sign_test, wilson  # noqa: E402
 
 
 def _episode(job):
-    agent_path, record_path, me = job
+    agent_path, record_path, me, as_seat = job
     from kaggle_environments import make
     from kaggriculture_agent.replay_agent import align_hands, stream_for
 
     with open(record_path) as fh:
         record = json.load(fh)
     teams = record["teams"]
-    if me not in teams:
-        return {"skip": f"{me!r} not in {teams!r}", "record": record_path}
-    our_seat = teams.index(me)
+    if as_seat is None:
+        if me not in teams:
+            return {"skip": f"{me!r} not in {teams!r}", "record": record_path}
+        our_seat = teams.index(me)
+    else:
+        # Corpus episodes are games we never played, so there is no team of ours to look
+        # up. --as-seat names the seat we take and the other side's recorded stream plays
+        # against us. That is the only way to panel opposition above our own band, and
+        # climbing means beating the band above, not holding the one matchmaking gives us.
+        our_seat = as_seat
     opp_seat = 1 - our_seat
 
     stream = stream_for(record, opp_seat)
@@ -93,6 +116,45 @@ def _episode(job):
     }
 
 
+def _panel_index(panel_dir, records):
+    """basename -> [submission_id, teams], cached beside the records.
+
+    Selecting a band needs only two fields of each record, but `json.load` over the whole
+    panel is ~2.3 s of fixed cost on every invocation -- and the screening funnel invokes
+    this script once per candidate, ~1,800 times in its coarse stage, against six games of
+    real work each. The cache is keyed on the exact set of basenames, so harvesting a new
+    record invalidates it rather than being quietly left out, and it is rebuilt from the
+    records themselves whenever it does not match or does not parse.
+    """
+    names = sorted(os.path.basename(p) for p in records)
+    cache = os.path.join(panel_dir, ".index.json")
+    try:
+        with open(cache) as fh:
+            index = json.load(fh)
+        if sorted(index) == names and all(
+                isinstance(v, list) and len(v) == 2 and isinstance(v[1], list)
+                for v in index.values()):
+            return index
+    except (OSError, ValueError, AttributeError, TypeError):
+        pass
+    index = {}
+    for path in records:
+        with open(path) as fh:
+            record = json.load(fh)
+        index[os.path.basename(path)] = [str(record.get("submission_id", "?")),
+                                         list(record.get("teams") or [])]
+    # Two panel runs can share a panel directory, so the scratch name carries the pid:
+    # os.replace is atomic but two processes writing one .part file is not.
+    tmp = f"{cache}.{os.getpid()}.part"
+    try:
+        with open(tmp, "w") as fh:
+            json.dump(index, fh)
+        os.replace(tmp, cache)
+    except OSError:
+        pass        # a panel directory we cannot write to is not a reason to fail the run
+    return index
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--a", required=True, help="path to the candidate agent")
@@ -101,6 +163,10 @@ def main():
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--seat", type=int, choices=(0, 1), default=None,
                     help="only score episodes where our side held this seat")
+    ap.add_argument("--as-seat", type=int, choices=(0, 1), default=None,
+                    help="play this seat of every record and replay the other seat's "
+                         "stream, ignoring --me. For corpus episodes we never played, "
+                         "which is how a candidate is scored against a higher band")
     ap.add_argument("--band", default="latest",
                     help="which submissions' episodes to score: 'latest' (default, the "
                          "current rating band), 'all', or a comma-separated list of ids")
@@ -108,21 +174,33 @@ def main():
     # swaps long before it saturates nproc. See README, "Sweeping the field plan".
     ap.add_argument("--split", choices=("a", "b"), default=None,
                     help="score only half the band: 'a' selects on it, 'b' confirms")
+    ap.add_argument("--sample", type=int, default=None,
+                    help="score N evenly-spaced records of the selection, applied after "
+                         "--band/--seat/--split. The measurement knob; --limit is not")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--json-out", default=None)
     args = ap.parse_args()
+    if args.as_seat is not None and args.seat is not None:
+        # --seat filters records by where *we* sat, which needs --me to be in the record.
+        # --as-seat is for records we are not in at all, so the two cannot both apply.
+        ap.error("--as-seat and --seat are mutually exclusive")
+    if args.sample is not None and args.limit is not None:
+        # --limit takes the band's earliest (weakest) games; letting it slice a sample
+        # would silently turn a measurement back into a smoke test.
+        ap.error("--sample and --limit are mutually exclusive")
+    if args.sample is not None and args.sample < 1:
+        ap.error("--sample must be at least 1")
 
     records = sorted(glob.glob(os.path.join(args.panel, "*.json")))
     if not records:
         ap.error(f"no records in {args.panel}")
 
+    index = _panel_index(args.panel, records)
     submission_of = {}
     seat_of = {}
     for path in records:
-        with open(path) as fh:
-            record = json.load(fh)
-        submission_of[path] = str(record.get("submission_id", "?"))
-        teams = record.get("teams") or []
+        submission, teams = index[os.path.basename(path)]
+        submission_of[path] = submission
         seat_of[path] = teams.index(args.me) if args.me in teams else None
     if args.band == "latest":
         keep = {max(submission_of.values())}
@@ -148,11 +226,19 @@ def main():
     # in time order are different opposition, while alternating halves are not.
     if args.split:
         records = records[0::2] if args.split == "a" else records[1::2]
+    # Evenly spaced over the id-sorted band rather than a head slice or an RNG draw: the
+    # band spans a submission's whole climb from 600, so a subset has to cover that arc,
+    # and it has to be the same subset every run for two stages to be comparable.
+    if args.sample is not None and args.sample < len(records):
+        stride = len(records) / args.sample
+        records = [records[int(i * stride)] for i in range(args.sample)]
     records = records[:args.limit]
     half = f" split {args.split}" if args.split else ""
-    print(f"band {args.band}{half}: submissions {', '.join(sorted(keep))}  ({len(records)} records)")
+    sampled = f" sample {args.sample}" if args.sample else ""
+    print(f"band {args.band}{half}{sampled}: submissions {', '.join(sorted(keep))}  "
+          f"({len(records)} records)")
     agent_path = os.path.abspath(args.a)
-    jobs = [(agent_path, r, args.me) for r in records]
+    jobs = [(agent_path, r, args.me, args.as_seat) for r in records]
 
     t0 = time.time()
     results = []

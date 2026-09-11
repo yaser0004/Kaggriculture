@@ -12,32 +12,52 @@ dataset (`closer_cleo.py`), with its field plan replaced by a harvested ladder r
 repaired function. The clone detection, the terminal handling and the market layer are the
 reference agent's, untouched.
 
-**The route is what wins.** `_TRACE` holds the 719-action stream team *Ryoya Tsuruoka*
-played from seat 1 of episode 105183038, replayed from whichever seat we are dealt. It
-replaces the 105940728 route the previous submission carried. Scored against the opponents
-our own submissions actually faced:
+**The route is what wins.** `_TRACE` holds the 719-action stream team *Sufi Afifi* played
+from seat 0 of episode 107046935, replayed from whichever seat we are dealt. It was chosen by
+screening 1,834 harvested and corpus tapes through a four-stage funnel (see "Screening tapes
+at scale"), and it replaces the 105183038 route the previous submission carried.
 
-| candidate on band 56063196 (n=87) | win rate | Wilson 95% | paired margin vs shipped |
-|---|---:|---:|---|
-| **105183038 (this artifact)** | **67.8%** (59W-28L) | [57.4%, 76.7%] | **+763 [-6,785, +8,310]** |
-| 105940728 (what is on the ladder now) | 48.3% (42W-45L) | [37.9%, 58.7%] | -- |
+Four measurements, three of them independent of the panel it was selected on:
 
-McNemar over the paired games: **25 loss->win against 8 win->loss, p = 0.0046.**
+| test | opponent | result |
+|---|---|---|
+| selection band `56063196`, seat 0 (n=173) | replayed | **165/173 = 95.4%**, +34.7pp over `main.py` |
+| **protected holdout `56119603`, seat 0 (n=35)** | replayed | **33/35 = 94.3%**, +40.0pp, W14/L0, **McNemar p = 1.2e-4** |
+| **head-to-head vs `main.py`, 40 seeds both seats** | **live, reacts** | **92.5%** (74W-6L), paired **+19,664** [+16,270, +23,058], sign p = 2e-8 |
+| seat-1 transplant, band `56063196` (n=141) | replayed | 132/141 = 93.6% |
 
-**This clears the acceptance bar on one clause of two.** The Wilson lower bound is 57.4%,
-above 50%, so clause 1 passes. The paired-margin CI spans zero, so clause 2 fails. Read that
-as what it is: the candidate converts games without banking more coins. It is not trading
-coins for wins -- the margin point estimate is +763 -- it is coin-neutral and ahead on
-conversions.
-In a competition scored on wins rather than bank, that is the useful direction, but it is
-half a bar, not a whole one, and this file does not get to quietly redefine the bar it wrote.
+The holdout band was not read until four finalists had been chosen on the selection band, and
+all four passed it with **zero games flipped to a loss** (the other three: 33/35, 25/29, 25/29,
+p between 1.2e-4 and 2.0e-3). With four finalists the bar was Bonferroni-corrected to
+p < 0.0125; every one cleared it by one to two orders of magnitude. The winner re-ran
+**35/35 reproducible to the coin**.
 
-**The band is the soft half.** `data/episodes/` holds the first 87 of the 276 episodes
-submission 56063196 has now played -- the ones from its climb off the default 600, harvested
-when only 84 existed. The opposition in them is therefore weaker than what the agent draws
-today. The paired comparison is still valid, because both agents play identical records, but
-the *magnitude* above should not be read as a forecast. Re-harvesting the remaining ~189
-episodes is the honest next measurement and needs no new submission.
+**The head-to-head is the measurement that matters most**, because every panel number above is
+scored against a recording that cannot react to us -- this file's own stated limit, and the
+reason the previous route's McNemar p=0.0046 has not yet shown up on the ladder. Against a
+live, reacting `main.py` the route still wins 92.5% and banks +19,664 a game. Its worst
+holdout game banked 50,354 against `main.py`'s worst of 33,591, so it is not trading
+robustness for average.
+
+**What it is not.** A tape cannot react. The top of the leaderboard mostly does not play tapes
+at all: across 58 team-seats belonging to the current top 50, the median common action prefix
+between two games by the same team is **1 action of 719**. Twelve team-seats do replay a fixed
+stream, at LB 2869-2994, so tape replay is viable high up -- but a tape taken from a *reactive*
+team measures nothing, which is why binghua's stream (#6 on the leaderboard, LB 2994) scores
+9.2% here, the worst of all 31 finalists. This route's ceiling is roughly the best player whose
+policy is tape-extractable, not the best player.
+
+**Where we actually stand.** Rank 2000 of 8593 on the public leaderboard, score 1579.2
+(submission `56063196`, 375 ranked games). The top 10% starts at 2321 and the leader is at
+3135. The route's own author, *Sufi Afifi*, currently sits at rank 596 / LB 2468, and the
+other finalists' authors run rank 169-1074 -- so the funnel is selecting lines from players
+600 to 1800 places above us. That is the size of the prize if a replayed tape carries its
+author's strength, and the open question is how much of it does.
+
+**The ladder is still the verdict.** Submission `56119603` cleared this same panel at McNemar
+p = 0.0046 and currently sits at 1530.4 -- below its predecessor's 1579.2, though at 113 games
+against 375 it has not converged and no verdict can be read from it yet. That is the standing
+reason not to treat any number in this section as a forecast.
 
 **The ladder score is decaying.** 56063196 scored 1,841.7 on arrival and 1,836.9 once
 settled at 84 games; at 276 games it reads **1,744.2**. No resubmission happened in between,
@@ -196,15 +216,17 @@ came from after the fact is impossible.
 
 | field | value |
 |---|---|
-| episode | 105183038 |
-| team | Ryoya Tsuruoka |
-| seat | 1 |
-| episode seed | 1160306773 |
-| recorded banks | maxout 130,519 / Ryoya Tsuruoka 130,322 |
+| episode | 107046935 |
+| team | Sufi Afifi |
+| seat | 0 |
+| episode seed | 296865885 |
+| recorded banks | Sufi Afifi 77,652 / Mohammad Yaser Hussain 49,259 |
 
-The route this replaced, kept for the record: episode 105940728, team *Kaggriculture Agent*,
-seat 1, seed 1468242428, recorded banks Mohammad Yaser Hussain 92,988 / Kaggriculture Agent
-133,474.
+That episode is one of our own ranked games: *Sufi Afifi* beat us in it, and the route is the
+stream they played from seat 0. The routes this replaced, kept for the record: episode
+105183038, team *Ryoya Tsuruoka*, seat 1, seed 1160306773, recorded banks maxout 130,519 /
+Ryoya Tsuruoka 130,322; and before it episode 105940728, team *Kaggriculture Agent*, seat 1,
+seed 1468242428, recorded banks Mohammad Yaser Hussain 92,988 / Kaggriculture Agent 133,474.
 
 This is **behavioural** provenance: a record of legal public play, not the other team's source
 code, which we have never seen. Rule 2.11 makes every episode replay -- "including the actions
@@ -291,9 +313,9 @@ opponents.
 .venv/bin/python tools/run_panel.py --a main.py --workers 4
 
 # a harvested route as the candidate, rather than as the opposition
-RA_RECORD=data/corpus_routes/105183038.json RA_SEAT=1 \
+RA_RECORD=data/episodes/107046935.json RA_SEAT=0 \
     .venv/bin/python tools/run_panel.py --a kaggriculture_agent/replay_agent.py --workers 4
-RV_RECORD=data/corpus_routes/105183038.json RV_SEAT=1 \
+RV_RECORD=data/episodes/107046935.json RV_SEAT=0 \
     .venv/bin/python tools/run_panel.py --a kaggriculture_agent/route_variant.py --workers 4
 ```
 
@@ -317,6 +339,20 @@ band in two: a submission starts at rating 600 and climbs, so a band's two halve
 order* are different opposition -- sampling a band's first 24 games once showed 17W-7L against
 the band's true 48.3%. Sweeping many configs against one band and shipping the best is the
 selection bias this file already documents one level up.
+
+`--sample N` scores N evenly-spaced records of whatever the other flags selected, applied
+last. It exists because screening at scale runs the panel once per candidate and cannot
+afford the full band every time. **`--limit` is not its cheap equivalent**: it slices
+`records[:n]` after the id sort, so it takes the band's *earliest* episodes -- and a
+submission enters the ladder at 600 and climbs, so those are its weakest opposition. Every
+number `--limit` produces is biased upward. It is a smoke-test knob; the two flags are
+mutually exclusive so a measurement cannot accidentally be run under it.
+
+Selecting a band needs only two fields per record but `json.load` over the whole panel is
+~2.3 s, paid on every invocation -- negligible for one run, an hour and a quarter across a
+1,800-candidate screen. `run_panel.py` therefore caches those fields in `<panel>/.index.json`,
+keyed on the exact set of record basenames, and rebuilds it whenever a record is added or the
+file does not parse. Delete it freely; it is a cache, not state.
 
 `--seat 0|1` restricts the panel to episodes where our side held that seat. A candidate that
 replays a recorded stream is only that policy in the seat it was recorded in; the flag exists
@@ -363,6 +399,97 @@ orders on the recorded turns whatever we do, and prices in this game are driven 
 players' volume on shared curves -- so every price realised against a replayed opponent is off by
 an amount whose sign is not predictable in advance. The panel is a **screen**. The ladder is the
 verdict. Do not let it become the new `vs pass`.
+
+### Screening tapes at scale
+
+Selecting a backbone by any property we can read off metadata is now measured dead. Of 60
+candidates ranked by the rating their submission carried into the game, **0 beat baseline**
+and 0 had more games flipped to a win than to a loss. Correlating those 60 against their
+static features (Spearman, n=60) says why:
+
+| feature | rho vs panel win rate |
+|---|---:|
+| episode_id (recency) | **+0.591** |
+| sell units | +0.330 |
+| pre-game rating | **-0.267** |
+
+Rating is *anti*-predictive. By era the panel win rate runs 90xxxxxx 11.2%, 91xxxxxx 11.3%,
+92xxxxxx 18.7%, 93xxxxxx 20.8%. Whatever makes a tape good is not in any metadata we hold,
+and the only selector known to work is a panel run -- so the answer is to stop proxying and
+screen at scale, ordering the pool by the one feature that correlates.
+
+The pool is 1,834 tapes: 600 September episodes sampled evenly per day from the on-disk
+shard, both seats, plus the opponent tape from all 634 clean records of our own match
+history. No rating filter, deliberately.
+
+**It is not 1,834 independent draws.** Hashing every candidate's 719-action stream, those
+tapes hold **1,556 distinct (line, seat) policies**, and the largest single line is **131
+tapes -- 7.1% of the pool**, drawn from both sources across five days. The meta has
+converged that far: two different players submitted byte-identical streams. Screening
+without collapsing that would break the funnel and not merely slow it, because a 131-tape
+family scores identically by construction and would take up to two thirds of Stage 1's 200
+survivors. `../ai/analysis/dedupe_tapes.py` keeps one representative per family, the lowest
+episode id, and carries `family_size` forward -- a line 131 people play is a different claim
+from a line one person played.
+
+**The family key is (hash, seat), never the hash alone.** A stream is only a policy in the
+seat it was recorded in. 52 of these streams occur in *both* seats, the dominant line among
+them (72 tapes at seat 0, 59 at seat 1), and those are two different candidates; keying on
+the hash would collapse them and leave one seat of each never screened.
+
+A **staged funnel** keeps that affordable -- each stage widens the panel and narrows the
+field, reading the previous stage's survivors:
+
+| stage | candidates | panel | keep |
+|---|---:|---|---:|
+| 0 pilot | 20 | full selection band, seat-matched | gate, not a cut |
+| 1 coarse | 1,537 distinct lines | 6 records | top 200 |
+| 2 medium | 200 | 40 records | top 25 |
+| 3 full | 25 | all 314 selection records | top 3-4 |
+| 4 holdout | 3-4 | band `56119603`, untouched until here | ship bar |
+
+Stage 1 screens 1,537 rather than 1,556 because the pilot already scored 19 of those
+families at full panel width, and re-measuring a line at six games would be a worse
+measurement of something already known.
+
+Stage 3's field was widened from 25 to 31 by adding every tape a current top-50 leaderboard
+team repeat-plays. That selector is **not** the dead "selection by rating" track: that one
+ranked on `rating_N` stamped on the episode -- post-episode, so it selected games the player
+won -- restricted to pre-rating >= 2900, all from Aug 7-16. Leaderboard standing is a property
+of the *player*, measured today, over the full range, with no per-game leakage. It earned its
+place by falsifying something: five of the six top-team tapes scored *below* baseline, binghua
+(#6, LB 2994) worst of all at 9.2%, which is how we learned that a reactive team's trace is
+not a usable tape.
+
+The funnel ran 1,537 -> 200 -> 25 (+6) -> 4 -> 1, with 0 self-exclusion misfires and 0 agent
+errors at every stage.
+
+Three rules make the funnel mean something.
+
+**Two panels, and a line between them.** Every screening stage draws from band `56063196`;
+nested subsets of one band are all one selection process. Band `56119603` is a **protected
+holdout** and is not read until the final 3-4 candidates. Screening ~1,800 tapes and shipping
+the maximum selects on noise -- the holdout with a paired McNemar test at p<0.05 is the only
+thing standing between the funnel and a noise winner, and it can only be spent once. Ending
+with nothing to ship is an acceptable outcome.
+
+**A candidate's own source episode is always dropped.** That game is the candidate's own
+recording played back against itself. The drop used to apply only on the corpus panel; with
+our own harvested records as candidates the source episode can land in the own-band panel
+too, so it is now unconditional and **fire-counted** against the baseline's record list. An
+override that silently does nothing still reports a clean number -- that is exactly how a
+tautological control got shipped once already, and a count that never fires is not evidence
+that nothing needed dropping.
+
+**Stage 1's ordering is a recall filter, not a strength ranking.** Six games admit seven
+distinct win counts, so ties are enormous and *margin* does nearly all the ordering -- and
+margin against a frozen opponent is substantially a volume-suppression proxy. Fine for
+deciding what survives; not evidence about any candidate. Nothing from stage 1 or 2 belongs
+in a report.
+
+Each per-candidate run is cached under `screen_work/<tag>/` beside a `.meta.json` naming the
+command that produced it, so a six-hour stage survives an interruption and a 6-record result
+can never be served to a 40-record stage.
 
 ## What the live meta actually runs
 
@@ -422,7 +549,7 @@ their solution, so record provenance (episode id, team, seat) for anything reuse
 ### The route backbone
 
 This sweep is **superseded** for the current artifact: it selected 105940728 on band 55969317,
-and the route that ships now (105183038) was selected later out of the public corpus and scored
+and the route that shipped after it (105183038) was selected later out of the public corpus and scored
 on band 56063196 -- see *What ships today*. The table is kept because a selection record is
 worth keeping.
 
@@ -658,12 +785,21 @@ tools/verify_replay.py           panel self-test: a replay must reproduce its ow
 tools/bake_route.py              writes a harvested route into main.py's _TRACE, with provenance
 tools/corpus_records.py          pulls action streams out of the public corpus's replay shards
 tools/build_submission.py        flattens kaggriculture_agent/ into a single-file main.py
-tests/                           engine-constant parity and agent robustness
+tests/                           engine-constant parity, agent robustness, endgame liquidation
 data/                            replays and model weights (gitignored, large)
   episodes/                      harvested opponent records, one json per episode
   corpus/                        public corpus replay shards (replays_*.parquet)
   corpus_routes/                 candidate backbones extracted from those shards
+  corpus_sept/                   September tapes extracted for the scale screen
+  corpus_new/                    later corpus shards (replays_2026-08b, replays_2026-09)
+  corpus_top50/                  tapes repeat-played by current top-50 leaderboard teams
 ```
+
+The screening funnel itself lives outside the repository, in `../ai/analysis/`:
+`pick_september.py` builds candidate pools, `dedupe_tapes.py` collapses them to one
+representative per distinct line, `screen_backbones.py` drives `run_panel.py` once per
+candidate, and `promote.py` carries one stage's survivors into the next. They are
+measurement scaffolding, not project source, and nothing they produce ships.
 
 `kaggriculture_agent/` is written flatten-safe: modules may import only the standard library
 and siblings by absolute name, which `build_submission.py` strips.
@@ -723,7 +859,7 @@ against `nproc`.
 ```bash
 .venv/bin/python -m pytest tests/ -q                    # parity, robustness, the baked route
 .venv/bin/python tools/bake_route.py \
-    --record data/corpus_routes/105183038.json --seat 1  # rewrite main.py's field plan
+    --record data/episodes/107046935.json --seat 0       # rewrite main.py's field plan
 tar czf submission.tar.gz main.py                       # the submission is that one file
 ```
 
