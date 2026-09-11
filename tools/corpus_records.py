@@ -22,12 +22,13 @@ import argparse
 import json
 import os
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
-from harvest_episodes import extract  # noqa: E402
+from harvest_episodes import extract, harvest_one  # noqa: E402
 
 
 def wanted_ids(path):
@@ -77,6 +78,13 @@ def main():
     ap.add_argument("--candidates", required=True, help="json list with episode_id fields")
     ap.add_argument("--shards", default=os.path.join(ROOT, "data", "corpus"),
                     help="directory of replays_*.parquet shards")
+    ap.add_argument("--fetch", action="store_true",
+                    help="after the shards, pull anything still missing one episode at a "
+                         "time from Kaggle. The published shards sample thinner the higher "
+                         "the rating -- 13%% at 2700+ against ~60%% mid-band -- so the elite "
+                         "lines this tool exists to find are mostly not in them")
+    ap.add_argument("--sleep", type=float, default=0.5,
+                    help="pause between fetches, to stay polite to the API")
     ap.add_argument("--out", default=os.path.join(ROOT, "data", "corpus_routes"))
     ap.add_argument("--source", default="corpus",
                     help="submission_id recorded on each record; keeps corpus routes out of "
@@ -88,9 +96,9 @@ def main():
     shards = sorted(
         os.path.join(args.shards, name) for name in os.listdir(args.shards)
         if name.startswith("replays_") and name.endswith(".parquet")
-    )
-    if not shards:
-        ap.error(f"no replays_*.parquet in {args.shards}")
+    ) if os.path.isdir(args.shards) else []
+    if not shards and not args.fetch:
+        ap.error(f"no replays_*.parquet in {args.shards} (and --fetch not given)")
     print(f"{len(wanted)} candidates, {len(shards)} shard(s)")
 
     outstanding = set(wanted)
@@ -102,6 +110,24 @@ def main():
         total_skipped += skipped
         if not outstanding:
             break
+    if outstanding and args.fetch:
+        print(f"\nfetching {len(outstanding)} episode(s) not held in any shard:")
+        failed = set()
+        for n, episode_id in enumerate(sorted(outstanding), 1):
+            try:
+                status = harvest_one(episode_id, args.out, args.source)
+            except Exception as exc:  # noqa: BLE001 - one bad episode must not end the run
+                print(f"  [{n}/{len(outstanding)}] {episode_id}: FAILED ({exc})")
+                failed.add(episode_id)
+                continue
+            if status == "fetched":
+                total_written += 1
+            else:
+                total_skipped += 1
+            print(f"  [{n}/{len(outstanding)}] {episode_id}: {status}")
+            time.sleep(args.sleep)
+        outstanding = failed
+
     print(f"\nwrote {total_written}, already present {total_skipped}, not found {len(outstanding)}")
     if outstanding:
         print("  missing: " + ", ".join(sorted(outstanding)))
