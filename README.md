@@ -26,11 +26,30 @@ Four measurements, three of them independent of the panel it was selected on:
 | **head-to-head vs `main.py`, 40 seeds both seats** | **live, reacts** | **92.5%** (74W-6L), paired **+19,664** [+16,270, +23,058], sign p = 2e-8 |
 | seat-1 transplant, band `56063196` (n=141) | replayed | 132/141 = 93.6% |
 
+The transplant row matters because `main.py` carries one `_TRACE` and plays it in whichever
+seat it is dealt, so a seat-0 route spends half its games in a seat it was never recorded in.
+All four finalists transfer: 132/141, 131/141, 165/173, 165/173 in the opposite seat, against
+`main.py`'s own recorded 40.4% and 45.7% there.
+
 The holdout band was not read until four finalists had been chosen on the selection band, and
 all four passed it with **zero games flipped to a loss** (the other three: 33/35, 25/29, 25/29,
 p between 1.2e-4 and 2.0e-3). With four finalists the bar was Bonferroni-corrected to
 p < 0.0125; every one cleared it by one to two orders of magnitude. The winner re-ran
 **35/35 reproducible to the coin**.
+
+**Read that as two independent confirmations, not four.** Comparing the finalists action by
+action, three of them are near-copies: 107046935 and 107112419 agree on **705 of 720 actions**,
+107046935 and 107065542 on 670, 107065542 and 107112419 on 673. Only 107109643 is a genuinely
+different line, agreeing with the others on about 480 of 720. So the holdout was cleared by two
+lines, one of them tested three ways -- which is still a pass, and the Bonferroni divisor of
+four was conservative in the safe direction, but four separate seals it is not.
+
+That near-identity is itself the finding: those three streams were played by three *different*
+teams (Sufi Afifi, Max Podd, team_fn). The same convergence that puts 131 byte-identical tapes
+in the candidate pool shows up here at finer grain -- strong players in this band are running
+small variations of one line. It also means a second submission built on 107065542 or 107112419
+would ship substantially the policy already on the ladder; 107109643 is the only finalist that
+would diversify.
 
 **The head-to-head is the measurement that matters most**, because every panel number above is
 scored against a recording that cannot react to us -- this file's own stated limit, and the
