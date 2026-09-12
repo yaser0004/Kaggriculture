@@ -354,9 +354,13 @@ def _base_agent(obs, config=None):
 # ===========================================================================
 import math as _math
 
-# Per-step remaining sell volume of this field plan, measured over c27 self-play.
+# Per-step remaining sell volume of this field plan: units still to be sold
+# between a step and the season end, averaged over three self-play seeds by
+# tools/measure_supply.py. Realized volume, not the plan's nominal quantities --
+# the route's 78 quantity-1000 SELLs are clamped to whatever the shed holds.
+# Regenerate whenever the field plan changes; it is calibrated to one route.
 _SUPPLY = json.loads(zlib.decompress(base64.b85decode(
-    'c%1Fr%Wm5+5Cza*39{~j!?(Ii3pWj#)PQRsXp4SH(SNTlZOK$D%hrRG91k$}ECK|GWl5pP5&z!5eqB9m??2xC_S${8>%g|40o8~KRn)i|T_c-Ng)B~CGN496wl}hgs1QXm@KJ@zO8JSLEoMTcp!~L+F{jWC^e|LF)=(2sf$PIb3(SlNzsDBEF#JfoWe(t$Yj9w9c;Cbw<7UNFSXW_+8eK!jXnZ0v6}ZhU25LvUVmLTB{V)npQt&Tu2T?{8u6>1DeP;Bfh-txjrG(rgadmg#C&QQ5mb7*zObT%PjIEHq#)0xwmcrH0IS6;r%ds_7fjeO<R-XVDHtFe5b{U9c@TIh4Qa~f2^712`IfKEUA#@B*lD={N5Gf8RziqLrKOgSyKR;|X>+lpP>YsCQadB~Rad9Oo3_rH(mxt||haX&ATwGjSTv-akk00C3!|SKjX7dw65Q*tshG7_nVVGkyprl}RZvx~bgg>YpF-fdKOSG4qgU%8bqxwVs6t+gzh!`qtez1P$MN(W?6824OUyMG5Y$A?9(^>?+g>mRks6oAK>ZeGxbZYtsodn6F-$d?$<E};~EL)F^?O7_S=&9^w^}PO$2eRE-I>Ru`&4T`{s6B{cFwQ{YZl6U*zQ14uWyS3#%h2Z*@^*MPQP3v8n8;y4cWAPRbdmZHJgFv)oG)UwHJsJsBlnMRadB~RadBm-FjM*T{4I2j>|PvW80OtT4e<Ic^F9%mLxt<aObni{eUSnSOm>`25B5IDhw)1T#~HJ2gbkb)it^`?XCZfm;OhyiIuT((rx*gdOtM5Af}2MpCW=~4u!#b8dq^Fe(W!z<VQjEXR6G?ub;2p#H~XpMB5DU|K3=`9*UzC3<m5IO40GEoV6^e>(Kih?vsxDB>cI}F?O-s7>4zgO*m=mOMPEO7fFHFt)1`zxoKzFEYZV<Sf2W`*g3~vl6)Si2btbe1*(mA?61N3mCrB|}<jgtQPJ>6GFRRV=>G|o`Y7^F*FlVr6C;{`%5t~lbSY!)lcb=RE!hfF_mzI-r-D(o354i67ZQuEZwrOsCA(S1oU{8hVL>-fNRvtUO?m%zt9OxwICh{0%a-kZ?nHV;0J{oL}oHQfG!C2wLe($Yu`<RKME{uGWj?HT?+Td1C5YbH5F*r?^*4GKtKIO3v+vWF6XxHyrn;6*2-<p>3c(Rs!pD~m+;RUgj8S*-S*aeT2QB@B!|NaA0p<>w'
+    'c-rmUTW`}a6u|NCvS&Zo=lIIoKxIsHR4SDwKztI!cjq`s)3i&{#IfmRNB;jFnYOVyj&u3*@cL!-xO@2U3#AbdK!6K(z!hc(U;-E+%dq}7m~i7<VWu!BOJiB6%K}q|vhzuO6;$vusmt(s0!T;4p**lGYdh3s&|F!T9jDzi7<#x7dKm~cwFk?{TEJ<^7<~?ga#c1=%O$0n=)cLtPwu(gK1094Lr&1NDx{FV#lxq^?RFE_ydysv$8j9Takm}xWPK+yDO!+CjFxO|wCq9}^~z(nd3oGzXyqXV4<0;t@VLrBllAxA_VM-OYP<bG6E<j?%^72iy)!BgbPZMR(ouT}Db!>M^z|iHRLIC1g2$XmXTu4swU-6dJlec9wDk|_E$I_!Lf^NPiv%mY@7u-?*`nXFY4e?2wSoUOBaH5Z!a&^T*IsCMjX}K9dZzqK(U;YF^Nm)a4g|-&ldKgQ1kz_JUW%`R!T6k&2ajvoKUqCJ#Y2`C9LI4N%jQcijTSXIgFN-0oXt;%Ol3M<!;mS=Q}@d7qA*jcV9HLbvx?V)1KOdwC&tg~uhrEVBN$^Hak_brK%b$GDRUbJcjIjXvrxeiUEqO>IS)_RhNL5e%S6w7D8Zb7vNSF?_AmnYnaoT&zqmYT>Aa-tA+rfEFCT=roiKN@d0wL@oUk9O;;oYLvQEN@0SY6tUWlPH4RZ)#A5G_epX=}ZBP4Y`z5VL+b+cL1>hxldRk8b49hFobbkcp_6g!1@`{InAyuwh|>u6P??nVezSS@$jY@RN&yDTR^0Xr*|p}6pBgX*ptlN2qj{LJis+$Dt!#RrDfy!_;GyqCFOAAVkKchBqRpQ~+r0S_I8FGtqsFJu{)0Tv`{)s}uAzknNo4M?Ph(Yeln9T88IG@*Y(Cpc+*5Bl2l;X#EBI3cH#p@;1-Be0<cNSZ5r!!>LpzWhpe;0QQI2c84dfN`lWp0c{Ec!y(2@dQ2I&{a}3ofi-f5baBATsht+u+uHMqk7U^*F$g_;~H32^|BXT2K{~hS1JsUNobmkspi!%@$E1nHJPEfDOtZ+rhQIZ&#b=v!B=;pL$ysAs&#Tg)lwPid&CnmN2%o6x8B5kXc0PB&c{bwlm7h&zar(`'
 )).decode("utf-8"))
 
 _I0 = 10000
@@ -383,6 +387,9 @@ _SHOP_DEMAND = {
     "FARMERS_MARKET": ("WHEAT", "CARROT", "TOMATO", "STRAWBERRY"),
 }
 _CENTER_ITEMS = tuple(k for k in _MP if k != "FERTILIZER")
+# Shop instances the town will ever unlock; the draw is with replacement, so
+# this caps the count, not the variety.
+_MAX_SHOP_INSTANCES = 8
 
 # Products the controller owns, mapped to a reservation price expressed as a
 # fraction of base price. Everything else keeps the tape's schedule untouched.
@@ -401,7 +408,10 @@ _PROMOTE = ('MILK', 'WOOL', 'STRAWBERRY', 'MELON', 'EGG', 'TOMATO', 'CARROT', 'F
 # fall, so the units sold before the opponent's are the only ones worth much.
 # Ranking purely by current price gets this backwards — a already-crashed product
 # looks unimportant precisely when beating the opponent to the floor matters most.
-_RACE_WEIGHT = 0.0
+# Live since the drain model and _SUPPLY were corrected; both bugs had pushed the
+# glut term to zero, which is why this knob previously measured as doing nothing.
+# Swept 0.75-5.0: 1.5 is the peak and it decays either side of it.
+_RACE_WEIGHT = 1.5
 # Products that may be promoted only from this step onward. Selling wheat early
 # lowers the price an opponent pays for feed, which can rescue a cash-starved
 # rival; deferring wheat promotion keeps that pressure on during the early game
@@ -454,40 +464,47 @@ def _mprice(item, inventory):
     return max(_PRICE_FLOOR, int(round(value)))
 
 
+def _shop_pull(name, item):
+    """Units of `item` one instance of shop `name` takes per consumption tick."""
+    products = _SHOP_DEMAND.get(name) or ()
+    if item not in products:
+        return 0
+    return 2 if len(products) == 1 else 1
+
+
 def _remaining_drain(item, step, shops):
     """Units of `item` the town consumes between `step` and the season end.
 
-    Shops fire on steps divisible by 4, the town center on steps divisible by 12
-    with multipliers that step up on days 10 and 20. Still-locked shops are
-    credited from the day they are expected to unlock (one new shop every three
-    days), so late-game demand is not understated.
+    Exact for the shops already standing: every instance in `unlocked_shops`
+    pulls one of each of its products on steps divisible by `townShopSellInterval`
+    (4), single-product shops pull two, and the town center pulls one of every
+    non-fertilizer product on steps divisible by `townCenterSellInterval` (24),
+    flat for the whole season. The shop list is drawn *with replacement*, so a
+    repeated name is real extra demand and must not be deduplicated.
+
+    Instances still to come are credited at the mean pull of a uniform draw from
+    the day they are expected to appear -- one every three days, capped at eight.
+    That is the only modelled part; the draw is seeded and cannot be known ahead.
+
+    This replaces a pre-cutover model that ticked the center every 12 steps with
+    multipliers rising to 4x late in the season. The engine does neither, and the
+    error ran about 4.7x over a full season, all of it on the side that makes a
+    product look absorbable when it is not.
     """
     if item == "FERTILIZER":
         return 0.0  # neither the shops nor the town center consume fertilizer
-    unlocked = set(shops or ())
-    live = 0
-    pending = []
-    for name, products in _SHOP_DEMAND.items():
-        if item not in products:
-            continue
-        weight = 2 if len(products) == 1 else 1
-        if name in unlocked:
-            live += weight
-        else:
-            pending.append(weight)
-    n_locked = len(_SHOP_DEMAND) - len(unlocked)
-    pending_total = sum(pending)
+    instances = list(shops or ())
+    live = sum(_shop_pull(name, item) for name in instances)
+    mean_pull = sum(_shop_pull(name, item) for name in _SHOP_DEMAND) / len(_SHOP_DEMAND)
+    known = len(instances)
     is_center = item in _CENTER_ITEMS
     total = 0.0
     for s in range(step, 720):
-        day = s // 24
         if s % 4 == 0:
-            total += live
-            if pending_total and n_locked > 0:
-                expected = min(n_locked, max(0, day // 3 + 1 - len(unlocked)))
-                total += pending_total * (expected / n_locked)
-        if is_center and s % 12 == 0:
-            total += 4 if day >= 20 else (2 if day >= 10 else 1)
+            expected = min(_MAX_SHOP_INSTANCES, max(known, s // 24 // 3))
+            total += live + mean_pull * (expected - known)
+        if is_center and s % 24 == 0:
+            total += 1
     return total
 
 

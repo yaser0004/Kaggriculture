@@ -15,9 +15,14 @@ follows it, so pointing that name at a harvested stream is enough.
 Config travels by environment variable because `mp.Pool` forks and mutating a
 module global in the parent never reaches the workers:
 
-    RV_RECORD=data/episodes/104972731.json    # required
+    RV_RECORD=data/episodes/104972731.json    # optional; omit to keep the baked route
     RV_SEAT=1                                 # whose stream in that record
     RV_SET="_SORT_KEY=gross,_RACE_WEIGHT=0.5"  # rebind any main.py market constant
+
+Leaving RV_RECORD unset is the identity control: with no route swap and no
+RV_SET, this file must pair to exactly +0 against `main.py` itself. Run it
+before believing any sweep that travels through RV_SET, because a broken
+rebind and a knob that does nothing both report "fired 0/40, mean +0".
 
 This is a measurement tool and it reads a record from disk. A submission may not
 (competition rules 2.12, No Ingress or Egress); the route ships baked into the
@@ -63,9 +68,10 @@ def _load_main():
 
 
 def _load_route():
+    """The harvested route named by RV_RECORD, or None to keep main.py's own."""
     path = os.environ.get("RV_RECORD", "").strip()
     if not path:
-        raise ValueError("RV_RECORD is required: path to a harvested episode record")
+        return None
     seat = int(os.environ.get("RV_SEAT", "0"))
     if seat not in (0, 1):
         raise ValueError(f"RV_SEAT must be 0 or 1, got {seat!r}")
@@ -136,7 +142,9 @@ def _apply_overrides(module):
 
 
 _CC = _load_main()
-_CC._TRACE = _load_route()
+_ROUTE = _load_route()
+if _ROUTE is not None:
+    _CC._TRACE = _ROUTE
 
 # main.py must read its field plan from `_TRACE` alone. A seat-conditioned resolver once
 # shadowed this injection: `_TRACE0` stayed unpatched, so every seat-0 game silently replayed

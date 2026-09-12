@@ -8,9 +8,15 @@ opponent decides the match.
 
 `main.py` is the submission: tier 9 of the public
 [Kaggriculture Reference Agents](https://www.kaggle.com/datasets/raykkretzschmar/kaggriculture-reference-agents)
-dataset (`closer_cleo.py`), with its field plan replaced by a harvested ladder route and one
-repaired function. The clone detection, the terminal handling and the market layer are the
+dataset (`closer_cleo.py`), with its field plan replaced by a harvested ladder route, one
+repaired function, and the market layer's `_RACE_WEIGHT` hook switched on at 1.5 once the two
+constants it reads were corrected. The clone detection and the terminal handling are the
 reference agent's, untouched.
+
+The `_RACE_WEIGHT` change is worth **+56 paired margin [+40, +72]** over 120 fresh seeds of
+live self-play against the previous `main.py` -- real, out of sample, and 0.06% of a 92,000
+bank. See "Waking the dormant market layer"; the section that matters more is the one after
+it, which measures why the route's own sell schedule cannot be improved on by rescheduling.
 
 **The route is what wins.** `_TRACE` holds the 719-action stream team *Sufi Afifi* played
 from seat 0 of episode 107046935, replayed from whichever seat we are dealt. It was chosen by
@@ -289,6 +295,15 @@ with `configuration={"episodeSteps": 720}` and never pass the seed, so `--seeds`
 and every episode was an independent random game (banks ranged 50k-91k run to run). The two
 "seats" of a pair were different matches, so nothing was actually paired.
 
+**5. The standing benchmark is live paired self-play against the shipped agent.** Not the
+panel -- a replayed opponent cannot respond to a change, so anything that adapts to the
+opponent is worthless there by construction, and several results in this file were once read
+the wrong way for that reason. `run_league.py --a <candidate> --pool main.py` is the whole
+harness; no seat filter is needed, because `--a` is dealt both seats of every seed and the
+paired statistic requires both. One episode is about 8 CPU-seconds, so 40 paired seeds costs
+under two minutes and there is no reason to screen anything on the panel that could be played
+live.
+
 The statistic that works is the **paired margin**: for each seed,
 `(me - opp) at seat 0 + (me - opp) at seat 1`. Seating cancels *exactly* in that sum. A
 config that changes nothing pairs to exactly 0 on every seed — which is also the harness's
@@ -302,6 +317,24 @@ self-test:
 
 Any non-zero paired sum there means hidden nondeterminism, and no result is trustworthy
 until that is explained.
+
+Two more controls of the same shape, both verified at 40 seeds, both exactly +0. Run the one
+that covers the path a result travelled:
+
+```bash
+# the sweep plumbing: route_variant with no route swap and no overrides must be main.py
+.venv/bin/python tools/run_league.py --a kaggriculture_agent/route_variant.py \
+    --pool main.py --games 40 --seeds 9000
+
+# a change claimed to be inert: the working main.py against the committed one
+git show HEAD:main.py > /tmp/main_head.py
+.venv/bin/python tools/run_league.py --a main.py --pool /tmp/main_head.py \
+    --games 40 --seeds 9000
+```
+
+The second is how the drain and `_SUPPLY` corrections were shown to touch nothing while
+`_RACE_WEIGHT` was still 0.0, and it is the check to run before believing any edit to the
+dormant layer is dead code.
 
 **Mind the structural zeros.** A seed where a variant never fires pairs to exactly 0. That
 is an *absent* measurement, not evidence of no effect. Averaging those zeros in inflates `n`
@@ -645,6 +678,149 @@ there is not. `main.py`, 12 paired seeds each, both seats:
 one negative result: the frozen route does not fall apart when the opponent reacts. For scale,
 the agent this replaced beat stock cleo by +656 on the same harness.
 
+### Waking the dormant market layer
+
+`main.py` inherited a price-aware sell controller that has never been live: `_RESERVE = {}`
+makes `_plan_sells` return `[]` unconditionally, and `_RACE_WEIGHT = 0.0` short-circuited
+`_race_factor`. Everything downstream -- `_reserve_price`, `_remaining_drain`,
+`_opponent_scale`, `_count_driver`, the `_SUPPLY` blob -- was unreachable. Two bugs were
+hiding in there, and both pushed the same way: they made an oversupplied product look
+absorbable, which is precisely the judgement the layer exists to make.
+
+**The drain model was wrong by about 4.7x over a season.** `_remaining_drain` ticked the town
+center every 12 steps with multipliers rising to 4x by day 20. The engine ticks it every 24
+steps at a flat one unit (`townCenterSellInterval` 24; there are no day multipliers). It also
+deduplicated `unlocked_shops`, which the engine draws **with replacement** -- a repeated shop
+is real extra demand. `tests/test_town_drain.py` now checks the function against a replay of
+the engine's own consumption loop at the eight-instance cap, where nothing further unlocks and
+the model has no forecast term left.
+
+**`_SUPPLY` was calibrated to a field plan replaced twice since.** It holds realized sell
+volume, not the plan's nominal quantities -- the route carries 78 SELL orders of quantity
+1000, which the engine clamps to whatever the shed holds, so nominal 17,282 WHEAT is 305 units
+in fact. `tools/measure_supply.py` regenerates it by counting committed units in self-play:
+
+| item | shipped blob | measured under this route |
+|---|---:|---:|
+| WHEAT | 847 | 305 |
+| FERTILIZER | 213 | 351 |
+| CARROT | **0** | 84 |
+| EGG | **0** | 78 |
+| MELON | 119 | 72 |
+| MILK | 227 | 245 |
+| WOOL | 164 | 161 |
+| STRAWBERRY | 269 | 249 |
+
+Carrot and egg were invisible to the layer entirely. Re-run this whenever `_TRACE` changes.
+
+**`_RESERVE` is dead, and the reserve price is not why.** `_market_agent` does not *add* the
+controller's sells -- it **strips** the route's own SELL orders for any item in `_RESERVE` and
+replaces them. Every single-item takeover loses, and frac 0.0 and frac 0.5 measure nearly
+identically, so it is the rescheduling that costs, not the price. 12 paired seeds each:
+
+| item | frac 0.5 | frac 0.0 |
+|---|---:|---:|
+| CARROT | -162 | -162 |
+| EGG | -175 | -175 |
+| MELON | -2,995 | -2,988 |
+| STRAWBERRY | -4,155 | -2,864 |
+| FERTILIZER | -14,238 | -14,238 |
+| MILK | -15,368 | -14,654 |
+| WOOL | -117,510 | -118,075 |
+| WHEAT | -231,873 | -231,873 |
+
+**That is the most useful result in this section.** The route's sell *timing* carries most of
+the agent's value, and any component that reschedules it loses catastrophically. Wheat and
+wool are feed and the premium line; taking either away from the plan starves or bankrupts it.
+
+**The live knobs, on the shipped route**, 12 paired seeds, `RV_SET` over `route_variant.py`:
+
+| config | paired margin | reading |
+|---|---:|---|
+| `_RACE_WEIGHT=1.0` | +61 [+9, +114] | the only positive |
+| `_PROMOTE_AFTER={"WHEAT":240}` | fired 0/12 | `_PROMOTE_IF_OPP_MONEY` is tested first |
+| `_PROMOTE=[]` | fired 0/12 | empty means all, as documented |
+| `_PROMOTE_IF_OPP_MONEY={}` | -462 | the wheat "trap" is load-bearing; leave it |
+| `_SORT_KEY=gross` | -388 | old cleo verdict reproduces, smaller |
+| `_SORT_KEY=unit` | -1,103 | same |
+| `_SORT_SELLS=False` | -2,806 | |
+| `_SELLS_FIRST=True` | -13,996 | same |
+
+Two entries in "Older results" are corrected by this. `_PROMOTE_AFTER` is not merely
+untested -- for WHEAT it is **unreachable**, because `promotable` tests
+`_PROMOTE_IF_OPP_MONEY` first. And `_RACE_WEIGHT` was not "no effect": it was reading a glut
+ratio computed from a 4.7x-inflated drain against a supply model with two products at zero,
+which pins the glut term at zero whatever the weight.
+
+**`_RACE_WEIGHT = 1.5` now ships.** Swept 0.75 to 5.0 on band 9000; the peak is at 1.5 and it
+decays either side (2.0 +11, 3.0 +19, 5.0 -54). Confirmed on a fresh seed band it was not
+selected on:
+
+```
+band 20000, 120 paired seeds, main.py vs the previous main.py
+  winrate  77.9% [72.3, 82.7]   W 187 T 0 L 53
+  paired   fired 120/120 (100%)   mean +56 [+40, +72]   sign p=0.000
+```
+
+Waking it also puts `_remaining_drain`'s 720-step loop on the live path for the first time,
+which matters because a step over `actTimeout` forfeits the episode. Measured over a full
+season: 0.06 ms mean, 0.23 ms p99, 0.39 ms worst call, 0.08 s of agent time for the whole
+episode. Against a 1 s per-step budget there is no exposure.
+
+Clears the acceptance bar on both statistics, out of sample, at n=120. **And it is worth
+0.06% of a 92,000 bank.** The median winning margin in an elite game is 2,496 coins; +56 is
+about one fortieth of that. It is free and it is real, and nobody should read it as progress
+toward the top of the ladder. A 40-seed run on band 12000 gave +36 [-10, +81] -- the same
+effect, simply underpowered, which is what an effect this small looks like at n=40.
+
+### The field plan may only be added to, and adding to it does not help
+
+`_RESERVE`'s -231,873 rules out the "shift a sell, change a quantity" mutations an offline
+route search would naturally use: rescheduling is lethal. The only safe operator is additive,
+and there is room for it -- the route leaves 6,201 of its 7,190 market slots empty, and 300 of
+its 719 steps issue no market order at all.
+
+`kaggriculture_agent/flush_variant.py` measures the ceiling of that operator: append a SELL
+for everything the shed still holds, every step, in the free slots.
+
+| flushed items | paired margin, 20-40 seeds |
+|---|---:|
+| everything | **-292,346** [-305,199, -279,494] (bank 13,098 vs 159,271) |
+| all but WHEAT and FERTILIZER | -1,475 [-1,901, -1,048] |
+| MILK, WOOL | -735 [-1,203, -266] |
+| STRAWBERRY, MELON | -781 [-1,157, -404] |
+| CARROT, TOMATO, EGG | +27 [-0, +54], sign p=0.359 |
+
+Flushing wheat and fertilizer is suicide -- they are feed and inputs, not surplus, the same
+mechanism as `_RESERVE={"WHEAT"}`. Excluding them, the best additive flush available is
+indistinguishable from zero, so **there is nothing here to hill-climb**: the aggregate
+direction is negative and a search would be left chasing per-step effects of tens of coins,
+each needing hundreds of seeds to separate from noise.
+
+Note what this does *not* establish. Only the maximal operator was measured -- flush
+everything, every step. A flush added at one well-chosen step was never tested, and the
+`CARROT, TOMATO, EGG` row is the one cell consistent with a small positive that 20 seeds
+cannot resolve. The direction is ruled out in aggregate, not proven optimal point by point.
+
+### The reference ladder scheduler is not a viable base
+
+`policy_variant.py` drives `rancher_rita.act(obs, policy)`, the observation-driven scheduler
+tiers 0-5 share, and 18 of the 47 POLICY keys it reads are set by no shipped tier. The
+attraction is that it *reacts*, where a tape cannot. Measured against `main.py`, it starts
+229,190 paired margin behind, and every direction that scales it up makes it worse:
+
+| POLICY | our bank | paired margin |
+|---|---:|---:|
+| stock `rancher_rita` | 15,478 | -229,190 [-246,917, -211,464] |
+| `land=12, hands=16` | 27 | -285,943 |
+| `harvest_asap, max_sell_orders=10, max_orders=20` | 13,004 | -252,905 |
+| `fertilize_crops, fert_stock=20, collect_fertilizer` | 824 | -335,969 |
+| `land=12, hands=16`, strawberry/wheat, `harvest_asap` | 0 | -311,805 |
+
+Three of the four collapse the farm to a bank near zero. The scheduler sits on a narrow ridge
+its shipped POLICY was hand-tuned onto, and scaling any input starves it. Coordinate descent
+over POLICY is not going to find 229,000 coins.
+
 ### Panel baseline, before the route swap
 
 The `main.py` that shipped through Phase A -- cleo's tape plus the front-run repair -- scored
@@ -711,8 +887,15 @@ stock `closer_cleo.py` clone, mean over firing seeds with a 95% CI.
 
 Three things worth keeping from that table. `_SORT_KEY='impact'` is a genuinely good default
 and both alternatives are far worse. The `_SELLS_FIRST` row is the tier-8-loses-to-tier-9
-lesson reproduced from scratch. And `_RACE_WEIGHT` — the one disabled hook whose own comment
-argues hardest for itself — does nothing; it is disabled for a reason.
+lesson reproduced from scratch. Both reproduce on the current route, in sign, at a smaller
+size.
+
+The `_RACE_WEIGHT` row is **withdrawn**. It read "no effect" because the glut term it scales
+was pinned at zero by a drain model inflated 4.7x and a supply model missing two products
+entirely — see "Waking the dormant market layer". With both corrected it is worth +56
+[+40, +72] at 1.5, and it now ships at that value. Recorded here as the cost of measuring a
+knob without first checking the constants it reads: a null result from a miscalibrated model
+is not a null result about the knob.
 
 Raising the front-run horizon does not help even once displacement unblocks it, so it stays at
 its default of 1.
@@ -795,6 +978,7 @@ kaggriculture_agent/             original heuristic agent (constants, economy, p
   policy_variant.py              parameterised field plan over the authored ladder scheduler
   replay_agent.py                replays a harvested action stream, as opponent or candidate
   route_variant.py               a harvested route under main.py's market layer, for sweeps
+  flush_variant.py               main.py plus an unconditional flush; the additive-only probe
   tape_variant.py                earlier tape-replay variant wrapper
 agents/                          historical experiments (harvester v0-v4)
 tools/run_league.py              paired both-seat league harness (reference agents)
@@ -803,6 +987,7 @@ tools/harvest_episodes.py        pulls our ranked episodes, keeps both action st
 tools/verify_replay.py           panel self-test: a replay must reproduce its own banks
 tools/bake_route.py              writes a harvested route into main.py's _TRACE, with provenance
 tools/corpus_records.py          pulls action streams out of the public corpus's replay shards
+tools/measure_supply.py          regenerates main._SUPPLY from the shipped route's realized sells
 tools/build_submission.py        flattens kaggriculture_agent/ into a single-file main.py
 tests/                           engine-constant parity, agent robustness, endgame liquidation
 data/                            replays and model weights (gitignored, large)
@@ -826,7 +1011,9 @@ and siblings by absolute name, which `build_submission.py` strips.
 ## Sweeping the market layer
 
 `closer_cleo`'s market layer is already fully parameterised, and several knobs ship at
-neutral or disabled values (`_RACE_WEIGHT = 0.0`, `_RESERVE = {}`, `_PROMOTE_AFTER = {}`).
+neutral or disabled values (`_RESERVE = {}`, `_PROMOTE_AFTER = {}`). `_RACE_WEIGHT` no longer
+does: it ships at **1.5** since the drain model and `_SUPPLY` were corrected -- see "Waking
+the dormant market layer".
 `kaggriculture_agent/market_variant.py` rebinds them rather than reimplementing anything, so
 the tape, clone detection and terminal handling stay byte-identical to the reference.
 
@@ -845,6 +1032,25 @@ silently ignored. `MV_DISPLACE=1` additionally enables the front-run repair desc
 
 With no overrides the variant is a verified no-op: it reproduces stock cleo's banks and
 win/tie/loss split exactly, which is the control every sweep should start from.
+
+To sweep the layer as it actually ships -- on the harvested route rather than cleo's tape --
+use `route_variant.py`'s `RV_SET`, which rebinds any constant in `main.py`:
+
+```bash
+RV_SET=_RACE_WEIGHT=1.5 .venv/bin/python tools/run_league.py \
+    --a kaggriculture_agent/route_variant.py --pool main.py --games 40 --seeds 9000
+```
+
+`RV_RECORD` is optional, and leaving it out is the control that makes every `RV_SET` number
+readable: with no route swap and no overrides the variant must pair to **exactly +0** against
+`main.py` (verified, 40 seeds). Without it a broken rebind and a knob that does nothing report
+the same "fired 0/40, mean +0".
+
+**`_SUPPLY` is calibrated to `main.py`'s own route.** An `RV_RECORD` sweep replaces the route
+but not the constant, so the supply model is stale for exactly that run. Regenerate it with
+`tools/measure_supply.py` against the route under test, or read the result knowing which half
+of the glut ratio is wrong. That is the same stale-calibration trap that kept `_RACE_WEIGHT`
+reading as inert for a whole phase.
 
 ## Sweeping the field plan
 
