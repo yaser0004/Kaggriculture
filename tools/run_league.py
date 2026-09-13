@@ -199,6 +199,10 @@ def main():
             "errors": len(errs), "seeds_paired": len(pairs), "seeds_fired": len(firing),
             "fire_rate": fire_rate, "margin_mean": m_mean, "margin_ci": [m_lo, m_hi],
             "sign_p": p_sign, "decisive": decisive,
+            # Per-seed margins, so several configs measured on one seed set can be
+            # compared seed by seed -- an oracle over routes needs the individual
+            # pairings, not the aggregate.
+            "margins": {str(seed): m for seed, m in sorted(pairs.items())},
         }
 
     if args.json_out:

@@ -9,60 +9,92 @@ opponent decides the match.
 `main.py` is the submission: tier 9 of the public
 [Kaggriculture Reference Agents](https://www.kaggle.com/datasets/raykkretzschmar/kaggriculture-reference-agents)
 dataset (`closer_cleo.py`), with its field plan replaced by a harvested ladder route, one
-repaired function, and the market layer's `_RACE_WEIGHT` hook switched on at 1.5 once the two
-constants it reads were corrected. The clone detection and the terminal handling are the
-reference agent's, untouched.
+repaired function, and the market layer's `_RACE_WEIGHT` hook switched on. The clone detection
+and the terminal handling are the reference agent's, untouched.
 
-The `_RACE_WEIGHT` change is worth **+56 paired margin [+40, +72]** over 120 fresh seeds of
-live self-play against the previous `main.py` -- real, out of sample, and 0.06% of a 92,000
-bank. See "Waking the dormant market layer"; the section that matters more is the one after
-it, which measures why the route's own sell schedule cannot be improved on by rescheduling.
+**The route is what wins, and this one wins by a different mechanism than its predecessors.**
+`_TRACE` holds the 719-action stream team *King Tian* played from **seat 1 of episode
+107912140**, replayed from whichever seat we are dealt. Against the agent it replaces, in live
+paired self-play over 40 fresh seeds both seats:
 
-**The route is what wins.** `_TRACE` holds the 719-action stream team *Sufi Afifi* played
-from seat 0 of episode 107046935, replayed from whichever seat we are dealt. It was chosen by
-screening 1,834 harvested and corpus tapes through a four-stage funnel (see "Screening tapes
-at scale"), and it replaces the 105183038 route the previous submission carried.
+```
+main.py vs the outgoing main.py, band 40000, 40 paired seeds
+  winrate  100.0% [95.4, 100.0]   W 80 T 0 L 0   bank 142,192 vs 56,030
+  paired   fired 40/40 (100%)   mean +172,324 [+161,961, +182,688]   sign p=0.000
+```
 
-Four measurements, three of them independent of the panel it was selected on:
+Confirmed on two rating bands it was **not** selected on, against the real opponents those
+submissions faced:
 
 | test | opponent | result |
 |---|---|---|
-| selection band `56063196`, seat 0 (n=173) | replayed | **165/173 = 95.4%**, +34.7pp over `main.py` |
-| **protected holdout `56119603`, seat 0 (n=35)** | replayed | **33/35 = 94.3%**, +40.0pp, W14/L0, **McNemar p = 1.2e-4** |
-| **head-to-head vs `main.py`, 40 seeds both seats** | **live, reacts** | **92.5%** (74W-6L), paired **+19,664** [+16,270, +23,058], sign p = 2e-8 |
-| seat-1 transplant, band `56063196` (n=141) | replayed | 132/141 = 93.6% |
+| **live head-to-head vs the outgoing agent**, 40 seeds both seats | **live** | **80-0**, paired **+172,324** [+161,961, +182,688] |
+| **holdout band `56063196`** (n=314, both seats) | replayed | **297W-17L = 94.6%** [91.5, 96.6], delta **+23,799** [+19,026, +28,571], p=0.000 |
+| **holdout band `56119603`** (n=64, both seats) | replayed | **60W-4L = 93.8%** [85.0, 97.5], delta **+18,713** [+12,107, +25,320], p=0.000 |
+| round-robin vs the nine runners-up, 24 seeds each | **live** | **undefeated**, +2,704 to +10,298 |
 
-The transplant row matters because `main.py` carries one `_TRACE` and plays it in whichever
-seat it is dealt, so a seat-0 route spends half its games in a seat it was never recorded in.
-All four finalists transfer: 132/141, 131/141, 165/173, 165/173 in the opposite seat, against
-`main.py`'s own recorded 40.4% and 45.7% there.
+As actually played on the ladder those same bands went 43.3% and 53.1%. Both seats carry it:
+164/173 and 133/141 on the larger band, 35/35 and 25/29 on the smaller. Re-ran identical to the
+coin over 10 paired seeds.
 
-The holdout band was not read until four finalists had been chosen on the selection band, and
-all four passed it with **zero games flipped to a loss** (the other three: 33/35, 25/29, 25/29,
-p between 1.2e-4 and 2.0e-3). With four finalists the bar was Bonferroni-corrected to
-p < 0.0125; every one cleared it by one to two orders of magnitude. The winner re-ran
-**35/35 reproducible to the coin**.
+**Mind the disagreement between the two instruments.** Live self-play says +172,324; the
+holdout panels say +19,000 to +24,000 of delta. Both are measured correctly and they are not
+measuring the same thing. The live number is against *our own outgoing agent*, which this route
+specifically dismantles -- and the previous route swap, worth +50,707 on its panel, moved the
+ladder by +427. **Treat the panel's +19k-24k as the honest expectation and the +172k as an
+upper bound that flatters us.** The ladder is still the only verdict.
+
+### Why it wins: it out-trades the old route, it does not out-produce it
+
+This is the most transferable thing learned this cycle. The two plans issue **identical** unit
+actions wherever production is concerned:
+
+| unit action | outgoing route | `107912140_1` |
+|---|---:|---:|
+| HARVEST | 476 | 476 |
+| CARE | 417 | 417 |
+| FEED | 367 | 367 |
+| COLLECT_FERTILIZER | 367 | 367 |
+| PLANT:WHEAT | 163 | 163 |
+| PICKUP:WHEAT | 165 | 165 |
+
+Realized sell volume (`tools/measure_supply.py`) matches for six of nine products, differing
+only in WHEAT (305 -> 356) and CARROT (84 -> 90). The entire margin is won in the shared
+market. Against this plan the outgoing one's shed **pins at the 100-unit cap through the
+midgame** -- it cannot sell what it grew, and loses the volume it produced.
+
+| matchup | combined pie | split |
+|---|---:|---|
+| outgoing vs outgoing | ~192k | 96k / 96k |
+| this route vs outgoing | ~188k | **134k / 54k** |
+| two screened routes vs each other | ~160k | 80k / 80k |
+
+Two elite routes together bank a *smaller* pie than two copies of the old plan. **This is
+share-taking, not growth**, which is exactly what "What the live meta actually runs" predicted:
+the opening has converged and the edge lives in continuation and market execution.
+
+**`_SUPPLY` and `_RACE_WEIGHT` are calibrated to this route and do not transfer.** Regenerate
+the first with `tools/measure_supply.py` and re-sweep the second whenever `_TRACE` changes. On
+this plan the `_RACE_WEIGHT` curve is flat from 1.0 to 2.0 (+33, +32, +38 over 40 paired seeds,
+every CI overlapping), so it ships at 1.5 -- the middle of the plateau rather than the argmax of
+a flat measurement. It is worth about +32 against a route swap worth 172,000; do not spend
+effort there.
 
 **Read that as two independent confirmations, not four.** Comparing the finalists action by
-action, three of them are near-copies: 107046935 and 107112419 agree on **705 of 720 actions**,
-107046935 and 107065542 on 670, 107065542 and 107112419 on 673. Only 107109643 is a genuinely
-different line, agreeing with the others on about 480 of 720. So the holdout was cleared by two
-lines, one of them tested three ways -- which is still a pass, and the Bonferroni divisor of
-four was conservative in the safe direction, but four separate seals it is not.
+### How this route was chosen, and why the old funnel could not have found it
 
-That near-identity is itself the finding: those three streams were played by three *different*
-teams (Sufi Afifi, Max Podd, team_fn). The same convergence that puts 131 byte-identical tapes
-in the candidate pool shows up here at finer grain -- strong players in this band are running
-small variations of one line. It also means a second submission built on 107065542 or 107112419
-would ship substantially the policy already on the ladder; 107109643 is the only finalist that
-would diversify.
+The previous route came out of a four-stage funnel over 1,834 tapes, scored on `run_panel.py`
+against frozen recordings and ranked by average panel margin. It produced four finalists, three
+of which agree with each other on **670-705 of 720 actions** -- 107046935 and 107112419 on 705,
+107046935 and 107065542 on 670. Ranking by average score against opponents that cannot react is
+the objective that returns copies of one line.
 
-**The head-to-head is the measurement that matters most**, because every panel number above is
-scored against a recording that cannot react to us -- this file's own stated limit, and the
-reason the previous route's McNemar p=0.0046 has not yet shown up on the ladder. Against a
-live, reacting `main.py` the route still wins 92.5% and banks +19,664 a game. Its worst
-holdout game banked 50,354 against `main.py`'s worst of 33,591, so it is not trading
-robustness for average.
+Two changes found this route. **Screen for divergence before strength**, and screen strength on
+**live paired self-play** rather than the panel. Both are new tooling; see "Screening on the
+live harness" under "What has been tested" for the full result. In short: the candidate pool was
+never short of diversity -- 427 distinct families sit in the 832 harvested records, 99 of them
+from the unscreened band `56159091` -- and ten of those beat the outgoing agent by 130k-170k.
+The old funnel had the routes all along and its selector hid them.
 
 **What it is not.** A tape cannot react. The top of the leaderboard mostly does not play tapes
 at all: across 58 team-seats belonging to the current top 50, the median common action prefix
@@ -72,12 +104,13 @@ team measures nothing, which is why binghua's stream (#6 on the leaderboard, LB 
 9.2% here, the worst of all 31 finalists. This route's ceiling is roughly the best player whose
 policy is tape-extractable, not the best player.
 
-**Where we actually stand.** Rank 2000 of 8593 on the public leaderboard, score 1579.2
-(submission `56063196`, 375 ranked games). The top 10% starts at 2321 and the leader is at
-3135. The route's own author, *Sufi Afifi*, currently sits at rank 596 / LB 2468, and the
-other finalists' authors run rank 169-1074 -- so the funnel is selecting lines from players
-600 to 1800 places above us. That is the size of the prize if a replayed tape carries its
-author's strength, and the open question is how much of it does.
+**Where we actually stand.** Score **2002.7** (submission `56159091`, 126 ranked games),
+rank ~1388 of 8672. The top 10% starts near 2352, the top 5 team sits at 3013 and the leader
+above 3100. The outgoing route's author, *Sufi Afifi*, was at rank 596 / LB 2468 when it was
+picked -- so the funnel selects lines from players hundreds of places above us, and the open
+question is still how much of an author's strength a replayed tape carries. The +427 the last
+swap actually delivered, against the +50,707 its panel promised, is the calibration to keep in
+mind for the number this one promises.
 
 **The ladder is still the verdict.** Submission `56119603` cleared this same panel at McNemar
 p = 0.0046 and currently sits at 1530.4 -- below its predecessor's 1579.2, though at 113 games
@@ -241,17 +274,26 @@ came from after the fact is impossible.
 
 | field | value |
 |---|---|
-| episode | 107046935 |
-| team | Sufi Afifi |
-| seat | 0 |
-| episode seed | 296865885 |
-| recorded banks | Sufi Afifi 77,652 / Mohammad Yaser Hussain 49,259 |
+| episode | 107912140 |
+| team | King Tian |
+| seat | 1 |
+| episode seed | 706162729 |
+| recorded banks | King Tian 165,836 / Mohammad Yaser Hussain 69,199 |
 
-That episode is one of our own ranked games: *Sufi Afifi* beat us in it, and the route is the
-stream they played from seat 0. The routes this replaced, kept for the record: episode
-105183038, team *Ryoya Tsuruoka*, seat 1, seed 1160306773, recorded banks maxout 130,519 /
-Ryoya Tsuruoka 130,322; and before it episode 105940728, team *Kaggriculture Agent*, seat 1,
-seed 1468242428, recorded banks Mohammad Yaser Hussain 92,988 / Kaggriculture Agent 133,474.
+That episode is one of our own ranked games: *King Tian* beat us in it by nearly 97,000 coins,
+and the route is the stream they played from seat 1. The routes this replaced, kept for the
+record: episode 107046935, team *Sufi Afifi*, seat 0, seed 296865885, recorded banks Sufi Afifi
+77,652 / Mohammad Yaser Hussain 49,259; before it episode 105183038, team *Ryoya Tsuruoka*, seat
+1, seed 1160306773, recorded banks maxout 130,519 / Ryoya Tsuruoka 130,322; and before that
+episode 105940728, team *Kaggriculture Agent*, seat 1, seed 1468242428, recorded banks Mohammad
+Yaser Hussain 92,988 / Kaggriculture Agent 133,474.
+
+The nine runners-up from the same screen, should a second submission want to diversify:
+`107937266` seat 1 (clora), `107736698` seat 0 (Artificial Idiocy Lab), `107728468` seat 1
+(junseok lee), `107985108` seat 1 (Emre Cirak), `107958640` seat 1 (Stanislav Tsepa),
+`107762354` seat 1 (Beyond), `107996389` seat 1 (icelemon2004), `107957794` seat 1 (east),
+`108017279` seat 0 (suk1yak1). All nine lose to the shipped route head to head, and
+`107937266` is the closest at -2,704.
 
 This is **behavioural** provenance: a record of legal public play, not the other team's source
 code, which we have never seen. Rule 2.11 makes every episode replay -- "including the actions
@@ -598,6 +640,147 @@ their solution, so record provenance (episode id, team, seat) for anything reuse
 
 ## What has been tested
 
+### Screening on the live harness
+
+The result that produced the current artifact. Two tools, both new, both in `../ai/analysis/`.
+
+**`route_divergence.py` -- divergence before strength.** `dedupe_tapes.py` collapses a pool on
+the hash of a whole stream, which is why four "distinct" finalists were near-copies. This
+clusters on *per-step* agreement instead. Over 812 clean opponent streams from 832 harvested
+records:
+
+- **427 distinct families** below 0.90 agreement with the then-shipped route
+- **99 from the unscreened band `56159091`**, 55 of which outbanked us in their own game
+- bimodal: 591 candidates at ~0.0 agreement, a cluster at 0.7-0.9, and **14 at exactly 1.0** --
+  opponents playing our own route back at us
+
+The pool was never short of diversity. Nobody had measured for it.
+
+**`screen_live.py` -- strength on the instrument we trust.** Drives `route_variant.py` against
+`main.py`, both seats, paired margins, with `RV_SET=_RACE_WEIGHT=0.0` so a swapped route is not
+scored against a `_SUPPLY` built for a different plan. Per-candidate caching beside a
+`.meta.json` naming the exact command, so a multi-hour stage survives interruption and a
+12-seed result cannot be read as a 40-seed one.
+
+Stage 1: 99 candidates, 12 paired seeds, band 9000. Stage 2: the 24 with a CI above zero, 40
+paired seeds, **fresh band 20000**.
+
+| route | stage 1 | stage 2 | win rate | agree | team |
+|---|---:|---:|---:|---:|---|
+| `107912140_1` | +166,036 | +160,420 | 100% | 0.711 | **King Tian -- shipped** |
+| `107937266_1` | +160,834 | +165,749 | 100% | 0.739 | clora |
+| `107736698_0` | +167,798 | +165,548 | 100% | 0.709 | Artificial Idiocy Lab |
+| `107728468_1` | +170,967 | +161,413 | 100% | 0.759 | junseok lee |
+| `107985108_1` | +170,882 | +161,308 | 100% | 0.752 | Emre Cirak |
+| `107958640_1` | +167,004 | +158,912 | 100% | 0.595 | Stanislav Tsepa |
+| `107762354_1` | +163,466 | +156,369 | 100% | 0.769 | Beyond |
+| `107996389_1` | +160,516 | +155,215 | 100% | 0.826 | icelemon2004 |
+| `107957794_1` | +157,692 | +149,533 | 100% | 0.850 | east |
+| `108017279_0` | +140,534 | +132,946 | 100% | 0.433 | suk1yak1 |
+| --- cliff --- | | | | | |
+| `107787043_0` | +14,768 | +15,083 | 100% | 0.765 | RngRng |
+
+Stable across both seed bands; only the order inside the top ten shuffles, and the cliff stays
+put. **Both seats come free**: `run_league` deals `--a` both seats while `route_variant` replays
+its recorded stream regardless, so a 100% win rate over 80 episodes means the route wins from
+either seat. That is the failure mode that killed the earlier seat-0 route.
+
+Top-ten pairwise agreement: median 0.66, range 0.34-0.87. Ten lines, not one family.
+
+**Round-robin decided it.** "Beats `main.py`" does not distinguish strength from exploiting our
+particular tape, so the top ten were baked into standalone agents with `tools/bake_route.py`
+(necessary -- `route_variant.py` reads its route from an env var, and both agents in a worker
+share the environment, so a round-robin through it plays mirrors) and played against each other
+at 24 paired seeds, band 30000, all at `_RACE_WEIGHT = 0.0`.
+
+`107912140_1` went **undefeated**: +2,704 vs `107937266_1`, +4,683 to +6,643 vs six others,
++10,298 vs `108017279_0`, +153,714 vs `main.py`, and exactly +0 against itself. `107937266_1`
+took 8 of 9 but lost to it 0-48, so the ranking is transitive with `107912140_1` on top.
+
+**Router headroom, recomputed.** Over the old four finalists the oracle was +236, which killed
+the idea. Over these ten, from stage 2's per-seed margins: best single +165,749, oracle with
+perfect per-seed foresight **+193,802**, headroom **+28,053**, with eight of ten winning at
+least one seed. Discount it honestly -- that oracle is measured against a `main.py` that no
+longer ships, and against each other these routes sit within +3k-8k. The router's headroom
+against the actual ladder is smaller and still unmeasured. It comes after this swap settles.
+
+**Operational.** `--workers 12` stalled a round-robin: 5.2 GB into swap, 641 MB free, most
+workers at 0% CPU for twelve minutes. This file already warned about it ("size `--workers`
+against free memory, not against `nproc`") and the warning was ignored for a whole session.
+Nothing measured wrong -- swapping costs time, not correctness -- but 4-5 workers is the ceiling
+on this box while other tooling is resident.
+
+### What `_front_run` is actually worth, and how a mirror nearly faked it
+
+Read this one before measuring anything reactive. It is the project's standing
+methodological trap in a new disguise, and it very nearly shipped a false number.
+
+**What is real.** `_front_run` gates on `_CLONE_CONFIDENCE`, action-distance against `_TRACE`.
+On the outgoing route that gate opened **0 times in 4,302 panel calls**. On the route that now
+ships, counted directly over full episodes:
+
+| opponent | calls | gate opened | orders appended | max clone confidence |
+|---|---:|---:|---:|---:|
+| the outgoing route | 717 | 24 | 0 | 2 |
+| `107937266_1` (screened rival) | 717 | **693** | **44** | 8 |
+| `107957794_1` (screened rival) | 717 | **693** | **44** | 8 |
+| `108017279_0` (screened rival) | 717 | 456 | 14 | 8 |
+
+The gate opens against opponents that are **not** running our plan. That is the convergence
+finding arriving from a third direction: these routes issue identical production actions and
+agree on 66-87% of all actions, so action-distance against `_TRACE` genuinely is small.
+
+**What is not real.** Sweeping the horizon through `route_variant.py --pool main.py` gave
+`_FRONT_RUN_HORIZON=0` at **-3,480** and horizon 3 at **+3,812**, confirmed +3,851 on a fresh
+seed band at 95.0%. Both statistics cleared the acceptance bar. Both numbers are artifacts.
+
+`route_variant.py` with no `RV_RECORD` replays **`main.py`'s own route**. So every one of those
+runs was a *mirror*, and in a mirror `_front_run`'s `_TRACE` lookahead predicts the opponent's
+glut exactly -- because the opponent is that trace. Re-measured against three independent
+screened routes on the same seeds, paired per seed:
+
+| opponent | value of `_front_run` (horizon 1 minus horizon 0) |
+|---|---:|
+| `107937266_1` | +705 [+421, +989] |
+| `107957794_1` | -330 [-507, -153] |
+| `108017279_0` | -261 [-357, -165] |
+| **pooled, n=72** | **+38 [-121, +197]** |
+
+Indistinguishable from zero, and **opponent-dependent in sign**. Raising the horizon to 3 is
+worth +59, -421 and +2 against the same three, with identical win rates. So
+`_FRONT_RUN_HORIZON` stays at **1**: no change ships, and the "reactive layer is live and worth
++3,480" reading is withdrawn.
+
+**The distinction that matters: opening the gate is not the same as having a valid prediction.**
+The detector correctly recognises a converged opponent, then consults *our* trace for what that
+opponent will dump -- and a converged opponent is not an identical one. The layer fires
+informatively only against a literal clone of our own route.
+
+**A fresh seed band does not fix a structurally wrong opponent.** That is the lesson to carry.
+The project already knows not to benchmark against `pass` or `closer_cleo`; add self-play with a
+*shared* `_TRACE` to the list whenever the thing being measured reads `_TRACE` to model the
+opponent. `RV_SET` sweeps of `_SORT_KEY`, `_SELLS_FIRST`, `_PROMOTE_*`, `_RESERVE` and
+`_RACE_WEIGHT` are unaffected -- none of them consults the opponent's future through our tape --
+but anything touching `_front_run` or `_CLONE_CONFIDENCE` must be measured against a *different*
+route, which is what `../ai/generated/roundrobin/` is kept for.
+
+### The market knobs re-checked on the new route
+
+Every recorded verdict was measured on a previous field plan, and `_RACE_WEIGHT` proved that
+those verdicts do not transfer. Re-run on this route, 40 paired seeds, band 60000:
+
+| config | old route | this route | reading |
+|---|---:|---:|---|
+| `_PROMOTE_IF_OPP_MONEY={}` | -462 | **-525** | the wheat hook is still load-bearing |
+| `_SORT_KEY=gross` | -388 | **-1,283** | `impact` is still the right default, by more |
+| `_SELLS_FIRST=True` | -13,996 | **-42,794** | three times worse; the tier-8 lesson, amplified |
+| `_FRONT_RUN_HORIZON=0` | exactly +0 (inert) | -3,480 **(mirror artifact)** | off-mirror it is +38 [-121, +197]; see above |
+
+The direction of every verdict survives the swap for the three that do not read the opponent
+through our own tape. Their magnitudes all moved *away* from zero, which is what you would
+expect when the margin is won in the market and this route competes there harder. The
+`_FRONT_RUN_HORIZON` row is the exception and is not a verdict at all -- see the section above.
+
 ### The route backbone
 
 This sweep is **superseded** for the current artifact: it selected 105940728 on band 55969317,
@@ -772,6 +955,12 @@ Clears the acceptance bar on both statistics, out of sample, at n=120. **And it 
 about one fortieth of that. It is free and it is real, and nobody should read it as progress
 toward the top of the ladder. A 40-seed run on band 12000 gave +36 [-10, +81] -- the same
 effect, simply underpowered, which is what an effect this small looks like at n=40.
+
+**Those numbers belong to the outgoing route.** `_RACE_WEIGHT` scales a glut term computed from
+`_SUPPLY`, which is calibrated to one field plan, so the whole curve is route-specific. Re-swept
+on the route that now ships it is flat from 1.0 to 2.0 (+33, +32, +38 at 40 paired seeds, every
+CI overlapping) and ships at 1.5, worth about +32. Re-sweep it on any future route rather than
+inheriting a value.
 
 ### The field plan may only be added to, and adding to it does not help
 
@@ -1002,7 +1191,10 @@ data/                            replays and model weights (gitignored, large)
 The screening funnel itself lives outside the repository, in `../ai/analysis/`:
 `pick_september.py` builds candidate pools, `dedupe_tapes.py` collapses them to one
 representative per distinct line, `screen_backbones.py` drives `run_panel.py` once per
-candidate, and `promote.py` carries one stage's survivors into the next. They are
+candidate, and `promote.py` carries one stage's survivors into the next. The funnel that
+selected the *current* route is two newer scripts beside them: `route_divergence.py` clusters
+by per-step agreement rather than whole-stream hash, and `screen_live.py` drives
+`run_league.py` -- live paired self-play -- instead of the panel. They are
 measurement scaffolding, not project source, and nothing they produce ships.
 
 `kaggriculture_agent/` is written flatten-safe: modules may import only the standard library
@@ -1013,7 +1205,8 @@ and siblings by absolute name, which `build_submission.py` strips.
 `closer_cleo`'s market layer is already fully parameterised, and several knobs ship at
 neutral or disabled values (`_RESERVE = {}`, `_PROMOTE_AFTER = {}`). `_RACE_WEIGHT` no longer
 does: it ships at **1.5** since the drain model and `_SUPPLY` were corrected -- see "Waking
-the dormant market layer".
+the dormant market layer". Its value is **route-specific** and must be re-swept whenever
+`_TRACE` changes, alongside regenerating `_SUPPLY` with `tools/measure_supply.py`.
 `kaggriculture_agent/market_variant.py` rebinds them rather than reimplementing anything, so
 the tape, clone detection and terminal handling stay byte-identical to the reference.
 
@@ -1084,7 +1277,7 @@ against `nproc`.
 ```bash
 .venv/bin/python -m pytest tests/ -q                    # parity, robustness, the baked route
 .venv/bin/python tools/bake_route.py \
-    --record data/episodes/107046935.json --seat 0       # rewrite main.py's field plan
+    --record data/episodes/107912140.json --seat 1       # rewrite main.py's field plan
 tar czf submission.tar.gz main.py                       # the submission is that one file
 ```
 
