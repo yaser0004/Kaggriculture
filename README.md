@@ -9,18 +9,19 @@ opponent decides the match.
 `main.py` is the submission: tier 9 of the public
 [Kaggriculture Reference Agents](https://www.kaggle.com/datasets/raykkretzschmar/kaggriculture-reference-agents)
 dataset (`closer_cleo.py`), with its field plan replaced by a harvested ladder route, one
-repaired function, and the market layer's `_RACE_WEIGHT` hook switched on. The clone detection
+repaired function, and the market layer's `_RACE_WEIGHT` hook switched **off**. The clone detection
 and the terminal handling are the reference agent's, untouched.
 
 **The route is what wins, and this one wins by a different mechanism than its predecessors.**
-`_TRACE` holds the 719-action stream team *King Tian* played from **seat 1 of episode
-107912140**, replayed from whichever seat we are dealt. Against the agent it replaces, in live
+`_TRACE` holds the 719-action stream team *アルモンド* played from **seat 0 of episode
+110000384** (seed 942825578; recorded banks 128,711 / 70,306), replayed from whichever seat
+we are dealt. Against the agent it replaces (the *King Tian* 107912140 route), in live
 paired self-play over 40 fresh seeds both seats:
 
 ```
-main.py vs the outgoing main.py, band 40000, 40 paired seeds
-  winrate  100.0% [95.4, 100.0]   W 80 T 0 L 0   bank 142,192 vs 56,030
-  paired   fired 40/40 (100%)   mean +172,324 [+161,961, +182,688]   sign p=0.000
+main.py vs the outgoing main.py, band 40000, 40 paired seats
+  winrate  100.0% [95.4, 100.0]   W 80 T 0 L 0   bank 125,321 vs 74,840
+  paired   fired 40/40 (100%)   mean +100,964 [+90,615, +111,312]   sign p=0.000
 ```
 
 Confirmed on two rating bands it was **not** selected on, against the real opponents those
@@ -28,21 +29,38 @@ submissions faced:
 
 | test | opponent | result |
 |---|---|---|
-| **live head-to-head vs the outgoing agent**, 40 seeds both seats | **live** | **80-0**, paired **+172,324** [+161,961, +182,688] |
-| **holdout band `56063196`** (n=314, both seats) | replayed | **297W-17L = 94.6%** [91.5, 96.6], delta **+23,799** [+19,026, +28,571], p=0.000 |
-| **holdout band `56119603`** (n=64, both seats) | replayed | **60W-4L = 93.8%** [85.0, 97.5], delta **+18,713** [+12,107, +25,320], p=0.000 |
-| round-robin vs the nine runners-up, 24 seeds each | **live** | **undefeated**, +2,704 to +10,298 |
+| **live head-to-head vs the outgoing agent**, 40 seeds both seats | **live** | **80-0**, paired **+100,964** [+90,615, +111,312] |
+| **holdout band `56063196`** (n=314, both seats) | replayed | **204W-110L = 65.0%** [59.5, 70.0], delta **+15,162** [+10,844, +19,480], p=0.000 |
+| **holdout band `56119603`** (n=64, both seats) | replayed | **46W-18L = 71.9%** [59.9, 81.4], delta **+7,501** [+2,641, +12,362], p=0.017 |
+| round-robin vs the three runners-up, 24 seeds each | **live** | **best row**: +8,773 and +9,151 (ACCEPT), +3,140 (30-18, ns) |
 
 As actually played on the ladder those same bands went 43.3% and 53.1%. Both seats carry it:
-164/173 and 133/141 on the larger band, 35/35 and 25/29 on the smaller. Re-ran identical to the
+111/173 and 93/141 on the larger band, 26/35 and 20/29 on the smaller. Re-ran identical to the
 coin over 10 paired seeds.
 
-**Mind the disagreement between the two instruments.** Live self-play says +172,324; the
-holdout panels say +19,000 to +24,000 of delta. Both are measured correctly and they are not
+**Mind the disagreement between the two instruments.** Live self-play says +100,964; the
+holdout panels say +7,500 to +15,000 of delta. Both are measured correctly and they are not
 measuring the same thing. The live number is against *our own outgoing agent*, which this route
 specifically dismantles -- and the previous route swap, worth +50,707 on its panel, moved the
-ladder by +427. **Treat the panel's +19k-24k as the honest expectation and the +172k as an
+ladder by +427. **Treat the panel's +8k-15k as the honest expectation and the +101k as an
 upper bound that flatters us.** The ladder is still the only verdict.
+
+**A third band dissents, and the dissent is understood.** On band `56159091` (n=178) the
+candidate goes 52W-126L = 29.2% [23.0, 36.3], delta -13,424, p=0.000, where the outgoing
+agent went 60.1%. Measured live, the candidate loses 0-48 (-86,651) to the *Sufi Afifi*
+107046935 route while beating everything else -- a genuine rock-paper-scissors cycle, not a
+panel artifact. But that line is leaving the ladder: 15 of the failing band's 178 opponents
+are its near-copies against 1 of 60 in the current band, and live it ties the new routes
+(20-28, 22-26) while losing 0-48 to both the outgoing agent and the strongest newcomer. The
+dissenting band's meta is stale; the two passing holdouts and the round-robin describe the
+current one. If Sufi-like lines return, revisit.
+
+**`_RACE_WEIGHT` ships at 0.0 on this route.** Re-swept after the swap: 0.0 beats 1.5 by
++210 [+111, +310] at 72.5% over 40 paired seeds (band 20000, ACCEPT on both clauses); 1.0 is
++39 and indistinguishable from 1.5; 2.0 loses -42. The glut term reads `_SUPPLY`, which moved
+substantially under this route (WHEAT 356 -> 460, EGG 78 -> 159, MILK 243 -> 174, WOOL
+161 -> 114, CARROT 90 -> 114, TOMATO 0 -> 22, FERTILIZER 351 -> 297), and the hook as
+calibrated no longer helps. The layer is off until rebuilt against this route's rhythm.
 
 ### Why it wins: it out-trades the old route, it does not out-produce it
 
@@ -274,26 +292,30 @@ came from after the fact is impossible.
 
 | field | value |
 |---|---|
-| episode | 107912140 |
-| team | King Tian |
-| seat | 1 |
-| episode seed | 706162729 |
-| recorded banks | King Tian 165,836 / Mohammad Yaser Hussain 69,199 |
+| episode | 110000384 |
+| team | アルモンド |
+| seat | 0 |
+| episode seed | 942825578 |
+| recorded banks | アルモンド 128,711 / Mohammad Yaser Hussain 70,306 |
 
-That episode is one of our own ranked games: *King Tian* beat us in it by nearly 97,000 coins,
-and the route is the stream they played from seat 1. The routes this replaced, kept for the
-record: episode 107046935, team *Sufi Afifi*, seat 0, seed 296865885, recorded banks Sufi Afifi
-77,652 / Mohammad Yaser Hussain 49,259; before it episode 105183038, team *Ryoya Tsuruoka*, seat
-1, seed 1160306773, recorded banks maxout 130,519 / Ryoya Tsuruoka 130,322; and before that
-episode 105940728, team *Kaggriculture Agent*, seat 1, seed 1468242428, recorded banks Mohammad
-Yaser Hussain 92,988 / Kaggriculture Agent 133,474.
+That episode is one of our own ranked games: *アルモンド* beat us in it by over 58,000 coins,
+and the route is the stream they played from seat 0. The routes this replaced, kept for the
+record: episode 107912140, team *King Tian*, seat 1, seed 706162729, recorded banks King Tian
+165,836 / Mohammad Yaser Hussain 69,199; before it episode 107046935, team *Sufi Afifi*,
+seat 0, seed 296865885, recorded banks Sufi Afifi 77,652 / Mohammad Yaser Hussain 49,259;
+before it episode 105183038, team *Ryoya Tsuruoka*, seat 1, seed 1160306773, recorded banks
+maxout 130,519 / Ryoya Tsuruoka 130,322; and before that episode 105940728, team
+*Kaggriculture Agent*, seat 1, seed 1468242428, recorded banks Mohammad Yaser Hussain 92,988
+/ Kaggriculture Agent 133,474.
 
-The nine runners-up from the same screen, should a second submission want to diversify:
-`107937266` seat 1 (clora), `107736698` seat 0 (Artificial Idiocy Lab), `107728468` seat 1
-(junseok lee), `107985108` seat 1 (Emre Cirak), `107958640` seat 1 (Stanislav Tsepa),
-`107762354` seat 1 (Beyond), `107996389` seat 1 (icelemon2004), `107957794` seat 1 (east),
-`108017279` seat 0 (suk1yak1). All nine lose to the shipped route head to head, and
-`107937266` is the closest at -2,704.
+The runners-up from the same screen, should a second submission want to diversify:
+`110115225` seat 0 (marching_zzz, +158,879 vs the outgoing agent but loses the round-robin),
+`110001855` seat 0 (ketterking), `110070183` seat 0 (wanghaozhi). The screen ran 50 distinct
+new-band families through live paired self-play (12 seeds) and confirmed 10 survivors at 40
+seeds on a fresh band; the top four went to a round-robin the shipped route leads. Note the
+cycle: `110115225` beats the outgoing agent by the most (+165,214) yet loses to all three
+newcomers head to head -- "beats main.py" does not distinguish strength from exploiting one
+tape, which is why the round-robin decides and not the screen.
 
 This is **behavioural** provenance: a record of legal public play, not the other team's source
 code, which we have never seen. Rule 2.11 makes every episode replay -- "including the actions
@@ -956,11 +978,11 @@ about one fortieth of that. It is free and it is real, and nobody should read it
 toward the top of the ladder. A 40-seed run on band 12000 gave +36 [-10, +81] -- the same
 effect, simply underpowered, which is what an effect this small looks like at n=40.
 
-**Those numbers belong to the outgoing route.** `_RACE_WEIGHT` scales a glut term computed from
+**Those numbers belonged to the King Tian route.** `_RACE_WEIGHT` scales a glut term computed from
 `_SUPPLY`, which is calibrated to one field plan, so the whole curve is route-specific. Re-swept
-on the route that now ships it is flat from 1.0 to 2.0 (+33, +32, +38 at 40 paired seeds, every
-CI overlapping) and ships at 1.5, worth about +32. Re-sweep it on any future route rather than
-inheriting a value.
+on the route that now ships (110000384) it is harmful: 0.0 beats 1.5 by +210 [+111, +310] at
+72.5% over 40 paired seeds, 1.0 is +39 (ns), 2.0 is -42 -- so it ships at **0.0**. Re-sweep it
+on any future route rather than inheriting a value.
 
 ### The field plan may only be added to, and adding to it does not help
 
