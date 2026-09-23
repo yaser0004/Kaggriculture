@@ -64,6 +64,15 @@ agents. Ruled out on the same screen: race default/margin, carrot ratio, fertili
 day, crop price floor, shed cap, tomato revenue gate, clone horizon, order-slot margin,
 herd swaps (sheep to cows costs ~1.8k a seed).
 
+**Wool does crash at our band, and cutting sheep is still wrong.** Over 50 live games of
+the two tracked submissions at ~2,200 our opponents' day-12 herd matched ours exactly (the
+band is this lineage's forks). Without a yarn store by day 9 (35 games) wool sat at the $1
+floor at some point in days 10-24 in 31 of them, mean 42 over days 12-23, while eggs held at
+53. Dropping the route's later sheep purchases in those games costs **-9,197 a seed**
+[-10,630, -7,764] over 40 fresh seeds: the sheep also make fertilizer daily and the rest of
+the route is scheduled around them. A sheep-to-goose swap would additionally need the
+pastures the route pre-builds (days before the purchase) dug and rebuilt as coops.
+
 **Frozen top-10 panel.** Against 200 recorded games of the current top-10 teams
 (`ashok205/kaggriculture-top10-replay-archive`, 2026-09-21/22) it wins 86.0% [80.5, 90.1].
 That flatters it heavily -- a replayed top-10 stream banks ~75k against the ~108k it
