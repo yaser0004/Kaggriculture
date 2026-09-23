@@ -1,7 +1,8 @@
-# Kaggriculture submission. Shipped verbatim from the public notebook
+# Kaggriculture submission. Derived from the public notebook
 # dmitriigluzdov/kaggriculture-more-wheat-smarter-sales (Kaggle kernel id 133334715,
 # output retrieved 2026-09-23, source sha256 in README "What ships today").
 # Apache-2.0; upstream notices follow unchanged and in LICENSE.txt / NOTICE.txt.
+# Local changes: _SR_MARGIN 8 -> 12, and the shipped_agent entry at the end of the file.
 # Strategy: Use the inspected Pipe-16 HybridOpening controller. Reassign idle workers during the first three days to plant, water and harvest one temporary wheat crop, then restore the planned pasture and deliver the wheat. Preserve the public Metav4 production and market controller. This is attributed reuse, and its stronger public source still needs live confirmation. Disable optional environment-dependent external library loading so the archive is self-contained.
 # Local packaging modifications, 2026-09-20. Original attribution retained.
 # Kaggriculture submission v9/3: public V39 (Apache-2.0, notices below) plus the v9 layers
@@ -5139,7 +5140,10 @@ agent = globals().pop('agent')
 # Claude SHEDROOM layer: sell shed goods before the night drop overflows. Own implementation.
 # Built by tools/claude_build_shedroom.py (derivation there).
 # ---------------------------------------------------------------------------
-_SR_MARGIN = 8
+# Local change: upstream ships 8. At 12 the day-end guard sells a little earlier; over 40
+# fresh seeds both seats it won more games against every public opponent tested and lost
+# ground against none (README "What ships today"). 16 and 24 were also measured.
+_SR_MARGIN = 12
 _SR_HOURS = (21, 22, 23)
 _SR_PRODUCTS = ("WHEAT", "CARROT", "TOMATO", "STRAWBERRY", "MELON", "EGG", "MILK", "WOOL", "FERTILIZER")
 _SR_REPORT = {"sr_turns": 0, "sr_units": 0, "sr_errors": 0}

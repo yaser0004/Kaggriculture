@@ -9,9 +9,10 @@ opponent decides the match.
 `main.py` is the public agent **"Kaggriculture: More Wheat, Smarter Sales"**
 (`dmitriigluzdov/kaggriculture-more-wheat-smarter-sales`, Kaggle kernel 133334715, output
 retrieved 2026-09-23, upstream `main.py` sha256
-`7ac1a2545ea285fa75b6a51b7ea0bbdb5f334f405f20e72b72f8188a1d898a35`), shipped byte-for-byte
-under a four-line provenance header, with one thin `shipped_agent` wrapper appended at the end (the engine calls the last
-callable, and upstream rebinds `agent` so often that a new name is required).
+`7ac1a2545ea285fa75b6a51b7ea0bbdb5f334f405f20e72b72f8188a1d898a35`), under a provenance
+header, with two local changes: one thin `shipped_agent` wrapper appended at the end (the
+engine calls the last callable, and upstream rebinds `agent` so often that a new name is
+required), and the shed-room margin `_SR_MARGIN` raised from 8 to 12 (below).
 It is Apache-2.0; `LICENSE.txt` and `NOTICE.txt` are the upstream files unchanged and ship
 inside `submission.tar.gz`. It is a long lineage (Thomas Tschinkel's Metav4, Yusuke
 Hayashi's ShopRouter, Ahmed Berat Ozer's V55/V56, shiiin9's order book, Dmitrii Gluzdov's
@@ -42,6 +43,26 @@ both-seat round robin on the live engine (1,584 games, zero errors):
 Every agent in the lineage banks ~95k in the matchups and they separate by 1-2k coins, so
 win rate between them is decided by small market edges. Titles quoting a leaderboard
 score are not evidence: the "2965" and "2944" agents place fifth and seventh.
+
+**The one knob that moved.** Twenty-eight single-knob variants (fourteen knobs, each nudged
+down and up) were screened at 12 seeds both seats against five public agents; every one
+was dormant or worse except `_SR_MARGIN`, the day-end guard that sells before the night
+drop overflows the 100-unit shed. Confirmed on 40 fresh seeds (both seats, five
+opponents, 400 games per row):
+
+| `_SR_MARGIN` | pool score | wins vs the four non-self opponents | paired margin vs 8 |
+|---:|---:|---:|---|
+| 8 (upstream) | 0.542 | 173 / 320 | -- |
+| **12 (ships)** | **0.632** | **193 / 320** | **+58 [+2, +114]** |
+| 16 | 0.623 | 192 / 320 | +2 [-72, +75] |
+| 24 | 0.640 | 199 / 320 | +133 [+20, +245] |
+
+24 scores highest but falls from 37/80 to 26/80 against Master Engine v3; 12 gains against
+every opponent and loses against none, so 12 ships. The coin effect is small: it is a
+tie-breaker that tips close games, which is what decides win rate between near-identical
+agents. Ruled out on the same screen: race default/margin, carrot ratio, fertilizer start
+day, crop price floor, shed cap, tomato revenue gate, clone horizon, order-slot margin,
+herd swaps (sheep to cows costs ~1.8k a seed).
 
 **Frozen top-10 panel.** Against 200 recorded games of the current top-10 teams
 (`ashok205/kaggriculture-top10-replay-archive`, 2026-09-21/22) it wins 86.0% [80.5, 90.1].
