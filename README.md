@@ -48,9 +48,11 @@ score are not evidence: the "2965" and "2944" agents place fifth and seventh.
 That flatters it heavily -- a replayed top-10 stream banks ~75k against the ~108k it
 banked live -- so the panel only ranks candidates against each other.
 
-**Where the gap to the top is.** Profiled per game, #1 team DSM buys land at steps 26-37
-(this lineage: 150), fertilizes 230 times (106), idles 214 unit-turns (570), and keeps 12
-cows and 6 geese (7.5 and 1.5). The lineage is production-limited, not market-limited.
+**Where the gap to the top is.** Not the opening. Over 40 archive games #1 team DSM is level
+with its opponents in cash through day 14 (within a few hundred coins), gains ~5k over days
+15-19, and ends +8,259 on average (40-0). Its land lands around step 156, the same as this
+lineage; the `BUY_LAND` orders it issues on day 1 are attempts that fail for lack of cash,
+so counting submitted orders overstates early expansion. Read purchases off farm state.
 
 ## Previous agent: tape route (retired 2026-09-23)
 
