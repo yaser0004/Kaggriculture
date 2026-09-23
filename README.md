@@ -1236,8 +1236,11 @@ in mirror matches; against the tiers 4-8 ladder the gate stays shut and the agen
 ## Layout
 
 ```
-main.py                          the submission (self-contained; see "Building" below)
+main.py                          the submission: the public More Wheat agent (Apache-2.0)
+LICENSE.txt, NOTICE.txt          main.py's upstream licence and notices; they ship in the tarball
 closer_cleo.py                   tier-9 reference agent: the tape and the market layer
+rancher_rita.py                  tier-5 reference agent, loaded by policy_variant.py
+LICENSE-reference-agents.txt     MIT text for closer_cleo.py and rancher_rita.py (not the _TRACE)
 kaggriculture_agent/             original heuristic agent (constants, economy, planner, ops, brain)
   market_variant.py              parameterised market layer over the cleo tape, for sweeps
   policy_variant.py              parameterised field plan over the authored ladder scheduler
@@ -1254,7 +1257,7 @@ tools/bake_route.py              writes a harvested route into main.py's _TRACE,
 tools/corpus_records.py          pulls action streams out of the public corpus's replay shards
 tools/measure_supply.py          regenerates main._SUPPLY from the shipped route's realized sells
 tools/build_submission.py        flattens kaggriculture_agent/ into a single-file main.py
-tests/                           engine-constant parity, agent robustness, endgame liquidation
+tests/                           engine-constant parity, robustness, entry point, built artifact
 data/                            replays and model weights (gitignored, large)
   episodes/                      harvested opponent records, one json per episode
   corpus/                        public corpus replay shards (replays_*.parquet)
@@ -1267,10 +1270,9 @@ data/                            replays and model weights (gitignored, large)
 The screening funnel's driver scripts were working scripts and are not part of this
 repository. Its stages: build candidate pools, collapse them to one representative per
 distinct line, drive `run_panel.py` once per candidate, and carry one stage's survivors
-into the next. The funnel that
-selected the *current* route is two newer scripts beside them: `route_divergence.py` clusters
-by per-step agreement rather than whole-stream hash, and `screen_live.py` drives
-`run_league.py` -- live paired self-play -- instead of the panel. They are
+into the next. The last tape route was selected by two later scripts, also outside the
+repository: one clustered by per-step agreement rather than whole-stream hash, the other
+drove `run_league.py` -- live paired self-play -- instead of the panel. They are
 measurement scaffolding, not project source, and nothing they produce ships.
 
 `kaggriculture_agent/` is written flatten-safe: modules may import only the standard library

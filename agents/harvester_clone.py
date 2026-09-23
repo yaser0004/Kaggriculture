@@ -26,14 +26,15 @@ except ImportError:
 
 import importlib.util
 
+# kaggle_environments may exec this file without __file__; the cwd entries cover that case.
+_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) if "__file__" in globals() else os.getcwd()
+
+
 def _load_trace():
-    p = os.path.join(os.path.dirname(os.path.abspath(__file__)) if "__file__" in globals() else os.getcwd(),
-                     "..", "ai", "research", "refagents", "closer_cleo.py")
-    # try multiple locations
     candidates = [
-        os.path.join(os.getcwd(), "ai", "research", "refagents", "closer_cleo.py"),
-        os.path.join(os.getcwd(), "..", "ai", "research", "refagents", "closer_cleo.py"),
-        "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/ai/research/refagents/closer_cleo.py",
+        os.path.join(_REPO, "closer_cleo.py"),
+        os.path.join(os.getcwd(), "closer_cleo.py"),
+        os.path.join(os.getcwd(), "source", "closer_cleo.py"),
     ]
     for path in candidates:
         if os.path.exists(path):

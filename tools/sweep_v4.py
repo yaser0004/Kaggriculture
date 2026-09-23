@@ -5,8 +5,11 @@ Each config is a dict patching planner constants at runtime, then runs
 win rate. Runs sequentially (no multiprocessing) for reliability; ~2.5s/ep
 × 72 eps ≈ 3 min.
 """
+import os
 import sys
 sys.path.insert(0, ".")
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 import copy
 
@@ -125,7 +128,7 @@ def main():
         them_meta = []
         wins = 0
         for seed in range(6):
-            us, them = run_one(name, patch, seed, "../ai/research/refagents/closer_cleo.py")
+            us, them = run_one(name, patch, seed, os.path.join(ROOT, "closer_cleo.py"))
             us_meta.append(us)
             them_meta.append(them)
             wins += (us > them)

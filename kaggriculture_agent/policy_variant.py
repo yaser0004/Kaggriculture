@@ -34,10 +34,8 @@ import re
 
 _SEARCH = [
     "/kaggle_simulations/agent/rancher_rita.py",
+    os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "rancher_rita.py"),
     os.path.join(os.getcwd(), "rancher_rita.py"),
-    "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/source/rancher_rita.py",
-    "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/ai/research/refagents/rancher_rita.py",
-    os.path.join(os.getcwd(), "ai/research/refagents/rancher_rita.py"),
 ]
 
 

@@ -1,6 +1,9 @@
 """Simple sweep - no reload, just global patches, sequential."""
+import os
 import sys
 sys.path.insert(0, ".")
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 from kaggle_environments import make
 import kaggriculture_agent.planner as planner
 import kaggriculture_agent.brain as brain
@@ -78,7 +81,7 @@ for name, patch in CONFIGS:
     # vs meta 3 seeds
     for seed in range(3):
         env = make("kaggriculture", configuration={"episodeSteps":720,"seed":seed}, debug=False)
-        env.run([brain._agent, "../ai/research/refagents/closer_cleo.py"])
+        env.run([brain._agent, os.path.join(ROOT, "closer_cleo.py")])
         us, them = env.steps[-1][0].reward, env.steps[-1][1].reward
         print(f"  meta seed {seed}: us=${us:.0f} them=${them:.0f} {'WIN' if us>them else 'LOSS'}")
     restore()

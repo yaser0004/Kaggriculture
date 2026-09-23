@@ -10,13 +10,15 @@ Expected: early $1k at day5 (tape) vs $100 (brain), then custom can diverge.
 import importlib.util
 import os
 
+# kaggle_environments may exec this file without __file__; the cwd entries cover that case.
+_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) if "__file__" in globals() else os.getcwd()
+
+
 def _load_trace():
     for p in [
-        "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/ai/research/refagents/closer_cleo.py",
-        os.path.join(os.getcwd(), "ai/research/refagents/closer_cleo.py"),
-        os.path.join(os.getcwd(), "../ai/research/refagents/closer_cleo.py"),
-        "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/source/closer_cleo.py",
-        "closer_cleo.py",
+        os.path.join(_REPO, "closer_cleo.py"),
+        os.path.join(os.getcwd(), "closer_cleo.py"),
+        os.path.join(os.getcwd(), "source", "closer_cleo.py"),
     ]:
         if os.path.exists(p):
             spec = importlib.util.spec_from_file_location("closer_cleo", p)
