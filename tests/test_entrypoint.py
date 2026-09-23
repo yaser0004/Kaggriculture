@@ -20,6 +20,9 @@ import pytest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SUBMISSION = os.path.join(ROOT, "main.py")
+# The shipped file rebinds `agent` in many layers, and a rebound name keeps its original
+# slot in the namespace, so our outermost wrapper has a name of its own.
+ENTRY = "shipped_agent"
 
 
 def _module_namespace():
@@ -32,9 +35,9 @@ def _module_namespace():
 def test_last_callable_is_agent():
     namespace = _module_namespace()
     last = [name for name, value in namespace.items() if callable(value)][-1]
-    assert last == "agent", (
-        f"the engine will call {last!r}, not 'agent' -- move `def agent` back to the "
-        "bottom of main.py, below every helper")
+    assert last == ENTRY, (
+        f"the engine will call {last!r}, not {ENTRY!r} -- move `def {ENTRY}` back to the "
+        "bottom of main.py, below every helper, and never reuse a name defined above it")
 
 
 def test_engine_loader_agrees():
@@ -45,4 +48,4 @@ def test_engine_loader_agrees():
         pytest.skip("kaggle_environments not installed")
     with open(SUBMISSION) as fh:
         loaded = get_last_callable(fh.read(), path=SUBMISSION)
-    assert loaded.__name__ == "agent"
+    assert loaded.__name__ == ENTRY

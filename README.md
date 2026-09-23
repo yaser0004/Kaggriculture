@@ -6,6 +6,57 @@ opponent decides the match.
 
 ## What ships today
 
+`main.py` is the public agent **"Kaggriculture: More Wheat, Smarter Sales"**
+(`dmitriigluzdov/kaggriculture-more-wheat-smarter-sales`, Kaggle kernel 133334715, output
+retrieved 2026-09-23, upstream `main.py` sha256
+`7ac1a2545ea285fa75b6a51b7ea0bbdb5f334f405f20e72b72f8188a1d898a35`), shipped byte-for-byte
+under a four-line provenance header, with one thin `shipped_agent` wrapper appended at the end (the engine calls the last
+callable, and upstream rebinds `agent` so often that a new name is required).
+It is Apache-2.0; `LICENSE.txt` and `NOTICE.txt` are the upstream files unchanged and ship
+inside `submission.tar.gz`. It is a long lineage (Thomas Tschinkel's Metav4, Yusuke
+Hayashi's ShopRouter, Ahmed Berat Ozer's V55/V56, shiiin9's order book, Dmitrii Gluzdov's
+rescue controller); the notices in the file name each contributor.
+
+**Why the tape stack was retired.** Five route bakes each measured +50k to +100k locally,
+and the ladder never held above ~2000. Replayed routes bank ~90k live against the 128k-165k
+their source episodes banked. The top of the ladder is reactive: top-10 streams share an
+action prefix only through the first ~24-136 turns, so a recording cannot follow them.
+
+**How it was chosen.** Thirteen public agents updated 2026-09-22/23 were pulled, their
+decoded payloads scanned for network, subprocess and file I/O (none; one optional JSON read
+behind an env var that is unset on Kaggle), deduplicated, and played in a 12-seed
+both-seat round robin on the live engine (`ai/analysis/rr_0923/`, 1,584 games, zero errors):
+
+| agent | round-robin score |
+|---|---:|
+| **More Wheat, Smarter Sales** (= V40 Challenger, identical play) | **0.735** |
+| Master Engine v3 (= v15stack) | 0.667 |
+| 7-Turn Rescue (= Shepherd's Ledger) | 0.625 |
+| Herd-Safe Sale Window race ca25 | 0.606 |
+| "The 2965 Master Hybrid Engine" | 0.530 |
+| Demand-Preserving Turn Sale Timing | 0.356 |
+| "Thomas 2944 candidate" | 0.288 |
+| Multi-Route Farming Agent | 0.167 |
+| previous `main.py` (tape route 110000384) | **0.000** (0-264, -57k a seed) |
+
+Every agent in the lineage banks ~95k in the matchups and they separate by 1-2k coins, so
+win rate between them is decided by small market edges. Titles quoting a leaderboard
+score are not evidence: the "2965" and "2944" agents place fifth and seventh.
+
+**Frozen top-10 panel.** Against 200 recorded games of the current top-10 teams
+(`ashok205/kaggriculture-top10-replay-archive`, 2026-09-21/22) it wins 86.0% [80.5, 90.1].
+That flatters it heavily -- a replayed top-10 stream banks ~75k against the ~108k it
+banked live -- so the panel only ranks candidates against each other.
+
+**Where the gap to the top is.** Profiled per game, #1 team DSM buys land at steps 26-37
+(this lineage: 150), fertilizes 230 times (106), idles 214 unit-turns (570), and keeps 12
+cows and 6 geese (7.5 and 1.5). The lineage is production-limited, not market-limited.
+
+## Previous agent: tape route (retired 2026-09-23)
+
+Everything below this heading up to "Measurement discipline" describes the retired tape
+agent. It is kept for its measured lessons; its numbers do not describe `main.py`.
+
 `main.py` is the submission: tier 9 of the public
 [Kaggriculture Reference Agents](https://www.kaggle.com/datasets/raykkretzschmar/kaggriculture-reference-agents)
 dataset (`closer_cleo.py`), with its field plan replaced by a harvested ladder route, one
@@ -1297,15 +1348,13 @@ against `nproc`.
 ## Running and building
 
 ```bash
-.venv/bin/python -m pytest tests/ -q                    # parity, robustness, the baked route
-.venv/bin/python tools/bake_route.py \
-    --record data/episodes/107912140.json --seat 1       # rewrite main.py's field plan
-tar czf submission.tar.gz main.py                       # the submission is that one file
+.venv/bin/python -m pytest tests/ -q                    # parity, robustness, the built artifact
+tar czf submission.tar.gz main.py LICENSE.txt NOTICE.txt   # agent plus its Apache-2.0 notices
 ```
 
 `tools/build_submission.py` flattens `kaggriculture_agent/` into a single file. That is the
 build for the original heuristic agent and is not what ships; the submission is `main.py`
-alone.
+with its two notice files. `tools/bake_route.py` belongs to the retired tape agent.
 
 **A submission must be self-contained.** `../ai/analysis/errors/104635987.json` is a real Kaggle failure:
 `FileNotFoundError: closer_cleo.py not found`, from an agent that loaded the tape at runtime.
