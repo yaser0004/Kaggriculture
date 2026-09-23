@@ -7,8 +7,8 @@ blob is therefore the whole change needed to put a different route in the field.
 
 The route ships baked in rather than loaded: a submission may not read anything
 external at runtime (competition rules 2.12, No Ingress or Egress), and an
-earlier attempt to load a file at inference is the FileNotFoundError recorded in
-`ai/analysis/errors/104635987.json`.
+earlier attempt to load a file at inference failed with FileNotFoundError on Kaggle
+(episode 104635987).
 
 Provenance is not optional. Rule 2.8 obliges a winner to open-source and
 describe their solution, and a route taken from another team's published replay

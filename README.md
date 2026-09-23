@@ -25,7 +25,7 @@ action prefix only through the first ~24-136 turns, so a recording cannot follow
 **How it was chosen.** Thirteen public agents updated 2026-09-22/23 were pulled, their
 decoded payloads scanned for network, subprocess and file I/O (none; one optional JSON read
 behind an env var that is unset on Kaggle), deduplicated, and played in a 12-seed
-both-seat round robin on the live engine (`ai/analysis/rr_0923/`, 1,584 games, zero errors):
+both-seat round robin on the live engine (1,584 games, zero errors):
 
 | agent | round-robin score |
 |---|---:|
@@ -254,7 +254,7 @@ commanding hands that no longer existed, plants decayed 18 -> 9 -> 0, livestock 
 Measured frequency: 3 of 30 games show workforce loss, 1 of 30 is catastrophic. It is worth
 ~1.1 points of win rate (48.3% -> 49.4% excluding those two games) but a large share of the
 mean margin (+5,750 -> +8,989), which is why it shows up as an outlier rather than as a
-trend. See `../ai/analysis/gap-diagnosis.md`.
+trend.
 
 `_fund_labour` in `main.py` addresses this: when the arithmetic says the buys queued ahead of
 a `HIRE` would starve it, the hires are lifted past them. Sells keep the front of the queue --
@@ -597,7 +597,7 @@ tapes -- 7.1% of the pool**, drawn from both sources across five days. The meta 
 converged that far: two different players submitted byte-identical streams. Screening
 without collapsing that would break the funnel and not merely slow it, because a 131-tape
 family scores identically by construction and would take up to two thirds of Stage 1's 200
-survivors. `../ai/analysis/dedupe_tapes.py` keeps one representative per family, the lowest
+survivors. The dedupe step keeps one representative per family, the lowest
 episode id, and carries `family_size` forward -- a line 131 people play is a different claim
 from a line one person played.
 
@@ -717,7 +717,8 @@ their solution, so record provenance (episode id, team, seat) for anything reuse
 
 ### Screening on the live harness
 
-The result that produced the current artifact. Two tools, both new, both in `../ai/analysis/`.
+The result that produced the retired tape artifact, from two screening tools that were
+working scripts and are not part of this repository.
 
 **`route_divergence.py` -- divergence before strength.** `dedupe_tapes.py` collapses a pool on
 the hash of a whole stream, which is why four "distinct" finalists were near-copies. This
@@ -913,7 +914,7 @@ What the corpus also shows is that the top of the ladder is **not** running a fi
 distinct action stream in **every game** by turn 719 (0 of 6 submissions frozen past turn
 200), and the divergence lands in the market/purchase queue with `farmer` and `hands`
 identical. The structure to copy is a frozen backbone plus a *reactive* endgame, not a router
-over more tapes. See `../ai/analysis/gap-diagnosis.md`.
+over more tapes.
 
 ### Against opponents that react
 
@@ -1263,10 +1264,10 @@ data/                            replays and model weights (gitignored, large)
   corpus_top50/                  tapes repeat-played by current top-50 leaderboard teams
 ```
 
-The screening funnel itself lives outside the repository, in `../ai/analysis/`:
-`pick_september.py` builds candidate pools, `dedupe_tapes.py` collapses them to one
-representative per distinct line, `screen_backbones.py` drives `run_panel.py` once per
-candidate, and `promote.py` carries one stage's survivors into the next. The funnel that
+The screening funnel's driver scripts were working scripts and are not part of this
+repository. Its stages: build candidate pools, collapse them to one representative per
+distinct line, drive `run_panel.py` once per candidate, and carry one stage's survivors
+into the next. The funnel that
 selected the *current* route is two newer scripts beside them: `route_divergence.py` clusters
 by per-step agreement rather than whole-stream hash, and `screen_live.py` drives
 `run_league.py` -- live paired self-play -- instead of the panel. They are
@@ -1358,7 +1359,7 @@ tar czf submission.tar.gz main.py LICENSE.txt NOTICE.txt   # agent plus its Apac
 build for the original heuristic agent and is not what ships; the submission is `main.py`
 with its two notice files. `tools/bake_route.py` belongs to the retired tape agent.
 
-**A submission must be self-contained.** `../ai/analysis/errors/104635987.json` is a real Kaggle failure:
+**A submission must be self-contained.** Episode 104635987 is a real Kaggle failure:
 `FileNotFoundError: closer_cleo.py not found`, from an agent that loaded the tape at runtime.
 Embed the base85 `_TRACE` inline the way `closer_cleo.py` does; never import it at inference.
 Verify the built artifact from a directory containing nothing else, so no loader path can

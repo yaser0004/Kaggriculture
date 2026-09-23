@@ -12,7 +12,10 @@ same output record, so `replay_agent.py`, `route_variant.py` and `run_panel.py` 
 without knowing where they came from.
 
     .venv/bin/python tools/corpus_records.py \
-        --candidates ../ai/analysis/backbone_candidates.json --out data/corpus_routes
+        --candidates candidates.json --out data/corpus_routes
+
+`candidates.json` is a JSON list of objects carrying at least `episode_id`; other fields
+are ignored.
 
 Memory, not disk, is the constraint: a decoded replay is a few hundred MB, so shards are read
 one row group at a time and only the groups holding a wanted episode are decompressed.
