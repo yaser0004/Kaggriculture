@@ -84,6 +84,51 @@ with its opponents in cash through day 14 (within a few hundred coins), gains ~5
 lineage; the `BUY_LAND` orders it issues on day 1 are attempts that fail for lack of cash,
 so counting submitted orders overstates early expansion. Read purchases off farm state.
 
+## Ladder state and what the live results taught (2026-09-25)
+
+**Tracked pair.** Only the latest two submissions play ranked games and count for the final
+evaluation, so these two are the entry:
+
+| ref | agent | source | score (games) |
+|---|---|---|---:|
+| `56519708` | `main.py` as committed (More Wheat + `_SR_MARGIN` 12) | this repo, `9589eca` | 2,179.9 (112) |
+| `56519707` | Master Engine v3, the public notebook's tarball verbatim | `guruprasaathas111/kaggriculture-master-engine-v3`, tarball sha256 prefix `0f7b1404` | 1,827.0 (99) |
+
+Team row: 2,179.9, rank 1,257 of 9,984 (it was 1,453.9, rank 2,757, before the pivot). The
+tenth place sits at 2,942. **Do not upload anything else without meaning to replace one of
+these:** a new upload rotates the older tracked submission out, and a rotated-out submission
+stops playing at its last score. On 2026-09-24 three test uploads did exactly that and took
+the team row from 2,253 to 1,768 until the pair was resubmitted and re-climbed from 600.
+
+**Public agents measured live, and where they settled.**
+
+| agent (public notebook, verbatim) | live score | local verdict vs our agent |
+|---|---:|---|
+| More Wheat + `_SR_MARGIN` 12 (ours) | ~2,180-2,250 | -- |
+| Master Engine v3 | ~2,260 first run, ~1,830 second | 10-14 head to head |
+| Melon Threshold Squeeze (goodpjw2008) | ~1,615 | beat us 24-0, +28.7k a seed |
+| Market Rhythm Sale Policy (alperen5252525, author LB 2,712) | ~1,757 | lost 0-12, -11.3k |
+| Shop Router Reactive V5 (aurax7, author LB 2,840) | ~1,539 | lost 0-12, -11.9k |
+
+**No local instrument predicted the ladder.** The five-agent public pool and a panel of 120
+recorded live games at our band (which reproduces our own agent's record, 66W vs 65W) both
+ranked melon far above our agent; live it settled ~600 points below. Both ranked the two
+high-author agents far below; live they settled between. A top author's public notebook is
+older than the bot on the board and tells nothing about its score. Inside this lineage the
+panel is at least faithful, and on it `_SR_MARGIN` 8 / 12 / 24 win 65 / 66 / 70 of 120,
+which is noise.
+
+**Opponent-fingerprint switching is dead.** The opponent's cash at step 1 is an exact,
+seed-independent fingerprint of its public family (e.g. 2,843 / 2,855 / 3,000 against a melon
+opening), but handing the game to a counter-agent after the opener loses every time (0-12,
+-14k to -27k): these agents only work when they play their own opening.
+
+**Where the ceiling is.** The public lineage settles at ~2,200-2,300 and every tweak of it
+moves tens of points. The top teams run private reactive agents; #1 (DSM) is level with its
+opponents through day 14 and gains ~5k over days 15-19, with more cows and geese, fewer
+sheep and some tomatoes. Replacing this lineage's herd lost 1.8k-9.2k a seed every way it was
+tried, so a top-ten entry would need a new reactive agent, not a fork.
+
 ## Previous agent: tape route (retired 2026-09-23)
 
 Everything below this heading up to "Measurement discipline" describes the retired tape
