@@ -1363,6 +1363,12 @@ Snapshots taken when the competition closed, so the working tree could be remove
 `.tar.zst` is restored from the directory it was taken from with
 `zstd -dc --long=27 <file> | tar -x`.
 
+Every archive except `corpus-extracts.tar.zst` is stored as 8 MB parts
+(`<name>.tar.zst.part00`, `.part01`, ...), because git hosts cut off a single push that
+takes more than about 100 seconds on a slow uplink. Rejoin and unpack in one step with
+`cat archive/<name>.tar.zst.part* | zstd -dc --long=27 | tar -x`. `archive/SHA256SUMS`
+lists the hash of each rejoined `.tar.zst`, for `cat ... | sha256sum` to check against.
+
 | file | restores to | contents |
 |---|---|---|
 | `replays-json.tar.zst` | `data/` | harvested opponent/route replay JSONs (1,895 files, ~10 GB raw) |
