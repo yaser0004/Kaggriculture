@@ -1,0 +1,19 @@
+
+../ai/generated/public_agents/kaggriculture-v40-challenger/main.py  |  72 episodes in 188s (4 workers)
+
+vs ../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py
+    winrate   75.0% [ 55.1,  88.0]   W 18 T 0 L 6   bank 94799 vs 94517
+    paired   fired 12/12 seeds (100%)   mean +563 [+85, +1041]   sign p=0.146
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/the-shepherds-ledger-herd-safe-sovereign/main.py
+    winrate   75.0% [ 55.1,  88.0]   W 18 T 0 L 6   bank 94794 vs 94525
+    paired   fired 12/12 seeds (100%)   mean +539 [+75, +1002]   sign p=0.146
+    verdict  ACCEPT
+
+vs main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 122267 vs 91392
+    paired   fired 12/12 seeds (100%)   mean +61750 [+43804, +79696]   sign p=0.000
+    verdict  ACCEPT
+
+wrote ../ai/analysis/rr_0923/rr_8.json

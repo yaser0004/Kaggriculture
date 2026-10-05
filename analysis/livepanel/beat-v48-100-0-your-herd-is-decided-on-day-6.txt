@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/beat-v48-100-0-your-herd-is-decided-on-day-6/main.py  |  120 panel games in 266s (3 workers)
+
+  candidate   19W 0T 101L   winrate  15.8% [10.4, 23.4]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean -1843 [-2890, -796]
+  delta       mean -1387 [-2583, -191]   sign p=0.000
+    seat 0: 9/51 wins
+    seat 1: 10/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   13.3%  margin    -2143  delta -1779
+    56503654  n=  60   18.3%  margin    -1543  delta -995
+
+  worst 5 matchups:
+    112746682  vs yjshyfy                      seat 0     85650 vs   101837  (-16187)
+    112663546  vs Quantum Farm                 seat 1     88643 vs   101491  (-12848)
+    112670965  vs t07_noma                     seat 0     79511 vs    89853  (-10342)
+    112620023  vs NineThree                    seat 0     61414 vs    71046  (-9632)
+    112772436  vs taiseiu                      seat 0    105930 vs   115477  (-9547)
+
+wrote ../ai/analysis/livepanel/beat-v48-100-0-your-herd-is-decided-on-day-6.json

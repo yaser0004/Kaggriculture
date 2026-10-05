@@ -1,0 +1,2786 @@
+{
+  "../ai/generated/public_agents/103-128-fresh-public-v43-sparse-shop-hybrid/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 36617.666666666664,
+    "margin_ci": [
+      27164.493812421846,
+      46070.83952091148
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 30728.0,
+      "93001": 25622.0,
+      "93002": 53866.0,
+      "93003": 32728.0,
+      "93004": 48950.0,
+      "93005": 27812.0
+    }
+  },
+  "../ai/generated/public_agents/159-160-vs-frontier-v20-weed-slip-recovery/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 123154.83333333333,
+    "margin_ci": [
+      108903.2027055353,
+      137406.46396113138
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 141365.0,
+      "93001": 127560.0,
+      "93002": 143996.0,
+      "93003": 118092.0,
+      "93004": 99594.0,
+      "93005": 108322.0
+    }
+  },
+  "../ai/generated/public_agents/177-180-fresh-top-30-v21-1-conditional-memory/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 99277.33333333333,
+    "margin_ci": [
+      81679.75481854695,
+      116874.91184811971
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 73216.0,
+      "93001": 73744.0,
+      "93002": 118338.0,
+      "93003": 124878.0,
+      "93004": 98030.0,
+      "93005": 107458.0
+    }
+  },
+  "../ai/generated/public_agents/238-238-known-streams-v58-minimax-closed-loop/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 28949.666666666668,
+    "margin_ci": [
+      19792.657285580626,
+      38106.67604775271
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 24958.0,
+      "93001": 23320.0,
+      "93002": 27966.0,
+      "93003": 28738.0,
+      "93004": 17810.0,
+      "93005": 50906.0
+    }
+  },
+  "../ai/generated/public_agents/25-27-strict-future-v27-midgame-meta-reset/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 55061.333333333336,
+    "margin_ci": [
+      43951.34664617339,
+      66171.32002049328
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 41704.0,
+      "93001": 44860.0,
+      "93002": 46026.0,
+      "93003": 67880.0,
+      "93004": 53996.0,
+      "93005": 75902.0
+    }
+  },
+  "../ai/generated/public_agents/2780-beyond-48-0-128-128-worlds-with-95-cis/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 3000.6666666666665,
+    "margin_ci": [
+      2814.987540238543,
+      3186.34579309479
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 2778.0,
+      "93001": 3252.0,
+      "93002": 2828.0,
+      "93003": 2840.0,
+      "93004": 2988.0,
+      "93005": 3318.0
+    }
+  },
+  "../ai/generated/public_agents/40-40-early-floor-39-46-top-10-v48-fast-routes/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 36343.333333333336,
+    "margin_ci": [
+      26677.882162031616,
+      46008.784504635056
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 30748.0,
+      "93001": 25682.0,
+      "93002": 53866.0,
+      "93003": 32752.0,
+      "93004": 48950.0,
+      "93005": 26062.0
+    }
+  },
+  "../ai/generated/public_agents/84-84-base-public-holdout-v14-clone-preemption/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 76781.0,
+    "margin_ci": [
+      69387.8924881689,
+      84174.1075118311
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 64618.0,
+      "93001": 81120.0,
+      "93002": 80018.0,
+      "93003": 71818.0,
+      "93004": 72086.0,
+      "93005": 91026.0
+    }
+  },
+  "../ai/generated/public_agents/adaptive-farming-strategy-for-kaggriculture/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 68703.66666666667,
+    "margin_ci": [
+      53935.97788740478,
+      83471.35544592857
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 33660.0,
+      "93001": 82338.0,
+      "93002": 75738.0,
+      "93003": 83452.0,
+      "93004": 65196.0,
+      "93005": 71838.0
+    }
+  },
+  "../ai/generated/public_agents/agent-analytics-tool-agent/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -4006.0,
+    "margin_ci": [
+      -7373.771599349735,
+      -638.2284006502655
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -1452.0,
+      "93001": -4390.0,
+      "93002": 1006.0,
+      "93003": -11486.0,
+      "93004": -4484.0,
+      "93005": -3230.0
+    }
+  },
+  "../ai/generated/public_agents/a-song-of-ice-and-fire-fixed-flexible/main.py": {
+    "n": 12,
+    "wins": 10,
+    "ties": 0,
+    "winrate": 0.8333333333333334,
+    "wilson": [
+      0.5519636426153274,
+      0.9530358523851776
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 21003.666666666668,
+    "margin_ci": [
+      -65.07098056201357,
+      42072.40431389535
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": 37048.0,
+      "93001": -24464.0,
+      "93002": 13238.0,
+      "93003": 30470.0,
+      "93004": 52294.0,
+      "93005": 17436.0
+    }
+  },
+  "../ai/generated/public_agents/a-wonderful-life/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -3962.3333333333335,
+    "margin_ci": [
+      -7718.9906942493435,
+      -205.675972417323
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -698.0,
+      "93001": -4808.0,
+      "93002": 1436.0,
+      "93003": -12166.0,
+      "93004": -4846.0,
+      "93005": -2692.0
+    }
+  },
+  "../ai/generated/public_agents/beat-v48-100-0-your-herd-is-decided-on-day-6/main.py": {
+    "n": 12,
+    "wins": 0,
+    "ties": 0,
+    "winrate": 0.0,
+    "wilson": [
+      0.0,
+      0.2425007574992425
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -2602.3333333333335,
+    "margin_ci": [
+      -3881.46700172682,
+      -1323.199664939847
+    ],
+    "sign_p": 0.03125,
+    "decisive": false,
+    "margins": {
+      "93000": -3586.0,
+      "93001": -2060.0,
+      "93002": -5190.0,
+      "93003": -852.0,
+      "93004": -1278.0,
+      "93005": -2648.0
+    }
+  },
+  "../ai/generated/public_agents/beyond-v43-what-the-top-clusters-do-on-turn-1/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 2179.3333333333335,
+    "margin_ci": [
+      959.5145439642824,
+      3399.1521227023845
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 1306.0,
+      "93001": 2660.0,
+      "93002": 4876.0,
+      "93003": 388.0,
+      "93004": 2006.0,
+      "93005": 1840.0
+    }
+  },
+  "../ai/generated/public_agents/countering-the-big-3-meta/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -3830.3333333333335,
+    "margin_ci": [
+      -7579.895252401272,
+      -80.77141426539492
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -568.0,
+      "93001": -4788.0,
+      "93002": 1596.0,
+      "93003": -11978.0,
+      "93004": -4698.0,
+      "93005": -2546.0
+    }
+  },
+  "../ai/generated/public_agents/cropsense-the-adaptive-farm-ai/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 329418.3333333333,
+    "margin_ci": [
+      264197.4544784466,
+      394639.21218822
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 366684.0,
+      "93001": 201052.0,
+      "93002": 254353.0,
+      "93003": 375826.0,
+      "93004": 375288.0,
+      "93005": 403307.0
+    }
+  },
+  "../ai/generated/public_agents/demand-preserving-turn-sale-timing/main.py": {
+    "n": 12,
+    "wins": 0,
+    "ties": 0,
+    "winrate": 0.0,
+    "wilson": [
+      0.0,
+      0.2425007574992425
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -5943.333333333333,
+    "margin_ci": [
+      -8177.053228268934,
+      -3709.6134383977324
+    ],
+    "sign_p": 0.03125,
+    "decisive": false,
+    "margins": {
+      "93000": -5892.0,
+      "93001": -6132.0,
+      "93002": -8626.0,
+      "93003": -5394.0,
+      "93004": -1010.0,
+      "93005": -8606.0
+    }
+  },
+  "../ai/generated/public_agents/farming-score-a-mathematical-approach/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 28616.0,
+    "margin_ci": [
+      20542.748944573403,
+      36689.2510554266
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 17658.0,
+      "93001": 33206.0,
+      "93002": 17538.0,
+      "93003": 30342.0,
+      "93004": 28776.0,
+      "93005": 44176.0
+    }
+  },
+  "../ai/generated/public_agents/farming-score-v3-replay-revised/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 37807.666666666664,
+    "margin_ci": [
+      26476.638073490412,
+      49138.69525984292
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36424.0,
+      "93001": 19868.0,
+      "93002": 29146.0,
+      "93003": 53586.0,
+      "93004": 32070.0,
+      "93005": 55752.0
+    }
+  },
+  "../ai/generated/public_agents/farming-score-v4-a-better-shop/main.py": {
+    "n": 12,
+    "wins": 10,
+    "ties": 0,
+    "winrate": 0.8333333333333334,
+    "wilson": [
+      0.5519636426153274,
+      0.9530358523851776
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 4093.6666666666665,
+    "margin_ci": [
+      -926.9149566452957,
+      9114.248289978628
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": 3018.0,
+      "93001": -7272.0,
+      "93002": 10464.0,
+      "93003": 9104.0,
+      "93004": 4984.0,
+      "93005": 4264.0
+    }
+  },
+  "../ai/generated/public_agents/farmpilot-ai/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 329418.3333333333,
+    "margin_ci": [
+      264197.4544784466,
+      394639.21218822
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 366684.0,
+      "93001": 201052.0,
+      "93002": 254353.0,
+      "93003": 375826.0,
+      "93004": 375288.0,
+      "93005": 403307.0
+    }
+  },
+  "../ai/generated/public_agents/fieldbook-commit-for-three-days/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 27443.333333333332,
+    "margin_ci": [
+      18287.594741563807,
+      36599.07192510286
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 23590.0,
+      "93001": 21526.0,
+      "93002": 26136.0,
+      "93003": 27586.0,
+      "93004": 16430.0,
+      "93005": 49392.0
+    }
+  },
+  "../ai/generated/public_agents/flyfarmer-connectome-plays-kaggriculture/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 339226.6666666667,
+    "margin_ci": [
+      313645.12940579845,
+      364808.2039275349
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 336168.0,
+      "93001": 338642.0,
+      "93002": 368352.0,
+      "93003": 281398.0,
+      "93004": 369278.0,
+      "93005": 341522.0
+    }
+  },
+  "../ai/generated/public_agents/graph-reinforcement-learning/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 49448.0,
+    "margin_ci": [
+      37184.77246889385,
+      61711.22753110615
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 34280.0,
+      "93001": 33364.0,
+      "93002": 46606.0,
+      "93003": 55316.0,
+      "93004": 74624.0,
+      "93005": 52498.0
+    }
+  },
+  "../ai/generated/public_agents/harvest-kaggriculture/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 80247.5,
+    "margin_ci": [
+      64414.311422706625,
+      96080.68857729337
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 55294.0,
+      "93001": 110103.0,
+      "93002": 62970.0,
+      "93003": 77462.0,
+      "93004": 84476.0,
+      "93005": 91180.0
+    }
+  },
+  "../ai/generated/public_agents/herd-safe-v3-experimental-risk-aware-feed/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -6290.333333333333,
+    "margin_ci": [
+      -11242.048764571728,
+      -1338.6179020949385
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -1500.0,
+      "93001": -8476.0,
+      "93002": 270.0,
+      "93003": -17126.0,
+      "93004": -6432.0,
+      "93005": -4478.0
+    }
+  },
+  "../ai/generated/public_agents/kaggle-frontier-lab-strategy-improvement/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 103772.83333333333,
+    "margin_ci": [
+      86162.92317219534,
+      121382.74349447132
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 144317.0,
+      "93001": 94420.0,
+      "93002": 78970.0,
+      "93003": 107790.0,
+      "93004": 96996.0,
+      "93005": 100144.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-2887-score-fieldcraft-agent/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 111821.66666666667,
+    "margin_ci": [
+      93477.48653732962,
+      130165.84679600372
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 84820.0,
+      "93001": 122574.0,
+      "93002": 90768.0,
+      "93003": 132698.0,
+      "93004": 100424.0,
+      "93005": 139646.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-2900/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 48961.0,
+    "margin_ci": [
+      36674.658796099364,
+      61247.341203900636
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 33750.0,
+      "93001": 32826.0,
+      "93002": 46218.0,
+      "93003": 54746.0,
+      "93004": 74194.0,
+      "93005": 52032.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-7-turn-rescue-historical-lb-2800/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -5848.333333333333,
+    "margin_ci": [
+      -10839.962005224346,
+      -856.7046614423198
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -1474.0,
+      "93001": -7932.0,
+      "93002": 530.0,
+      "93003": -16890.0,
+      "93004": -6348.0,
+      "93005": -2976.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-93-8-win-rate-public-state-router/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 25757.0,
+    "margin_ci": [
+      16477.385060937064,
+      35036.614939062936
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 25982.0,
+      "93001": 24840.0,
+      "93002": 19760.0,
+      "93003": 20906.0,
+      "93004": 15012.0,
+      "93005": 48042.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-95-5-win-rate-via-replay-routing/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 20191.333333333332,
+    "margin_ci": [
+      18519.07442251307,
+      21863.592244153595
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 16482.0,
+      "93001": 22428.0,
+      "93002": 21488.0,
+      "93003": 21158.0,
+      "93004": 19524.0,
+      "93005": 20068.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-a1-t31-guard/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 7829.333333333333,
+    "margin_ci": [
+      3651.6490297454657,
+      12007.0176369212
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 2028.0,
+      "93001": 6656.0,
+      "93002": 4620.0,
+      "93003": 10734.0,
+      "93004": 6176.0,
+      "93005": 16762.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-adaptive-shop-guard/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 36627.666666666664,
+    "margin_ci": [
+      27181.004669906586,
+      46074.32866342674
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 30748.0,
+      "93001": 25682.0,
+      "93002": 53866.0,
+      "93003": 32752.0,
+      "93004": 48950.0,
+      "93005": 27768.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-a-smaller-market-shock/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -3959.6666666666665,
+    "margin_ci": [
+      -7711.850780723142,
+      -207.4825526101913
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -698.0,
+      "93001": -4808.0,
+      "93002": 1436.0,
+      "93003": -12150.0,
+      "93004": -4846.0,
+      "93005": -2692.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-autonomous-ai-farming-agent/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -6189.666666666667,
+    "margin_ci": [
+      -11437.532503302016,
+      -941.8008300313177
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -1402.0,
+      "93001": -8768.0,
+      "93002": 530.0,
+      "93003": -17696.0,
+      "93004": -6422.0,
+      "93005": -3380.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-auto-top1/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 29002.0,
+    "margin_ci": [
+      16909.52425810055,
+      41094.47574189945
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 37108.0,
+      "93001": 3750.0,
+      "93002": 24584.0,
+      "93003": 33476.0,
+      "93004": 48794.0,
+      "93005": 26300.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-breaking-the-tie/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 67171.66666666667,
+    "margin_ci": [
+      52771.073533172326,
+      81572.25980016102
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 32392.0,
+      "93001": 82004.0,
+      "93002": 75414.0,
+      "93003": 77428.0,
+      "93004": 65098.0,
+      "93005": 70694.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-cloning-agent/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 4567.333333333333,
+    "margin_ci": [
+      3599.3300082334426,
+      5535.336658433223
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 4618.0,
+      "93001": 4414.0,
+      "93002": 3726.0,
+      "93003": 6916.0,
+      "93004": 3664.0,
+      "93005": 4066.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-findings-from-zero-to-top-meta/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 62463.333333333336,
+    "margin_ci": [
+      39274.319579709016,
+      85652.34708695766
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 40196.0,
+      "93001": 54098.0,
+      "93002": 45786.0,
+      "93003": 57784.0,
+      "93004": 119938.0,
+      "93005": 56978.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-first-in-line-stock-into-income/main.py": {
+    "n": 12,
+    "wins": 0,
+    "ties": 0,
+    "winrate": 0.0,
+    "wilson": [
+      0.0,
+      0.2425007574992425
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -3448.6666666666665,
+    "margin_ci": [
+      -5249.411776289655,
+      -1647.9215570436777
+    ],
+    "sign_p": 0.03125,
+    "decisive": false,
+    "margins": {
+      "93000": -3992.0,
+      "93001": -2674.0,
+      "93002": -7238.0,
+      "93003": -1214.0,
+      "93004": -1338.0,
+      "93005": -4236.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-frontier-lab-high-score-visuals/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 129940.66666666667,
+    "margin_ci": [
+      113825.17183738168,
+      146056.16149595164
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 141737.0,
+      "93001": 154846.0,
+      "93002": 105300.0,
+      "93003": 138980.0,
+      "93004": 106026.0,
+      "93005": 132755.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-frontier-the-moon-counts-melons/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 23739.333333333332,
+    "margin_ci": [
+      8989.959729796434,
+      38488.70693687023
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36894.0,
+      "93001": 96.0,
+      "93002": 12342.0,
+      "93003": 23948.0,
+      "93004": 51926.0,
+      "93005": 17230.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-hack/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 14021.333333333334,
+    "margin_ci": [
+      8344.095195086495,
+      19698.571471580173
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 3998.0,
+      "93001": 16058.0,
+      "93002": 24868.0,
+      "93003": 15634.0,
+      "93004": 8884.0,
+      "93005": 14686.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-hamburger/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 113191.0,
+    "margin_ci": [
+      96560.85219597293,
+      129821.14780402707
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 148267.0,
+      "93001": 91862.0,
+      "93002": 120241.0,
+      "93003": 114946.0,
+      "93004": 92766.0,
+      "93005": 111064.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-harvest-ledger/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 23739.333333333332,
+    "margin_ci": [
+      8989.959729796434,
+      38488.70693687023
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36894.0,
+      "93001": 96.0,
+      "93002": 12342.0,
+      "93003": 23948.0,
+      "93004": 51926.0,
+      "93005": 17230.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-herd-safe-sale-window-lb-2700/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -5848.333333333333,
+    "margin_ci": [
+      -10839.962005224346,
+      -856.7046614423198
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -1474.0,
+      "93001": -7932.0,
+      "93002": 530.0,
+      "93003": -16890.0,
+      "93004": -6348.0,
+      "93005": -2976.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-herd-safe-sale-window-race-ca20/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -5743.0,
+    "margin_ci": [
+      -10673.673251068256,
+      -812.326748931745
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -1474.0,
+      "93001": -7428.0,
+      "93002": 530.0,
+      "93003": -16762.0,
+      "93004": -6348.0,
+      "93005": -2976.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-herd-safe-sale-window-race-ca25/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -5600.0,
+    "margin_ci": [
+      -10382.60563492329,
+      -817.3943650767105
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -1474.0,
+      "93001": -7030.0,
+      "93002": 530.0,
+      "93003": -16302.0,
+      "93004": -6348.0,
+      "93005": -2976.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-hybu-submit/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 23923.0,
+    "margin_ci": [
+      9200.870199284345,
+      38645.12980071566
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36840.0,
+      "93001": 92.0,
+      "93002": 12440.0,
+      "93003": 24954.0,
+      "93004": 51878.0,
+      "93005": 17334.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-idle-workers/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 29240.0,
+    "margin_ci": [
+      17424.330347113908,
+      41055.66965288609
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 37190.0,
+      "93001": 4846.0,
+      "93002": 24654.0,
+      "93003": 33538.0,
+      "93004": 48842.0,
+      "93005": 26370.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-k0013-v46-advance6/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -879.0,
+    "margin_ci": [
+      -1657.1443556221857,
+      -100.8556443778142
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -1494.0,
+      "93001": -438.0,
+      "93002": -1904.0,
+      "93003": 524.0,
+      "93004": -234.0,
+      "93005": -1728.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-late-purchase-v16-submit/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 26977.666666666668,
+    "margin_ci": [
+      14111.554064775175,
+      39843.77926855816
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36924.0,
+      "93001": 132.0,
+      "93002": 22752.0,
+      "93003": 27418.0,
+      "93004": 48300.0,
+      "93005": 26340.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-m4a-metav4-sr18-2690-1/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -5355.0,
+    "margin_ci": [
+      -10390.869744452624,
+      -319.1302555473758
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -786.0,
+      "93001": -7628.0,
+      "93002": 344.0,
+      "93003": -16866.0,
+      "93004": -4244.0,
+      "93005": -2950.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-market-rhythm-sale-policy/main.py": {
+    "n": 12,
+    "wins": 0,
+    "ties": 0,
+    "winrate": 0.0,
+    "wilson": [
+      0.0,
+      0.2425007574992425
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -1938.6666666666667,
+    "margin_ci": [
+      -2836.1678618624046,
+      -1041.1654714709289
+    ],
+    "sign_p": 0.03125,
+    "decisive": false,
+    "margins": {
+      "93000": -914.0,
+      "93001": -1766.0,
+      "93002": -3874.0,
+      "93003": -1454.0,
+      "93004": -1038.0,
+      "93005": -2586.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-master-engine-v3/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 27096.333333333332,
+    "margin_ci": [
+      14255.902947268474,
+      39936.763719398194
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36926.0,
+      "93001": 128.0,
+      "93002": 23462.0,
+      "93003": 27418.0,
+      "93004": 48304.0,
+      "93005": 26340.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-more-wheat-smarter-sales/main.py": {
+    "n": 12,
+    "wins": 10,
+    "ties": 0,
+    "winrate": 0.8333333333333334,
+    "wilson": [
+      0.5519636426153274,
+      0.9530358523851776
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 20554.0,
+    "margin_ci": [
+      -537.3942830276937,
+      41645.394283027694
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": 36562.0,
+      "93001": -24960.0,
+      "93002": 12350.0,
+      "93003": 29800.0,
+      "93004": 51936.0,
+      "93005": 17636.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-most-powerfull-route/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 18068.0,
+    "margin_ci": [
+      11293.454306369074,
+      24842.545693630927
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 7468.0,
+      "93001": 22902.0,
+      "93002": 29372.0,
+      "93003": 20164.0,
+      "93004": 8712.0,
+      "93005": 19790.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-multi-route-farming-agent/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 30778.0,
+    "margin_ci": [
+      19890.601945613147,
+      41665.39805438685
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 54536.0,
+      "93001": 22198.0,
+      "93002": 35932.0,
+      "93003": 32134.0,
+      "93004": 16468.0,
+      "93005": 23400.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-night-harvest/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 93231.33333333333,
+    "margin_ci": [
+      63213.5095392052,
+      123249.15712746145
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 55004.0,
+      "93001": 85580.0,
+      "93002": 93698.0,
+      "93003": 164238.0,
+      "93004": 89010.0,
+      "93005": 71858.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-pipe15-two-layers/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 29984.0,
+    "margin_ci": [
+      18345.010503573776,
+      41622.98949642622
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36314.0,
+      "93001": 6572.0,
+      "93002": 24318.0,
+      "93003": 36210.0,
+      "93004": 49698.0,
+      "93005": 26792.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-pipe18-six-layers/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 24841.0,
+    "margin_ci": [
+      10126.294611034398,
+      39555.7053889656
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36448.0,
+      "93001": 686.0,
+      "93002": 12366.0,
+      "93003": 30084.0,
+      "93004": 51964.0,
+      "93005": 17498.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-pipe-7-wheat-microstructure/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 2898.6666666666665,
+    "margin_ci": [
+      1525.929655731538,
+      4271.403677601795
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 1834.0,
+      "93001": 3506.0,
+      "93002": 2190.0,
+      "93003": 994.0,
+      "93004": 2956.0,
+      "93005": 5912.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-population-robust-economy/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 27096.333333333332,
+    "margin_ci": [
+      14255.902947268474,
+      39936.763719398194
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36926.0,
+      "93001": 128.0,
+      "93002": 23462.0,
+      "93003": 27418.0,
+      "93004": 48304.0,
+      "93005": 26340.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-public-state-router-74-5-win-rate/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 31897.0,
+    "margin_ci": [
+      23961.956214334627,
+      39832.04378566537
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 25608.0,
+      "93001": 35684.0,
+      "93002": 17944.0,
+      "93003": 34364.0,
+      "93004": 30548.0,
+      "93005": 47234.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-rank-your-agent/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 21949.0,
+    "margin_ci": [
+      5420.347115718512,
+      38477.65288428149
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 4164.0,
+      "93001": 16224.0,
+      "93002": 24998.0,
+      "93003": 15742.0,
+      "93004": 9006.0,
+      "93005": 61560.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-reactive-router/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 32208.333333333332,
+    "margin_ci": [
+      19932.504267953766,
+      44484.1623987129
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 56424.0,
+      "93001": 33442.0,
+      "93002": 37118.0,
+      "93003": 32708.0,
+      "93004": 10130.0,
+      "93005": 23428.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-shop-router-reactive-v5/main.py": {
+    "n": 12,
+    "wins": 10,
+    "ties": 0,
+    "winrate": 0.8333333333333334,
+    "wilson": [
+      0.5519636426153274,
+      0.9530358523851776
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 5790.666666666667,
+    "margin_ci": [
+      -240.72620469489812,
+      11822.059538028232
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": 7256.0,
+      "93001": -7262.0,
+      "93002": 10488.0,
+      "93003": 15080.0,
+      "93004": 4996.0,
+      "93005": 4186.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-smart-farm-strategy-lab/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 25757.0,
+    "margin_ci": [
+      16477.385060937064,
+      35036.614939062936
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 25982.0,
+      "93001": 24840.0,
+      "93002": 19760.0,
+      "93003": 20906.0,
+      "93004": 15012.0,
+      "93005": 48042.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-structured-economic-policy/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 19806.0,
+    "margin_ci": [
+      11896.456131334333,
+      27715.543868665667
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 7430.0,
+      "93001": 22892.0,
+      "93002": 29360.0,
+      "93003": 20156.0,
+      "93004": 8676.0,
+      "93005": 30322.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-thomas-2944-candidate/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -4856.333333333333,
+    "margin_ci": [
+      -9615.76679574926,
+      -96.8998709174075
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -758.0,
+      "93001": -7206.0,
+      "93002": 1206.0,
+      "93003": -15458.0,
+      "93004": -4338.0,
+      "93005": -2584.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-top-2-master-engine-v4/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 29002.0,
+    "margin_ci": [
+      16909.52425810055,
+      41094.47574189945
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 37108.0,
+      "93001": 3750.0,
+      "93002": 24584.0,
+      "93003": 33476.0,
+      "93004": 48794.0,
+      "93005": 26300.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-utils-v1/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 4117.666666666667,
+    "margin_ci": [
+      3056.038115145729,
+      5179.295218187604
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 4270.0,
+      "93001": 3598.0,
+      "93002": 2436.0,
+      "93003": 6488.0,
+      "93004": 3886.0,
+      "93005": 4028.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-v15stack-submit/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 27096.333333333332,
+    "margin_ci": [
+      14255.902947268474,
+      39936.763719398194
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 36926.0,
+      "93001": 128.0,
+      "93002": 23462.0,
+      "93003": 27418.0,
+      "93004": 48304.0,
+      "93005": 26340.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-v40-challenger/main.py": {
+    "n": 12,
+    "wins": 10,
+    "ties": 0,
+    "winrate": 0.8333333333333334,
+    "wilson": [
+      0.5519636426153274,
+      0.9530358523851776
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 20554.0,
+    "margin_ci": [
+      -537.3942830276937,
+      41645.394283027694
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": 36562.0,
+      "93001": -24960.0,
+      "93002": 12350.0,
+      "93003": 29800.0,
+      "93004": 51936.0,
+      "93005": 17636.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-v41-review-candidate/main.py": {
+    "n": 12,
+    "wins": 10,
+    "ties": 0,
+    "winrate": 0.8333333333333334,
+    "wilson": [
+      0.5519636426153274,
+      0.9530358523851776
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 5789.666666666667,
+    "margin_ci": [
+      -236.2201346656575,
+      11815.55346799899
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": 7232.0,
+      "93001": -7272.0,
+      "93002": 10464.0,
+      "93003": 15066.0,
+      "93004": 4984.0,
+      "93005": 4264.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-v46-first-turn-microstructure-and-s/main.py": {
+    "n": 12,
+    "wins": 6,
+    "ties": 0,
+    "winrate": 0.5,
+    "wilson": [
+      0.2537781703934222,
+      0.7462218296065778
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -105.66666666666667,
+    "margin_ci": [
+      -715.9108471860533,
+      504.57751385271996
+    ],
+    "sign_p": 1.0,
+    "decisive": false,
+    "margins": {
+      "93000": -1204.0,
+      "93001": 536.0,
+      "93002": -412.0,
+      "93003": 876.0,
+      "93004": 108.0,
+      "93005": -538.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-v8/main.py": {
+    "n": 12,
+    "wins": 0,
+    "ties": 0,
+    "winrate": 0.0,
+    "wilson": [
+      0.0,
+      0.2425007574992425
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -2803.0,
+    "margin_ci": [
+      -4160.5089798205145,
+      -1445.4910201794858
+    ],
+    "sign_p": 0.03125,
+    "decisive": false,
+    "margins": {
+      "93000": -3658.0,
+      "93001": -2332.0,
+      "93002": -5582.0,
+      "93003": -942.0,
+      "93004": -1314.0,
+      "93005": -2990.0
+    }
+  },
+  "../ai/generated/public_agents/kaggriculture-visualized-what-every-crop-pays/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 341879.3333333333,
+    "margin_ci": [
+      322095.6696351466,
+      361662.99703152
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 338828.0,
+      "93001": 329814.0,
+      "93002": 366770.0,
+      "93003": 377294.0,
+      "93004": 321136.0,
+      "93005": 317434.0
+    }
+  },
+  "../ai/generated/public_agents/market-smart-farming-kaggriculture/main.py": {
+    "n": 12,
+    "wins": 6,
+    "ties": 0,
+    "winrate": 0.5,
+    "wilson": [
+      0.2537781703934222,
+      0.7462218296065778
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -105.66666666666667,
+    "margin_ci": [
+      -715.9108471860533,
+      504.57751385271996
+    ],
+    "sign_p": 1.0,
+    "decisive": false,
+    "margins": {
+      "93000": -1204.0,
+      "93001": 536.0,
+      "93002": -412.0,
+      "93003": 876.0,
+      "93004": 108.0,
+      "93005": -538.0
+    }
+  },
+  "../ai/generated/public_agents/more-yield-smarter-labor/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 15620.666666666666,
+    "margin_ci": [
+      9291.318999749394,
+      21950.01433358394
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 6062.0,
+      "93001": 19090.0,
+      "93002": 26822.0,
+      "93003": 18770.0,
+      "93004": 7022.0,
+      "93005": 15958.0
+    }
+  },
+  "../ai/generated/public_agents/order-book-v3-response-improvement/main.py": {
+    "n": 12,
+    "wins": 10,
+    "ties": 0,
+    "winrate": 0.8333333333333334,
+    "wilson": [
+      0.5519636426153274,
+      0.9530358523851776
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 20958.333333333332,
+    "margin_ci": [
+      -177.79161311962525,
+      42094.45827978629
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": 37008.0,
+      "93001": -24724.0,
+      "93002": 13204.0,
+      "93003": 30480.0,
+      "93004": 52286.0,
+      "93005": 17496.0
+    }
+  },
+  "../ai/generated/public_agents/pioneers-of-kaggle-town-candidate-2/main.py": {
+    "n": 12,
+    "wins": 0,
+    "ties": 0,
+    "winrate": 0.0,
+    "wilson": [
+      0.0,
+      0.2425007574992425
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -6241.0,
+    "margin_ci": [
+      -10976.237309116972,
+      -1505.7626908830289
+    ],
+    "sign_p": 0.03125,
+    "decisive": false,
+    "margins": {
+      "93000": -1516.0,
+      "93001": -7968.0,
+      "93002": -572.0,
+      "93003": -16952.0,
+      "93004": -5868.0,
+      "93005": -4570.0
+    }
+  },
+  "../ai/generated/public_agents/pioneers-of-kaggle-town/main.py": {
+    "n": 12,
+    "wins": 10,
+    "ties": 0,
+    "winrate": 0.8333333333333334,
+    "wilson": [
+      0.5519636426153274,
+      0.9530358523851776
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 20524.666666666668,
+    "margin_ci": [
+      -649.3828356530175,
+      41698.71616898636
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": 36546.0,
+      "93001": -25220.0,
+      "93002": 12316.0,
+      "93003": 29818.0,
+      "93004": 51992.0,
+      "93005": 17696.0
+    }
+  },
+  "../ai/generated/public_agents/shape-the-shop-work-the-pasture-kaggriculture/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 28616.0,
+    "margin_ci": [
+      20542.748944573403,
+      36689.2510554266
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 17658.0,
+      "93001": 33206.0,
+      "93002": 17538.0,
+      "93003": 30342.0,
+      "93004": 28776.0,
+      "93005": 44176.0
+    }
+  },
+  "../ai/generated/public_agents/shape-the-shop-work-the-pasture-top-10/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 31225.0,
+    "margin_ci": [
+      21651.170549737166,
+      40798.829450262834
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 17946.0,
+      "93001": 25244.0,
+      "93002": 32036.0,
+      "93003": 29252.0,
+      "93004": 29382.0,
+      "93005": 53490.0
+    }
+  },
+  "../ai/generated/public_agents/shop-router-0909/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 30790.333333333332,
+    "margin_ci": [
+      19905.021733706162,
+      41675.6449329605
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 54546.0,
+      "93001": 22212.0,
+      "93002": 35942.0,
+      "93003": 32144.0,
+      "93004": 16488.0,
+      "93005": 23410.0
+    }
+  },
+  "../ai/generated/public_agents/strong-barnyard-economist/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 76781.0,
+    "margin_ci": [
+      69387.8924881689,
+      84174.1075118311
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 64618.0,
+      "93001": 81120.0,
+      "93002": 80018.0,
+      "93003": 71818.0,
+      "93004": 72086.0,
+      "93005": 91026.0
+    }
+  },
+  "../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py": {
+    "n": 12,
+    "wins": 10,
+    "ties": 0,
+    "winrate": 0.8333333333333334,
+    "wilson": [
+      0.5519636426153274,
+      0.9530358523851776
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 20539.0,
+    "margin_ci": [
+      -503.2215917895264,
+      41581.22159178952
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": 36664.0,
+      "93001": -24784.0,
+      "93002": 12276.0,
+      "93003": 29800.0,
+      "93004": 51842.0,
+      "93005": 17436.0
+    }
+  },
+  "../ai/generated/public_agents/the-metav4-farm-submission-v13/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -5544.0,
+    "margin_ci": [
+      -10721.539502118743,
+      -366.46049788125765
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -786.0,
+      "93001": -7990.0,
+      "93002": 1080.0,
+      "93003": -16960.0,
+      "93004": -5616.0,
+      "93005": -2992.0
+    }
+  },
+  "../ai/generated/public_agents/the-shepherds-ledger-herd-safe-sovereign/main.py": {
+    "n": 12,
+    "wins": 2,
+    "ties": 0,
+    "winrate": 0.16666666666666666,
+    "wilson": [
+      0.04696414761482223,
+      0.44803635738467273
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": -5848.333333333333,
+    "margin_ci": [
+      -10839.962005224346,
+      -856.7046614423198
+    ],
+    "sign_p": 0.21875,
+    "decisive": false,
+    "margins": {
+      "93000": -1474.0,
+      "93001": -7932.0,
+      "93002": 530.0,
+      "93003": -16890.0,
+      "93004": -6348.0,
+      "93005": -2976.0
+    }
+  },
+  "../ai/generated/public_agents/v111-8c4s-economic-core-premium-lead/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 48961.0,
+    "margin_ci": [
+      36674.658796099364,
+      61247.341203900636
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 33750.0,
+      "93001": 32826.0,
+      "93002": 46218.0,
+      "93003": 54746.0,
+      "93004": 74194.0,
+      "93005": 52032.0
+    }
+  },
+  "../ai/generated/public_agents/v16-rc2-high-score-near-mirror-market-relay/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 53989.333333333336,
+    "margin_ci": [
+      42605.071842522244,
+      65373.59482414443
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 41704.0,
+      "93001": 44860.0,
+      "93002": 46026.0,
+      "93003": 67880.0,
+      "93004": 47564.0,
+      "93005": 75902.0
+    }
+  },
+  "../ai/generated/public_agents/v16-rc5-r5a-high-score-8c-4s-recovery/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 48961.0,
+    "margin_ci": [
+      36674.658796099364,
+      61247.341203900636
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 33750.0,
+      "93001": 32826.0,
+      "93002": 46218.0,
+      "93003": 54746.0,
+      "93004": 74194.0,
+      "93005": 52032.0
+    }
+  },
+  "../ai/generated/public_agents/v20-adaptive-r1-multi-route-agent/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 68703.66666666667,
+    "margin_ci": [
+      53935.97788740478,
+      83471.35544592857
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 33660.0,
+      "93001": 82338.0,
+      "93002": 75738.0,
+      "93003": 83452.0,
+      "93004": 65196.0,
+      "93005": 71838.0
+    }
+  },
+  "../ai/generated/public_agents/v29-r1-adaptive-market-hysteresis/main.py": {
+    "n": 12,
+    "wins": 12,
+    "ties": 0,
+    "winrate": 1.0,
+    "wilson": [
+      0.7574992425007574,
+      1.0
+    ],
+    "errors": 0,
+    "seeds_paired": 6,
+    "seeds_fired": 6,
+    "fire_rate": 1.0,
+    "margin_mean": 49907.0,
+    "margin_ci": [
+      26817.58261934644,
+      72996.41738065355
+    ],
+    "sign_p": 0.03125,
+    "decisive": true,
+    "margins": {
+      "93000": 29324.0,
+      "93001": 36616.0,
+      "93002": 47228.0,
+      "93003": 42146.0,
+      "93004": 36612.0,
+      "93005": 107516.0
+    }
+  }
+}

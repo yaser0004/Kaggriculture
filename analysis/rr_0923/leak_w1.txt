@@ -1,0 +1,14 @@
+
+../ai/generated/public_agents/kaggriculture-more-wheat-smarter-sales/main.py  |  48 episodes in 400s (1 workers)
+
+vs ../ai/generated/public_agents/kaggriculture-master-engine-v3/main.py
+    winrate   41.7% [ 24.5,  61.2]   W 10 T 0 L 14   bank 95570 vs 95535
+    paired   fired 12/12 seeds (100%)   mean +70 [-715, +856]   sign p=0.774
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-v15stack-submit/main.py
+    winrate   41.7% [ 24.5,  61.2]   W 10 T 0 L 14   bank 95570 vs 95535
+    paired   fired 12/12 seeds (100%)   mean +70 [-715, +856]   sign p=0.774
+    verdict  not separated from zero
+
+wrote ../ai/analysis/rr_0923/leak_w1.json

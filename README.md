@@ -1333,6 +1333,10 @@ tools/corpus_records.py          pulls action streams out of the public corpus's
 tools/measure_supply.py          regenerates main._SUPPLY from the shipped route's realized sells
 tools/build_submission.py        flattens kaggriculture_agent/ into a single-file main.py
 tests/                           engine-constant parity, robustness, entry point, built artifact
+analysis/                        dated write-ups, probe/screening scripts and their result files
+reference/                       competition docs, engine reference, reference agents, corpus metadata
+models/                          trained BC weights (bc_policy.pt, model_weights.npz)
+archive/                         compressed snapshots of the working data (see "Archive" below)
 data/                            replays and model weights (gitignored, large)
   episodes/                      harvested opponent records, one json per episode
   corpus/                        public corpus replay shards (replays_*.parquet)
@@ -1342,13 +1346,48 @@ data/                            replays and model weights (gitignored, large)
   corpus_top50/                  tapes repeat-played by current top-50 leaderboard teams
 ```
 
-The screening funnel's driver scripts were working scripts and are not part of this
-repository. Its stages: build candidate pools, collapse them to one representative per
-distinct line, drive `run_panel.py` once per candidate, and carry one stage's survivors
-into the next. The last tape route was selected by two later scripts, also outside the
-repository: one clustered by per-step agreement rather than whole-stream hash, the other
-drove `run_league.py` -- live paired self-play -- instead of the panel. They are
-measurement scaffolding, not project source, and nothing they produce ships.
+The screening funnel's driver scripts were working scripts, kept in `analysis/` with their
+results as a record rather than as supported tooling. Its stages: build candidate pools,
+collapse them to one representative per distinct line, drive `run_panel.py` once per
+candidate, and carry one stage's survivors into the next. The last tape route was selected
+by two later scripts: one clustered by per-step agreement rather than whole-stream hash, the
+other drove `run_league.py` -- live paired self-play -- instead of the panel. They are
+measurement scaffolding, not project source, and nothing they produce ships. They were run
+from `source/` against `data/` and the earlier `ai/research/` and `ai/generated/` trees;
+the opponent-agent panels and third-party notebooks in those trees are not in this
+repository, and the historical logs in `analysis/` still show the old `../ai/...` paths.
+
+### Archive
+
+Snapshots taken when the competition closed, so the working tree could be removed. Each
+`.tar.zst` is restored from the directory it was taken from with
+`zstd -dc --long=27 <file> | tar -x`.
+
+| file | restores to | contents |
+|---|---|---|
+| `replays-json.tar.zst` | `data/` | harvested opponent/route replay JSONs (1,895 files, ~10 GB raw) |
+| `corpus-extracts.tar.zst` | `data/` | `corpus_sept/` and `corpus_top50/` tape extracts |
+| `data-tables.tar.zst` | `data/` | episode, agent and feature tables, `features.py`, `repack.py`, `DESCRIPTION.md`, `daily_stats.csv` |
+| `resources.tar.zst` | workspace root | `RESOURCES/`: losses and other participants' notebooks |
+| `participant-notebooks.tar.zst` | workspace root | other participants' notebooks, dated 2026-09-23 and 09-24, under `ai/research/` |
+| `generated.tar.zst` | workspace root | panel runs, public agents and variants, under `ai/generated/` |
+
+Not archived, because the sizes do not fit a git host (Codeberg caps an account at 750 MB
+across all repos) and they are re-downloadable from Kaggle: the two dataset zips (~9 GB), the
+corpus parquet shards (~4 GB), and the top-10 replay shards (~310 MB). The last came from the
+public dataset `ashok205/kaggriculture-top10-replay-archive`, still listed on 2026-10-05
+(a later `episodes.parquet` is published; the shards below are unchanged). The copies we
+used, by SHA-256:
+
+```
+replays_2026-09-20.parquet  74c7f4b66dc9e297536dac10035f2e2105aec490423a59b42ed78f4a5812749b
+replays_2026-09-21.parquet  ab9a77e3c81d79495dffbe253eb75baf5403532cab31d025171eb7c9562f7588
+replays_2026-09-22.parquet  25c4c6c6720d8569aaf75adf3ceaadd5c70e5e5dd07e083137e1a187d0b2759b
+```
+
+Much of this is other participants' work (notebooks, agents, replays and team names from the
+public leaderboard), kept as reference. The repository is private; their licences and
+notices travel with their files.
 
 `kaggriculture_agent/` is written flatten-safe: modules may import only the standard library
 and siblings by absolute name, which `build_submission.py` strips.

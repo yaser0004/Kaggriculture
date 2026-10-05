@@ -1,0 +1,18 @@
+band 56063196: submissions 56063196  (8 records)
+
+main.py  |  8 panel games in 42s (2 workers)
+
+  candidate   7W 0T 1L   winrate  87.5% [52.9, 97.8]
+  as shipped  8W 0L   winrate 100.0%   (recorded on the ladder)
+  margin      mean +21937 [+531, +43344]
+  delta       mean -13838 [-33637, +5962]   sign p=0.070
+    seat 0: 7/8 wins
+
+  worst 5 matchups:
+    106252689  vs pend_ts19                    seat 0     95872 vs   105126  (-9254)
+    106253592  vs Tom3                         seat 0     93750 vs    91723  (+2027)
+    106251790  vs Grigorii IU                  seat 0     75658 vs    70877  (+4781)
+    106249981  vs Arya Mazloomi                seat 0    153619 vs   143873  (+9746)
+    106247288  vs luna is free！                seat 0    139600 vs   121613  (+17987)
+
+wrote ../ai/analysis/probe_main_seat0.json

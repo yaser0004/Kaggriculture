@@ -1,0 +1,55 @@
+
+########## RV_SET=<none, control>
+  candidate   21W 0T 23L   winrate  47.7% [33.8, 62.1]
+  margin      mean +7958 [+24, +15892]
+  delta       mean +3057 [-3136, +9250]   sign p=1.000
+
+########## RV_SET=_SORT_KEY=unit
+  candidate   20W 0T 24L   winrate  45.5% [31.7, 59.9]
+  margin      mean +7823 [-128, +15773]
+  delta       mean +2922 [-3216, +9059]   sign p=0.000
+
+########## RV_SET=_SORT_KEY=gross
+  candidate   20W 0T 24L   winrate  45.5% [31.7, 59.9]
+  margin      mean +7932 [-6, +15869]
+  delta       mean +3030 [-3142, +9202]   sign p=1.000
+
+########## RV_SET=_SELLS_FIRST=True
+  candidate   21W 0T 23L   winrate  47.7% [33.8, 62.1]
+  margin      mean +7962 [+27, +15897]
+  delta       mean +3061 [-3132, +9254]   sign p=0.008
+
+########## RV_SET=_RACE_WEIGHT=0.5
+  candidate   21W 0T 23L   winrate  47.7% [33.8, 62.1]
+  margin      mean +7955 [+21, +15890]
+  delta       mean +3054 [-3139, +9248]   sign p=0.791
+
+########## RV_SET=_RACE_WEIGHT=1.0
+  candidate   21W 0T 23L   winrate  47.7% [33.8, 62.1]
+  margin      mean +7961 [+27, +15894]
+  delta       mean +3060 [-3137, +9257]   sign p=0.832
+
+########## RV_SET=_FRONT_RUN_HORIZON=3
+  candidate   21W 0T 23L   winrate  47.7% [33.8, 62.1]
+  margin      mean +8033 [+107, +15960]
+  delta       mean +3132 [-3058, +9322]   sign p=0.002
+
+########## RV_SET=_SHED_PRESSURE=40
+  candidate   21W 0T 23L   winrate  47.7% [33.8, 62.1]
+  margin      mean +7958 [+24, +15892]
+  delta       mean +3057 [-3136, +9250]   sign p=1.000
+
+########## RV_SET=_SHED_PRESSURE=120
+  candidate   21W 0T 23L   winrate  47.7% [33.8, 62.1]
+  margin      mean +7958 [+24, +15892]
+  delta       mean +3057 [-3136, +9250]   sign p=1.000
+
+########## RV_SET=_RAMP_START=480
+  candidate   21W 0T 23L   winrate  47.7% [33.8, 62.1]
+  margin      mean +7958 [+24, +15892]
+  delta       mean +3057 [-3136, +9250]   sign p=1.000
+
+########## RV_SET=_PROMOTE_IF_OPP_MONEY={}
+  candidate   21W 0T 23L   winrate  47.7% [33.8, 62.1]
+  margin      mean +7966 [+32, +15900]
+  delta       mean +3065 [-3128, +9258]   sign p=0.000

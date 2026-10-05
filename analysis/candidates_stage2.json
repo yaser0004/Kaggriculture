@@ -1,0 +1,2002 @@
+[
+  {
+    "episode_id": "106860482",
+    "seat": 0,
+    "record": "data/episodes/106860482.json",
+    "day": null,
+    "source": "harvested",
+    "team": "\uc548\ub155\ud558\uc138\uc694\uc774\uc138\uc785\ub2c8\ub2e4\uc798\ubd80\ud0c1\ub4dc\ub9bd\ub2c8\ub2e4",
+    "stream": "b011b4c156e32ca8",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106740805",
+    "seat": 0,
+    "record": "data/episodes/106740805.json",
+    "day": null,
+    "source": "harvested",
+    "team": "yarneo",
+    "stream": "9ef4ee4b69fa71d0",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106955878",
+    "seat": 1,
+    "record": "data/episodes/106955878.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Toheeb Ogunade",
+    "stream": "2f21be4392c1efc6",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106013917",
+    "seat": 0,
+    "record": "data/corpus_sept/106013917.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16662883",
+    "stream": "4656226aba7516ca",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107065542",
+    "seat": 1,
+    "record": "data/episodes/107065542.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Max Podd",
+    "stream": "50639e1d56e75183",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107112419",
+    "seat": 1,
+    "record": "data/episodes/107112419.json",
+    "day": null,
+    "source": "harvested",
+    "team": "team_fn",
+    "stream": "152f63c3f2e5bbc4",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106773363",
+    "seat": 1,
+    "record": "data/episodes/106773363.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Baran Aky\u0131ld\u0131z",
+    "stream": "3cb6b687447b2ecb",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106662760",
+    "seat": 1,
+    "record": "data/episodes/106662760.json",
+    "day": null,
+    "source": "harvested",
+    "team": "lamb Liu",
+    "stream": "ac406b13555b1705",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105993263",
+    "seat": 1,
+    "record": "data/corpus_sept/105993263.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16634765",
+    "stream": "a76bb460e411cc75",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106187484",
+    "seat": 1,
+    "record": "data/corpus_sept/106187484.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16796238",
+    "stream": "25ab50b6d9af3bab",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105835285",
+    "seat": 1,
+    "record": "data/corpus_sept/105835285.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16658618",
+    "stream": "588eed3d65644e49",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106375863",
+    "seat": 1,
+    "record": "data/episodes/106375863.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Erfan Eshratifar",
+    "stream": "8b1626d17b4e17b1",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106540737",
+    "seat": 0,
+    "record": "data/episodes/106540737.json",
+    "day": null,
+    "source": "harvested",
+    "team": "t3l3k3n3sis",
+    "stream": "def26a8a97528862",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106093929",
+    "seat": 0,
+    "record": "data/corpus_sept/106093929.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16824931",
+    "stream": "5adbca821f5c026a",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106797407",
+    "seat": 0,
+    "record": "data/episodes/106797407.json",
+    "day": null,
+    "source": "harvested",
+    "team": "hatata",
+    "stream": "4e2ef0d3fe20554b",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107114424",
+    "seat": 0,
+    "record": "data/episodes/107114424.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Piyal Chowdhury",
+    "stream": "1b253923342555a0",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106105809",
+    "seat": 0,
+    "record": "data/corpus_sept/106105809.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16677107",
+    "stream": "879387a86c43dff6",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106569363",
+    "seat": 0,
+    "record": "data/episodes/106569363.json",
+    "day": null,
+    "source": "harvested",
+    "team": "syouya tobita",
+    "stream": "20a07882ebbf3e83",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105975857",
+    "seat": 0,
+    "record": "data/corpus_sept/105975857.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16839638",
+    "stream": "a541bf5592dacd0f",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105696327",
+    "seat": 0,
+    "record": "data/corpus_sept/105696327.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16658618",
+    "stream": "38f71d284108f350",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105850543",
+    "seat": 0,
+    "record": "data/corpus_sept/105850543.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16658618",
+    "stream": "dc26278ea93021ac",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107046935",
+    "seat": 0,
+    "record": "data/episodes/107046935.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Sufi Afifi",
+    "stream": "dfac8637e495ac1c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107109643",
+    "seat": 0,
+    "record": "data/episodes/107109643.json",
+    "day": null,
+    "source": "harvested",
+    "team": "faye",
+    "stream": "deb6d3da1b65350a",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107046926",
+    "seat": 0,
+    "record": "data/episodes/107046926.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Justin Yang",
+    "stream": "68e0e8d5b111042b",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107111604",
+    "seat": 1,
+    "record": "data/episodes/107111604.json",
+    "day": null,
+    "source": "harvested",
+    "team": "mou mou",
+    "stream": "2fb9a055ed7f11b9",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106708264",
+    "seat": 0,
+    "record": "data/episodes/106708264.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Fih",
+    "stream": "43701a7071c9b0ed",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106296611",
+    "seat": 0,
+    "record": "data/episodes/106296611.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Francesco Montone",
+    "stream": "434a102f9551f801",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107047057",
+    "seat": 0,
+    "record": "data/episodes/107047057.json",
+    "day": null,
+    "source": "harvested",
+    "team": "shawloong",
+    "stream": "62129847b2859e70",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106664482",
+    "seat": 0,
+    "record": "data/episodes/106664482.json",
+    "day": null,
+    "source": "harvested",
+    "team": "i3",
+    "stream": "18a6530c47db49c1",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106293870",
+    "seat": 1,
+    "record": "data/episodes/106293870.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Oleksandr Parfionov",
+    "stream": "0a7a353d48eb96ad",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106349017",
+    "seat": 1,
+    "record": "data/episodes/106349017.json",
+    "day": null,
+    "source": "harvested",
+    "team": "cocoaAI",
+    "stream": "720d0cc247f761ca",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106054472",
+    "seat": 1,
+    "record": "data/corpus_sept/106054472.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16633173",
+    "stream": "aef7e893dd6029d1",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106402202",
+    "seat": 1,
+    "record": "data/episodes/106402202.json",
+    "day": null,
+    "source": "harvested",
+    "team": "RuiFSPinto",
+    "stream": "1a5f57a48b1cd1d0",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105795033",
+    "seat": 0,
+    "record": "data/corpus_sept/105795033.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16815985",
+    "stream": "709f90eea68e0312",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106502466",
+    "seat": 1,
+    "record": "data/episodes/106502466.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Kobe BRYANT",
+    "stream": "3e9be54a04ea4304",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105254265",
+    "seat": 1,
+    "record": "data/corpus_sept/105254265.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16729280",
+    "stream": "c7fc4142f220e983",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107072855",
+    "seat": 1,
+    "record": "data/episodes/107072855.json",
+    "day": null,
+    "source": "harvested",
+    "team": "JM",
+    "stream": "f8a0a9daeb7a6492",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106358569",
+    "seat": 1,
+    "record": "data/episodes/106358569.json",
+    "day": null,
+    "source": "harvested",
+    "team": "RicardoL\u00f3pez",
+    "stream": "225af17d80e341fb",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107122899",
+    "seat": 1,
+    "record": "data/episodes/107122899.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Vsevolod Rakita",
+    "stream": "855746d3912b77d6",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106793390",
+    "seat": 1,
+    "record": "data/episodes/106793390.json",
+    "day": null,
+    "source": "harvested",
+    "team": "skomuro",
+    "stream": "afb59973d3c2e7d0",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106010123",
+    "seat": 1,
+    "record": "data/episodes/106010123.json",
+    "day": null,
+    "source": "harvested",
+    "team": "tellurium_rrr",
+    "stream": "c59a913d36d8e6d1",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106178807",
+    "seat": 1,
+    "record": "data/corpus_sept/106178807.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16635969",
+    "stream": "7c264c4430e22b36",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105022086",
+    "seat": 1,
+    "record": "data/corpus_sept/105022086.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16729280",
+    "stream": "7065d5dc5e855888",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106616935",
+    "seat": 1,
+    "record": "data/episodes/106616935.json",
+    "day": null,
+    "source": "harvested",
+    "team": "iamlonely",
+    "stream": "eb019f7dea3948b5",
+    "family_size": 1
+  },
+  {
+    "episode_id": "104985586",
+    "seat": 1,
+    "record": "data/corpus_sept/104985586.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16662914",
+    "stream": "8a257600205af429",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106259954",
+    "seat": 0,
+    "record": "data/episodes/106259954.json",
+    "day": null,
+    "source": "harvested",
+    "team": "YUK",
+    "stream": "9ed159bb2d6347e3",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106659289",
+    "seat": 1,
+    "record": "data/episodes/106659289.json",
+    "day": null,
+    "source": "harvested",
+    "team": "BayramAnnakov",
+    "stream": "db50b9320dea68a2",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105795033",
+    "seat": 1,
+    "record": "data/corpus_sept/105795033.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16662914",
+    "stream": "b4ad6aa8cc172b8d",
+    "family_size": 1
+  },
+  {
+    "episode_id": "104973551",
+    "seat": 1,
+    "record": "data/corpus_sept/104973551.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16662914",
+    "stream": "a01079473aa9e8a9",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106354336",
+    "seat": 1,
+    "record": "data/episodes/106354336.json",
+    "day": null,
+    "source": "harvested",
+    "team": "GURU Prasaatha S",
+    "stream": "8ef4e19e2d0bcd7c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105191167",
+    "seat": 1,
+    "record": "data/corpus_sept/105191167.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16662914",
+    "stream": "0607abf521451d8c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105223584",
+    "seat": 1,
+    "record": "data/corpus_sept/105223584.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16662914",
+    "stream": "833cf241a85cd4eb",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105012230",
+    "seat": 1,
+    "record": "data/corpus_sept/105012230.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16662914",
+    "stream": "b4bf2fcd4f2dbb62",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106325361",
+    "seat": 0,
+    "record": "data/episodes/106325361.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Gleb Tumanov",
+    "stream": "837b0d5604edbafb",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105494761",
+    "seat": 1,
+    "record": "data/corpus_sept/105494761.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16662914",
+    "stream": "2b8de959813b6db2",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106062827",
+    "seat": 1,
+    "record": "data/corpus_sept/106062827.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16727350",
+    "stream": "7cc6d609cf8ed951",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105862374",
+    "seat": 1,
+    "record": "data/corpus_sept/105862374.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16742684",
+    "stream": "852afbda5bab6dd2",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106259958",
+    "seat": 1,
+    "record": "data/episodes/106259958.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Poor farmer",
+    "stream": "46c8ad2b89af2264",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107047606",
+    "seat": 1,
+    "record": "data/episodes/107047606.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Matsu",
+    "stream": "253a68a5ceee165e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105738528",
+    "seat": 1,
+    "record": "data/corpus_sept/105738528.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16741178",
+    "stream": "0448578b44104b8e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105888197",
+    "seat": 1,
+    "record": "data/corpus_sept/105888197.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16655277",
+    "stream": "c5ea45844218424c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105955083",
+    "seat": 1,
+    "record": "data/corpus_sept/105955083.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16670537",
+    "stream": "4f26144e1c8a91e6",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106491057",
+    "seat": 1,
+    "record": "data/episodes/106491057.json",
+    "day": null,
+    "source": "harvested",
+    "team": "starlovelmj",
+    "stream": "8d830ce1b5a86ec7",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106018941",
+    "seat": 1,
+    "record": "data/corpus_sept/106018941.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16709126",
+    "stream": "a03594bfe8cc0ee2",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106758036",
+    "seat": 1,
+    "record": "data/episodes/106758036.json",
+    "day": null,
+    "source": "harvested",
+    "team": "alban",
+    "stream": "435f058e70a748ca",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105792832",
+    "seat": 1,
+    "record": "data/corpus_sept/105792832.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16634952",
+    "stream": "4cde44949004659d",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105916061",
+    "seat": 1,
+    "record": "data/corpus_sept/105916061.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16634704",
+    "stream": "172840e6174b21fd",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107048778",
+    "seat": 1,
+    "record": "data/episodes/107048778.json",
+    "day": null,
+    "source": "harvested",
+    "team": "alban",
+    "stream": "e1d451173b71def2",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105798119",
+    "seat": 1,
+    "record": "data/corpus_sept/105798119.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16805778",
+    "stream": "fa96922ad454b9ba",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106261568",
+    "seat": 1,
+    "record": "data/episodes/106261568.json",
+    "day": null,
+    "source": "harvested",
+    "team": "maco-macoo",
+    "stream": "265e078d2b8db10e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105966558",
+    "seat": 1,
+    "record": "data/corpus_sept/105966558.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16806938",
+    "stream": "03c1d613ce6f37f3",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106231245",
+    "seat": 1,
+    "record": "data/corpus_sept/106231245.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16634704",
+    "stream": "64b9443053ef8764",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105858292",
+    "seat": 1,
+    "record": "data/corpus_sept/105858292.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16658038",
+    "stream": "82b079cf2dafdaff",
+    "family_size": 2
+  },
+  {
+    "episode_id": "106132729",
+    "seat": 1,
+    "record": "data/corpus_sept/106132729.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16634704",
+    "stream": "e5cfa1c29034afb9",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106657286",
+    "seat": 1,
+    "record": "data/episodes/106657286.json",
+    "day": null,
+    "source": "harvested",
+    "team": "RuiFSPinto",
+    "stream": "6c38816fb7562c44",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106465589",
+    "seat": 1,
+    "record": "data/episodes/106465589.json",
+    "day": null,
+    "source": "harvested",
+    "team": "latter0206",
+    "stream": "5a315a483b7cf0c2",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106212220",
+    "seat": 1,
+    "record": "data/corpus_sept/106212220.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16634704",
+    "stream": "9ed3639d71eacd27",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106150512",
+    "seat": 1,
+    "record": "data/corpus_sept/106150512.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16655277",
+    "stream": "1d8fa98679dbf580",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106912904",
+    "seat": 1,
+    "record": "data/episodes/106912904.json",
+    "day": null,
+    "source": "harvested",
+    "team": "xinwang",
+    "stream": "c2132c66c98d44b9",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105990860",
+    "seat": 1,
+    "record": "data/episodes/105990860.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Joyal",
+    "stream": "d95fa41de1aee660",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105932326",
+    "seat": 1,
+    "record": "data/corpus_sept/105932326.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16695685",
+    "stream": "d38dae8676fb4daf",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106622819",
+    "seat": 1,
+    "record": "data/episodes/106622819.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Pavlo Ivanin",
+    "stream": "403004da434afbf7",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106124409",
+    "seat": 1,
+    "record": "data/corpus_sept/106124409.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16655277",
+    "stream": "57eb9a0e33da1a97",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105947544",
+    "seat": 1,
+    "record": "data/corpus_sept/105947544.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16763505",
+    "stream": "68eb07104ed40054",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105432624",
+    "seat": 1,
+    "record": "data/corpus_sept/105432624.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16671017",
+    "stream": "a4854dd83f098f7f",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106223356",
+    "seat": 1,
+    "record": "data/corpus_sept/106223356.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16757621",
+    "stream": "9c7b940e70d25d08",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106578217",
+    "seat": 1,
+    "record": "data/episodes/106578217.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Robson",
+    "stream": "9917e66752204333",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106460781",
+    "seat": 1,
+    "record": "data/episodes/106460781.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Robson",
+    "stream": "f20d927e3c906493",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105960109",
+    "seat": 1,
+    "record": "data/corpus_sept/105960109.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16806938",
+    "stream": "bcd31e2e5d88062e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107135072",
+    "seat": 1,
+    "record": "data/episodes/107135072.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Georgy Mamarin",
+    "stream": "8744553184a2f5dd",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105953756",
+    "seat": 1,
+    "record": "data/corpus_sept/105953756.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16806938",
+    "stream": "63e3213511417afc",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106987815",
+    "seat": 1,
+    "record": "data/episodes/106987815.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Georgy Mamarin",
+    "stream": "9099c4a58c0a0b58",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106833755",
+    "seat": 1,
+    "record": "data/episodes/106833755.json",
+    "day": null,
+    "source": "harvested",
+    "team": "EnricRovira",
+    "stream": "5baf8fc163039bf6",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106893443",
+    "seat": 0,
+    "record": "data/episodes/106893443.json",
+    "day": null,
+    "source": "harvested",
+    "team": "JeovaAnderson",
+    "stream": "7f2bd589aad265ad",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106423668",
+    "seat": 1,
+    "record": "data/episodes/106423668.json",
+    "day": null,
+    "source": "harvested",
+    "team": "LiXingtao",
+    "stream": "6de513527543c051",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106581798",
+    "seat": 1,
+    "record": "data/episodes/106581798.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Pavlo Ivanin",
+    "stream": "e88c689b74c0bb33",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106258117",
+    "seat": 1,
+    "record": "data/episodes/106258117.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Akhilesh godugu",
+    "stream": "7a0a7d7432e1409e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106090499",
+    "seat": 1,
+    "record": "data/corpus_sept/106090499.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16707562",
+    "stream": "4ee5135db395f515",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106871004",
+    "seat": 0,
+    "record": "data/episodes/106871004.json",
+    "day": null,
+    "source": "harvested",
+    "team": "nickyl",
+    "stream": "35f3a6cd8a17f2fb",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106630278",
+    "seat": 0,
+    "record": "data/episodes/106630278.json",
+    "day": null,
+    "source": "harvested",
+    "team": "KARGI",
+    "stream": "9d6abdd95dff7c7f",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107014501",
+    "seat": 0,
+    "record": "data/episodes/107014501.json",
+    "day": null,
+    "source": "harvested",
+    "team": "pensukesan",
+    "stream": "9be4f53aaa3bfe04",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106453586",
+    "seat": 1,
+    "record": "data/episodes/106453586.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Games Jadley",
+    "stream": "fa309391f30f9393",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106755093",
+    "seat": 1,
+    "record": "data/episodes/106755093.json",
+    "day": null,
+    "source": "harvested",
+    "team": "TY0912",
+    "stream": "b6d5e7689df183c4",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105891335",
+    "seat": 1,
+    "record": "data/corpus_sept/105891335.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16679214",
+    "stream": "703bf2677186fa34",
+    "family_size": 4
+  },
+  {
+    "episode_id": "105187734",
+    "seat": 1,
+    "record": "data/corpus_sept/105187734.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16631640",
+    "stream": "a25e2b6ee1864644",
+    "family_size": 14
+  },
+  {
+    "episode_id": "105669283",
+    "seat": 1,
+    "record": "data/corpus_sept/105669283.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16804863",
+    "stream": "829864d0e153a95c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105365300",
+    "seat": 1,
+    "record": "data/corpus_sept/105365300.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16760244",
+    "stream": "d595510c748708ed",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106030193",
+    "seat": 0,
+    "record": "data/corpus_sept/106030193.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16784164",
+    "stream": "e0a785897975415f",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106785738",
+    "seat": 0,
+    "record": "data/episodes/106785738.json",
+    "day": null,
+    "source": "harvested",
+    "team": "skomuro",
+    "stream": "68b9c97d4ca94727",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106546382",
+    "seat": 1,
+    "record": "data/episodes/106546382.json",
+    "day": null,
+    "source": "harvested",
+    "team": "K.THARUN KUMAR",
+    "stream": "d96412c2dbe7292a",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106277275",
+    "seat": 1,
+    "record": "data/episodes/106277275.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Egor Trushin",
+    "stream": "0d14873f9990df4c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105823816",
+    "seat": 1,
+    "record": "data/corpus_sept/105823816.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16689844",
+    "stream": "d3c83896242cc079",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106153972",
+    "seat": 0,
+    "record": "data/corpus_sept/106153972.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16635969",
+    "stream": "9beea1755f557c65",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105995539",
+    "seat": 0,
+    "record": "data/corpus_sept/105995539.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16688896",
+    "stream": "b1691b01d706826d",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105474013",
+    "seat": 1,
+    "record": "data/episodes/105474013.json",
+    "day": null,
+    "source": "harvested",
+    "team": "u",
+    "stream": "b8e8b39c56a92dc0",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105661713",
+    "seat": 1,
+    "record": "data/corpus_sept/105661713.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16748733",
+    "stream": "2b9174880fa723d3",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106472866",
+    "seat": 1,
+    "record": "data/episodes/106472866.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Yangle Ma",
+    "stream": "26b388196cc3b0aa",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106626539",
+    "seat": 1,
+    "record": "data/episodes/106626539.json",
+    "day": null,
+    "source": "harvested",
+    "team": "tomo11111",
+    "stream": "399445c5597ce623",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105119132",
+    "seat": 1,
+    "record": "data/corpus_sept/105119132.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16630804",
+    "stream": "072cd8f68c7b9796",
+    "family_size": 59
+  },
+  {
+    "episode_id": "106550538",
+    "seat": 1,
+    "record": "data/episodes/106550538.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Baiqing Wang",
+    "stream": "0bc172cd8eeaddc3",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107103654",
+    "seat": 1,
+    "record": "data/episodes/107103654.json",
+    "day": null,
+    "source": "harvested",
+    "team": "straw hats",
+    "stream": "0bc58dfb2504732c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105732811",
+    "seat": 1,
+    "record": "data/corpus_sept/105732811.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16739543",
+    "stream": "62c9f1e041ac2f15",
+    "family_size": 11
+  },
+  {
+    "episode_id": "105846866",
+    "seat": 1,
+    "record": "data/corpus_sept/105846866.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16806862",
+    "stream": "68836581ef06f22e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105894224",
+    "seat": 1,
+    "record": "data/corpus_sept/105894224.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16746025",
+    "stream": "fef1a7ae9fc0ebc6",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106561634",
+    "seat": 1,
+    "record": "data/episodes/106561634.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Niu Yuanfang",
+    "stream": "b05bad03169ef437",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105414450",
+    "seat": 1,
+    "record": "data/corpus_sept/105414450.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16760244",
+    "stream": "c16539eeaca40c68",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106182855",
+    "seat": 1,
+    "record": "data/corpus_sept/106182855.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16639565",
+    "stream": "1877c076f35b8eff",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105672527",
+    "seat": 1,
+    "record": "data/corpus_sept/105672527.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16633944",
+    "stream": "e0c9e16028e3162e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106327007",
+    "seat": 1,
+    "record": "data/episodes/106327007.json",
+    "day": null,
+    "source": "harvested",
+    "team": "ShaoCharles",
+    "stream": "02dbf9810c48d568",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106389830",
+    "seat": 1,
+    "record": "data/episodes/106389830.json",
+    "day": null,
+    "source": "harvested",
+    "team": "lvisdd",
+    "stream": "fd9f8c6d4f1aa040",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106762383",
+    "seat": 0,
+    "record": "data/episodes/106762383.json",
+    "day": null,
+    "source": "harvested",
+    "team": "nanare",
+    "stream": "f321fa16c2d0c35e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106231245",
+    "seat": 0,
+    "record": "data/corpus_sept/106231245.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16843986",
+    "stream": "cb8e24a95695643a",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106132729",
+    "seat": 0,
+    "record": "data/corpus_sept/106132729.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16681125",
+    "stream": "3b2ab0f6aadae9c1",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105216985",
+    "seat": 0,
+    "record": "data/corpus_sept/105216985.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16685634",
+    "stream": "13355c3dffb862ff",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106602319",
+    "seat": 0,
+    "record": "data/episodes/106602319.json",
+    "day": null,
+    "source": "harvested",
+    "team": "vkhydras",
+    "stream": "c5839c18c7a7ecf2",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105077503",
+    "seat": 0,
+    "record": "data/corpus_sept/105077503.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16633773",
+    "stream": "7435456adcfdcb82",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105074413",
+    "seat": 0,
+    "record": "data/corpus_sept/105074413.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16729280",
+    "stream": "30b35417f7379e9a",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105396979",
+    "seat": 0,
+    "record": "data/corpus_sept/105396979.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16808178",
+    "stream": "51c0f57fa278ab7a",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106754357",
+    "seat": 0,
+    "record": "data/episodes/106754357.json",
+    "day": null,
+    "source": "harvested",
+    "team": "\u30a2\u30eb\u30e2\u30f3\u30c9",
+    "stream": "ce78b985214bb559",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105789898",
+    "seat": 0,
+    "record": "data/corpus_sept/105789898.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16641710",
+    "stream": "aea0f7617bcfaa08",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106083393",
+    "seat": 0,
+    "record": "data/corpus_sept/106083393.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16730946",
+    "stream": "694a732421e2ee69",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105894224",
+    "seat": 0,
+    "record": "data/corpus_sept/105894224.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16735094",
+    "stream": "a1e423a6f7b21d66",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106150512",
+    "seat": 0,
+    "record": "data/corpus_sept/106150512.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16795062",
+    "stream": "dec2406f35f93222",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105755492",
+    "seat": 0,
+    "record": "data/corpus_sept/105755492.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16786255",
+    "stream": "89ca4509c56e4cad",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106270931",
+    "seat": 0,
+    "record": "data/episodes/106270931.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Ray Roberts",
+    "stream": "68d9d3fa4d6c765e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "104941144",
+    "seat": 0,
+    "record": "data/corpus_sept/104941144.json",
+    "day": "2026-09-02",
+    "source": "september",
+    "team": "16735094",
+    "stream": "2378128592743e5e",
+    "family_size": 8
+  },
+  {
+    "episode_id": "105912737",
+    "seat": 0,
+    "record": "data/corpus_sept/105912737.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16735094",
+    "stream": "7295d4ff1332df12",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105105766",
+    "seat": 0,
+    "record": "data/corpus_sept/105105766.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16735094",
+    "stream": "3d8d15f3eeea87fe",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106156600",
+    "seat": 0,
+    "record": "data/corpus_sept/106156600.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16735094",
+    "stream": "afae3bb5339ee090",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105690519",
+    "seat": 0,
+    "record": "data/corpus_sept/105690519.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16677810",
+    "stream": "d42c17d364279e64",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106187484",
+    "seat": 0,
+    "record": "data/corpus_sept/106187484.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16677810",
+    "stream": "88d7fb569bb9ab59",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105748513",
+    "seat": 0,
+    "record": "data/corpus_sept/105748513.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16677810",
+    "stream": "66d661f929106392",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105520057",
+    "seat": 0,
+    "record": "data/corpus_sept/105520057.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16677810",
+    "stream": "97476e73223b66bc",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106087639",
+    "seat": 0,
+    "record": "data/corpus_sept/106087639.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16677810",
+    "stream": "dbc65a41ff93eaf4",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106479002",
+    "seat": 1,
+    "record": "data/episodes/106479002.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Howon Kang",
+    "stream": "9553c9a2876cc869",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106571405",
+    "seat": 1,
+    "record": "data/episodes/106571405.json",
+    "day": null,
+    "source": "harvested",
+    "team": "t3l3k3n3sis",
+    "stream": "def26a8a97528862",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106610966",
+    "seat": 0,
+    "record": "data/episodes/106610966.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Remielle",
+    "stream": "b20494cc86d3db93",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106368971",
+    "seat": 0,
+    "record": "data/episodes/106368971.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Revanth Tambisetty",
+    "stream": "182caa41c61ea7af",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106170970",
+    "seat": 0,
+    "record": "data/corpus_sept/106170970.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16832231",
+    "stream": "62ccbf15996f5c0b",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105804090",
+    "seat": 1,
+    "record": "data/corpus_sept/105804090.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16748476",
+    "stream": "5b8fd2145394a846",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106406993",
+    "seat": 1,
+    "record": "data/episodes/106406993.json",
+    "day": null,
+    "source": "harvested",
+    "team": "mountainbob",
+    "stream": "5bc90ecf0c34f0b6",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105391620",
+    "seat": 1,
+    "record": "data/corpus_sept/105391620.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16729280",
+    "stream": "daf39f70709a3f6b",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106259741",
+    "seat": 0,
+    "record": "data/episodes/106259741.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Gekkotron",
+    "stream": "7d1a1190b792c30d",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105435291",
+    "seat": 0,
+    "record": "data/corpus_sept/105435291.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16807411",
+    "stream": "cfeb9906e7baaf9f",
+    "family_size": 1
+  },
+  {
+    "episode_id": "104967491",
+    "seat": 1,
+    "record": "data/corpus_sept/104967491.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16662914",
+    "stream": "94cd4d78636e849c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "104963945",
+    "seat": 1,
+    "record": "data/corpus_sept/104963945.json",
+    "day": "2026-09-02",
+    "source": "september",
+    "team": "16735094",
+    "stream": "0d4a925d5a62a2f5",
+    "family_size": 1
+  },
+  {
+    "episode_id": "104955961",
+    "seat": 1,
+    "record": "data/corpus_sept/104955961.json",
+    "day": "2026-09-02",
+    "source": "september",
+    "team": "16735094",
+    "stream": "2378128592743e5e",
+    "family_size": 5
+  },
+  {
+    "episode_id": "105337958",
+    "seat": 0,
+    "record": "data/corpus_sept/105337958.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16750268",
+    "stream": "a190e977bdb51a80",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105466182",
+    "seat": 0,
+    "record": "data/corpus_sept/105466182.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16750268",
+    "stream": "ef9f5db9ba2e3952",
+    "family_size": 1
+  },
+  {
+    "episode_id": "104954279",
+    "seat": 1,
+    "record": "data/corpus_sept/104954279.json",
+    "day": "2026-09-02",
+    "source": "september",
+    "team": "16684716",
+    "stream": "518a1b6e9ebb33d4",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106047360",
+    "seat": 0,
+    "record": "data/corpus_sept/106047360.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16675063",
+    "stream": "ea2efe553636efda",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105108702",
+    "seat": 1,
+    "record": "data/corpus_sept/105108702.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16735094",
+    "stream": "6a5f94500c1502f2",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105015119",
+    "seat": 1,
+    "record": "data/corpus_sept/105015119.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16653044",
+    "stream": "3bdeda0df42a7098",
+    "family_size": 1
+  },
+  {
+    "episode_id": "104991624",
+    "seat": 1,
+    "record": "data/corpus_sept/104991624.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16735094",
+    "stream": "3d8d15f3eeea87fe",
+    "family_size": 3
+  },
+  {
+    "episode_id": "105707902",
+    "seat": 1,
+    "record": "data/corpus_sept/105707902.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16735094",
+    "stream": "7295d4ff1332df12",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105385522",
+    "seat": 1,
+    "record": "data/corpus_sept/105385522.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16735094",
+    "stream": "e9bb785b37db29e3",
+    "family_size": 2
+  },
+  {
+    "episode_id": "104863262",
+    "seat": 1,
+    "record": "data/corpus_sept/104863262.json",
+    "day": "2026-09-02",
+    "source": "september",
+    "team": "16658382",
+    "stream": "c70fc8f66d524dc4",
+    "family_size": 6
+  },
+  {
+    "episode_id": "106252689",
+    "seat": 1,
+    "record": "data/episodes/106252689.json",
+    "day": null,
+    "source": "harvested",
+    "team": "pend_ts19",
+    "stream": "ebcf1a6be9ad08a5",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107116550",
+    "seat": 1,
+    "record": "data/episodes/107116550.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Le Viet",
+    "stream": "2248b47275462171",
+    "family_size": 1
+  },
+  {
+    "episode_id": "104968883",
+    "seat": 1,
+    "record": "data/corpus_sept/104968883.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16681007",
+    "stream": "d23a5f9838290cb4",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105096546",
+    "seat": 1,
+    "record": "data/corpus_sept/105096546.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16662914",
+    "stream": "3cc4de31bc1042d4",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105956641",
+    "seat": 1,
+    "record": "data/corpus_sept/105956641.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16669269",
+    "stream": "efc027f6358b931c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105053848",
+    "seat": 1,
+    "record": "data/corpus_sept/105053848.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16662914",
+    "stream": "b5bd035de1dd81b9",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105958235",
+    "seat": 1,
+    "record": "data/corpus_sept/105958235.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16714474",
+    "stream": "44d2e286006dbb3e",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106350415",
+    "seat": 1,
+    "record": "data/episodes/106350415.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Scott Willis",
+    "stream": "22baf2b60e999613",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107111765",
+    "seat": 1,
+    "record": "data/episodes/107111765.json",
+    "day": null,
+    "source": "harvested",
+    "team": "tyz123456",
+    "stream": "709c13a349a17ff2",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105944296",
+    "seat": 1,
+    "record": "data/corpus_sept/105944296.json",
+    "day": "2026-09-05",
+    "source": "september",
+    "team": "16735837",
+    "stream": "0a6f69b121e14574",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105547154",
+    "seat": 0,
+    "record": "data/corpus_sept/105547154.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16684954",
+    "stream": "8e96a414fd6387c4",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105724873",
+    "seat": 1,
+    "record": "data/episodes/105724873.json",
+    "day": null,
+    "source": "harvested",
+    "team": "boatlee",
+    "stream": "81afd170297ae578",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105138321",
+    "seat": 1,
+    "record": "data/corpus_sept/105138321.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16729280",
+    "stream": "eed448589d17f82d",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105032595",
+    "seat": 1,
+    "record": "data/corpus_sept/105032595.json",
+    "day": "2026-09-03",
+    "source": "september",
+    "team": "16729280",
+    "stream": "376632a6b430ae2b",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106617074",
+    "seat": 1,
+    "record": "data/episodes/106617074.json",
+    "day": null,
+    "source": "harvested",
+    "team": "kigasudayooo",
+    "stream": "b482bbf045751528",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105999656",
+    "seat": 1,
+    "record": "data/corpus_sept/105999656.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16730524",
+    "stream": "7d2a5a54f06cdc0b",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106549530",
+    "seat": 1,
+    "record": "data/episodes/106549530.json",
+    "day": null,
+    "source": "harvested",
+    "team": "DharmParmar",
+    "stream": "91eefc8095b321b5",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106024862",
+    "seat": 1,
+    "record": "data/corpus_sept/106024862.json",
+    "day": "2026-09-06",
+    "source": "september",
+    "team": "16699165",
+    "stream": "563d1045a82066c9",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106338008",
+    "seat": 1,
+    "record": "data/episodes/106338008.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Matsu",
+    "stream": "beebebb69c34e210",
+    "family_size": 1
+  },
+  {
+    "episode_id": "105520057",
+    "seat": 1,
+    "record": "data/corpus_sept/105520057.json",
+    "day": "2026-09-04",
+    "source": "september",
+    "team": "16684954",
+    "stream": "37cf0658237d14a4",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106952393",
+    "seat": 1,
+    "record": "data/episodes/106952393.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Moshel",
+    "stream": "bddae78e29e235dc",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106468831",
+    "seat": 1,
+    "record": "data/episodes/106468831.json",
+    "day": null,
+    "source": "harvested",
+    "team": "AlekseiProvorov",
+    "stream": "32eef97e368eb07c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "106283773",
+    "seat": 1,
+    "record": "data/episodes/106283773.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Mark Baushenko",
+    "stream": "2d5f3f69ea378ba6",
+    "family_size": 1
+  }
+]

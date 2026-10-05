@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/pioneers-of-kaggle-town-candidate-2/main.py  |  120 panel games in 313s (3 workers)
+
+  candidate   70W 0T 50L   winrate  58.3% [49.4, 66.8]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean +144 [-487, +774]
+  delta       mean +600 [-145, +1345]   sign p=0.235
+    seat 0: 28/51 wins
+    seat 1: 42/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   48.3%  margin     -137  delta +228
+    56503654  n=  60   68.3%  margin     +424  delta +972
+
+  worst 5 matchups:
+    112663546  vs Quantum Farm                 seat 1     89657 vs   100871  (-11214)
+    112744290  vs kaggricodex                  seat 1     85555 vs    94817  (-9262)
+    112697272  vs akmr                         seat 1    135054 vs   143030  (-7976)
+    112746682  vs yjshyfy                      seat 0     87464 vs    93531  (-6067)
+    112649482  vs mandgeee                     seat 0    118074 vs   122881  (-4807)
+
+wrote ../ai/analysis/livepanel/pioneers-of-kaggle-town-candidate-2.json

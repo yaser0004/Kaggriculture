@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+main.py  |  120 panel games in 303s (3 workers)
+
+  candidate   66W 0T 54L   winrate  55.0% [46.1, 63.6]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean -245 [-876, +387]
+  delta       mean +212 [-252, +675]   sign p=0.897
+    seat 0: 26/51 wins
+    seat 1: 40/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   48.3%  margin      +59  delta +423
+    56503654  n=  60   61.7%  margin     -548  control +0
+
+  worst 5 matchups:
+    112789411  vs Chaoqi Luo                   seat 1     93391 vs   106526  (-13135)
+    112722984  vs LS                           seat 0     88106 vs   101185  (-13079)
+    112663546  vs Quantum Farm                 seat 1     89642 vs   100871  (-11229)
+    112744290  vs kaggricodex                  seat 1     85547 vs    94821  (-9274)
+    112697272  vs akmr                         seat 1    135059 vs   143024  (-7965)
+
+wrote ../ai/analysis/livepanel/mw.json

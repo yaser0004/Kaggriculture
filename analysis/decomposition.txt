@@ -1,0 +1,27 @@
+########## route_variant (route + market layer + handoff)
+band 56063196: submissions 56063196  (87 records)
+
+kaggriculture_agent/route_variant.py  |  87 panel games in 224s (2 workers)
+
+  candidate   42W 0T 45L   winrate  48.3% [38.1, 58.6]
+  as shipped  42W 45L   winrate  48.3%   (recorded on the ladder)
+  margin      mean +5750 [-1891, +13392]
+  delta       mean +0 [+0, +0]   sign p=1.000
+    seat 0: 23/48 wins
+    seat 1: 19/39 wins
+
+  worst 5 matchups:
+
+########## replay_agent (bare route, no layer, no handoff)
+band 56063196: submissions 56063196  (87 records)
+
+kaggriculture_agent/replay_agent.py  |  87 panel games in 227s (2 workers)
+
+  candidate   42W 0T 45L   winrate  48.3% [38.1, 58.6]
+  as shipped  42W 45L   winrate  48.3%   (recorded on the ladder)
+  margin      mean +5612 [-2037, +13260]
+  delta       mean -139 [-222, -56]   sign p=0.161
+    seat 0: 23/48 wins
+    seat 1: 19/39 wins
+
+  worst 5 matchups:

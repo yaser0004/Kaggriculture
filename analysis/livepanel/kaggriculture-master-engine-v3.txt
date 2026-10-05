@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/kaggriculture-master-engine-v3/main.py  |  120 panel games in 298s (3 workers)
+
+  candidate   64W 4T 52L   winrate  53.3% [44.4, 62.0]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean -337 [-854, +180]
+  delta       mean +119 [-69, +307]   sign p=0.699
+    seat 0: 29/51 wins
+    seat 1: 35/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   46.7%  margin     -365  control +0
+    56503654  n=  60   60.0%  margin     -310  delta +238
+
+  worst 5 matchups:
+    112789411  vs Chaoqi Luo                   seat 1     87628 vs   105520  (-17892)
+    112722984  vs LS                           seat 0     87831 vs   101877  (-14046)
+    112663546  vs Quantum Farm                 seat 1     89409 vs   100970  (-11561)
+    112744290  vs kaggricodex                  seat 1     85837 vs    94901  (-9064)
+    112697272  vs akmr                         seat 1    134862 vs   142961  (-8099)
+
+wrote ../ai/analysis/livepanel/kaggriculture-master-engine-v3.json

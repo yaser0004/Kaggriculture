@@ -1,0 +1,17 @@
+band 56119603: submissions 56119603  (64 records)
+
+main.py  |  64 panel games in 176s (2 workers)
+
+  candidate   34W 0T 30L   winrate  53.1% [41.1, 64.8]
+  as shipped  34W 30L   winrate  53.1%   (recorded on the ladder)
+  margin      mean +8331 [+651, +16012]
+  delta       mean +0 [+0, +0]   sign p=1.000
+    seat 0: 19/35 wins
+    seat 1: 15/29 wins
+
+  worst 5 matchups:
+    107112419  vs team_fn                      seat 0     65598 vs    84467  (-18869)
+    107114297  vs ねねね                          seat 0     37278 vs    55875  (-18597)
+    107130932  vs Mostafa H                    seat 1     81568 vs    97059  (-15491)
+    107100726  vs Dear Shark                   seat 1     91294 vs   106217  (-14923)
+    107109643  vs faye                         seat 1     77412 vs    91992  (-14580)

@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/kaggriculture-k0013-v46-advance6/main.py  |  120 panel games in 262s (3 workers)
+
+  candidate   17W 0T 103L   winrate  14.2% [9.0, 21.5]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean -2621 [-3724, -1519]
+  delta       mean -2165 [-3408, -922]   sign p=0.000
+    seat 0: 8/51 wins
+    seat 1: 9/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   15.0%  margin    -2931  delta -2566
+    56503654  n=  60   13.3%  margin    -2312  delta -1764
+
+  worst 5 matchups:
+    112596091  vs yok                          seat 0     84811 vs   104475  (-19664)
+    112746682  vs yjshyfy                      seat 0     85530 vs   101731  (-16201)
+    112663546  vs Quantum Farm                 seat 1     88485 vs   101473  (-12988)
+    112670965  vs t07_noma                     seat 0     78232 vs    90081  (-11849)
+    112666041  vs Carson Zhang                 seat 1    149519 vs   161261  (-11742)
+
+wrote ../ai/analysis/livepanel/kaggriculture-k0013-v46-advance6.json

@@ -1,0 +1,57 @@
+{
+  "mode": "own",
+  "band": "55935528",
+  "split": null,
+  "sample": 5,
+  "tag": "exclcontrol",
+  "baseline": {
+    "1": {
+      "n": 5,
+      "wins": 5,
+      "winrate": 1.0,
+      "lo": 0.565508505247919,
+      "hi": 1.0000000000000002,
+      "margin": 45677.8,
+      "errors": 0,
+      "by_episode": {
+        "104521648": 99876.0,
+        "104526010": 33481.0,
+        "104531291": 40437.0,
+        "104584774": 25216.0,
+        "104772650": 29379.0
+      }
+    }
+  },
+  "candidates": [
+    {
+      "episode_id": "104521648",
+      "seat": 1,
+      "pre_rating": null,
+      "team": "Javier P\u00e9rez Robles",
+      "family": null,
+      "record": "data/episodes/104521648.json",
+      "day": null,
+      "source": "harvested",
+      "n": 4,
+      "wins": 2,
+      "winrate": 0.5,
+      "lo": 0.15003570882017145,
+      "hi": 0.8499642911798285,
+      "margin": -3475.0,
+      "errors": 0,
+      "by_episode": {
+        "104526010": -12741.0,
+        "104531291": 2716.0,
+        "104584774": -6426.0,
+        "104772650": 2551.0
+      },
+      "self_excluded": 1,
+      "paired_n": 4,
+      "to_win": 0,
+      "to_loss": 2,
+      "paired_winrate": 0.5,
+      "vs_base_pp": -50.0
+    }
+  ],
+  "self_exclusion_misfires": 0
+}

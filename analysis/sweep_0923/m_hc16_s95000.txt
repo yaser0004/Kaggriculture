@@ -1,0 +1,44 @@
+
+../ai/generated/variants/m_hc16.py  |  192 episodes in 536s (3 workers)
+
+vs ../ai/generated/public_agents/kaggriculture-7-turn-rescue-historical-lb-2800/main.py
+    winrate    4.2% [  0.7,  20.2]   W 1 T 0 L 23   bank 93974 vs 98702
+    paired   fired 12/12 seeds (100%)   mean -9457 [-14042, -4871]   sign p=0.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-herd-safe-sale-window-race-ca25/main.py
+    winrate    4.2% [  0.7,  20.2]   W 1 T 0 L 23   bank 93934 vs 98542
+    paired   fired 12/12 seeds (100%)   mean -9217 [-13619, -4814]   sign p=0.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/demand-preserving-turn-sale-timing/main.py
+    winrate    0.0% [  0.0,  13.8]   W 0 T 0 L 24   bank 96154 vs 101877
+    paired   fired 12/12 seeds (100%)   mean -11447 [-16365, -6528]   sign p=0.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-thomas-2944-candidate/main.py
+    winrate    4.2% [  0.7,  20.2]   W 1 T 0 L 23   bank 94068 vs 98473
+    paired   fired 12/12 seeds (100%)   mean -8809 [-13540, -4078]   sign p=0.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/pioneers-of-kaggle-town-candidate-2/main.py
+    winrate    4.2% [  0.7,  20.2]   W 1 T 0 L 23   bank 93960 vs 98704
+    paired   fired 12/12 seeds (100%)   mean -9487 [-14004, -4970]   sign p=0.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-more-wheat-smarter-sales/main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 117807 vs 102643
+    paired   fired 12/12 seeds (100%)   mean +30327 [+23359, +37294]   sign p=0.000
+    verdict  ACCEPT
+
+vs main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 117808 vs 102637
+    paired   fired 12/12 seeds (100%)   mean +30343 [+23364, +37322]   sign p=0.000
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-melon-threshold-squeeze-2749/main.py
+    winrate    8.3% [  2.3,  25.8]   W 2 T 20 L 2   bank 97811 vs 97811
+    paired   fired 0/12 seeds (0%)   mean +0 [+0, +0]   sign p=1.000
+    verdict  not separated from zero
+
+wrote ../ai/analysis/sweep_0923/m_hc16_s95000.json

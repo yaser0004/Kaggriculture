@@ -1,0 +1,21 @@
+########## HOLDOUT split b, seat 1 -- BASELINE main.py
+band 56063196 split b: submissions 56063196  (19 records)
+  candidate   7W 0T 12L   winrate  36.8% [19.1, 59.0]
+  margin      mean +13756 [-6857, +34369]
+    seat 1: 7/19 wins
+    106259741  vs Gekkotron                    seat 1    108607 vs   116243  (-7636)
+    106260411  vs HiroyukiSasaki               seat 1     78680 vs    83565  (-4885)
+    106319689  vs Sean Zhang                   seat 1     76873 vs    80012  (-3139)
+    106301206  vs 王子铖                          seat 1     80132 vs    82407  (-2275)
+    106287462  vs Adrian Dubois                seat 1     62336 vs    63865  (-1529)
+
+########## HOLDOUT split b, seat 1 -- CANDIDATE 105183038 (family 2438, Ryoya Tsuruoka)
+band 56063196 split b: submissions 56063196  (19 records)
+  candidate   12W 0T 7L   winrate  63.2% [41.0, 80.9]
+  margin      mean +4099 [-1872, +10071]
+    seat 1: 12/19 wins
+    106296611  vs Francesco Montone            seat 1     74671 vs    80193  (-5522)
+    106282215  vs mararaa                      seat 1    117132 vs   119857  (-2725)
+    106294779  vs Umataro Tenma                seat 1    130407 vs   132779  (-2372)
+    106301206  vs 王子铖                          seat 1     78547 vs    80587  (-2040)
+    106260411  vs HiroyukiSasaki               seat 1     90252 vs    91775  (-1523)

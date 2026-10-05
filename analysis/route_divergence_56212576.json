@@ -1,0 +1,5042 @@
+[
+  {
+    "episode": 106740805,
+    "seat": 0,
+    "team": "yarneo",
+    "bank": 175945.0,
+    "our_bank": 135551.0,
+    "submission": "56063196",
+    "vs_shipped": 0.011126564673157162,
+    "family_size": 1
+  },
+  {
+    "episode": 106881038,
+    "seat": 0,
+    "team": "icelemon2004",
+    "bank": 171183.0,
+    "our_bank": 16846.0,
+    "submission": "56063196",
+    "vs_shipped": 0.06397774687065369,
+    "family_size": 6
+  },
+  {
+    "episode": 104737135,
+    "seat": 1,
+    "team": "Milan Leonard",
+    "bank": 167489.0,
+    "our_bank": 142896.0,
+    "submission": "55948314",
+    "vs_shipped": 0.022253129346314324,
+    "family_size": 1
+  },
+  {
+    "episode": 107762354,
+    "seat": 1,
+    "team": "Beyond",
+    "bank": 167007.0,
+    "our_bank": 61540.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6397774687065368,
+    "family_size": 1
+  },
+  {
+    "episode": 108000819,
+    "seat": 1,
+    "team": "takemo",
+    "bank": 161043.0,
+    "our_bank": 158947.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6912378303198887,
+    "family_size": 2
+  },
+  {
+    "episode": 110012876,
+    "seat": 1,
+    "team": "MAGGR",
+    "bank": 160066.0,
+    "our_bank": 160534.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6828929068150209,
+    "family_size": 1
+  },
+  {
+    "episode": 109985289,
+    "seat": 1,
+    "team": "Hamed Vakili",
+    "bank": 159928.0,
+    "our_bank": 52954.0,
+    "submission": "56212576",
+    "vs_shipped": 0.33240611961057026,
+    "family_size": 1
+  },
+  {
+    "episode": 107937266,
+    "seat": 1,
+    "team": "clora",
+    "bank": 156963.0,
+    "our_bank": 59125.0,
+    "submission": "56159091",
+    "vs_shipped": 0.7079276773296245,
+    "family_size": 1
+  },
+  {
+    "episode": 107046926,
+    "seat": 0,
+    "team": "Justin Yang",
+    "bank": 156632.0,
+    "our_bank": 96365.0,
+    "submission": "56063196",
+    "vs_shipped": 0.055632823365785816,
+    "family_size": 1
+  },
+  {
+    "episode": 107116550,
+    "seat": 1,
+    "team": "Le Viet",
+    "bank": 155841.0,
+    "our_bank": 65079.0,
+    "submission": "56063196",
+    "vs_shipped": 0.2948539638386648,
+    "family_size": 6
+  },
+  {
+    "episode": 107813627,
+    "seat": 0,
+    "team": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439 \u041e\u043d\u0438\u043d",
+    "bank": 155558.0,
+    "our_bank": 154709.0,
+    "submission": "56159091",
+    "vs_shipped": 0.674547983310153,
+    "family_size": 1
+  },
+  {
+    "episode": 107957794,
+    "seat": 1,
+    "team": "east",
+    "bank": 154921.0,
+    "our_bank": 68935.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6397774687065368,
+    "family_size": 2
+  },
+  {
+    "episode": 107728468,
+    "seat": 1,
+    "team": "junseok lee",
+    "bank": 153415.0,
+    "our_bank": 53200.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6981919332406119,
+    "family_size": 4
+  },
+  {
+    "episode": 107910243,
+    "seat": 1,
+    "team": "Tashfik Salehin",
+    "bank": 151997.0,
+    "our_bank": 150327.0,
+    "submission": "56159091",
+    "vs_shipped": 0.33101529902642557,
+    "family_size": 4
+  },
+  {
+    "episode": 104972731,
+    "seat": 1,
+    "team": "Pranjal Ranjan",
+    "bank": 148880.0,
+    "our_bank": 126745.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 11
+  },
+  {
+    "episode": 105649651,
+    "seat": 1,
+    "team": "Hiro Nomo",
+    "bank": 148088.0,
+    "our_bank": 110716.0,
+    "submission": "55969317",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 104968408,
+    "seat": 0,
+    "team": "Thu Nguyen",
+    "bank": 147375.0,
+    "our_bank": 128356.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107887037,
+    "seat": 0,
+    "team": "WBF_USA_NYC",
+    "bank": 147357.0,
+    "our_bank": 145315.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6926286509040334,
+    "family_size": 1
+  },
+  {
+    "episode": 106400612,
+    "seat": 1,
+    "team": "sneaky6767",
+    "bank": 147186.0,
+    "our_bank": 141647.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 96
+  },
+  {
+    "episode": 107758372,
+    "seat": 0,
+    "team": "TakamaruEX",
+    "bank": 146704.0,
+    "our_bank": 135124.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6912378303198887,
+    "family_size": 1
+  },
+  {
+    "episode": 107732512,
+    "seat": 0,
+    "team": "dk2lone",
+    "bank": 145747.0,
+    "our_bank": 147845.0,
+    "submission": "56159091",
+    "vs_shipped": 0.016689847009735744,
+    "family_size": 5
+  },
+  {
+    "episode": 110063589,
+    "seat": 1,
+    "team": "Bull",
+    "bank": 144486.0,
+    "our_bank": 143862.0,
+    "submission": "56212576",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 106502466,
+    "seat": 1,
+    "team": "Kobe BRYANT",
+    "bank": 144412.0,
+    "our_bank": 137701.0,
+    "submission": "56063196",
+    "vs_shipped": 0.016689847009735744,
+    "family_size": 14
+  },
+  {
+    "episode": 107985108,
+    "seat": 1,
+    "team": "Emre Cirak",
+    "bank": 143110.0,
+    "our_bank": 51239.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6828929068150209,
+    "family_size": 3
+  },
+  {
+    "episode": 107028467,
+    "seat": 0,
+    "team": "Ryoya Tsuruoka",
+    "bank": 142421.0,
+    "our_bank": 142827.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0584144645340751,
+    "family_size": 2
+  },
+  {
+    "episode": 107925425,
+    "seat": 0,
+    "team": "lucataco",
+    "bank": 139486.0,
+    "our_bank": 141348.0,
+    "submission": "56159091",
+    "vs_shipped": 0.7093184979137691,
+    "family_size": 16
+  },
+  {
+    "episode": 106549530,
+    "seat": 1,
+    "team": "DharmParmar",
+    "bank": 138069.0,
+    "our_bank": 121286.0,
+    "submission": "56063196",
+    "vs_shipped": 0.005563282336578581,
+    "family_size": 2
+  },
+  {
+    "episode": 105512381,
+    "seat": 0,
+    "team": "Tim McGarvey",
+    "bank": 138050.0,
+    "our_bank": 136381.0,
+    "submission": "55969317",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 110131941,
+    "seat": 0,
+    "team": "\u9ec4\u65ed\u4f1faaaabbs",
+    "bank": 137487.0,
+    "our_bank": 139915.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6731571627260083,
+    "family_size": 2
+  },
+  {
+    "episode": 107015678,
+    "seat": 1,
+    "team": "JunWenZhu_1314",
+    "bank": 137483.0,
+    "our_bank": 136866.0,
+    "submission": "56063196",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 2
+  },
+  {
+    "episode": 105442586,
+    "seat": 0,
+    "team": "Hawkeye",
+    "bank": 136915.0,
+    "our_bank": 140692.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104653437,
+    "seat": 1,
+    "team": "Kameron Green",
+    "bank": 136307.0,
+    "our_bank": 129610.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106644000,
+    "seat": 0,
+    "team": "JM",
+    "bank": 136191.0,
+    "our_bank": 132862.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 2
+  },
+  {
+    "episode": 106443432,
+    "seat": 0,
+    "team": "Hamachi",
+    "bank": 136185.0,
+    "our_bank": 131357.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 2
+  },
+  {
+    "episode": 107110479,
+    "seat": 0,
+    "team": "Revanth Tambisetty",
+    "bank": 136173.0,
+    "our_bank": 137485.0,
+    "submission": "56119603",
+    "vs_shipped": 0.06397774687065369,
+    "family_size": 2
+  },
+  {
+    "episode": 107736698,
+    "seat": 0,
+    "team": "\uc778\uacf5\uc800\ub2a5\uc5f0\uad6c\uc18c( Artificial Idiocy Lab )",
+    "bank": 135754.0,
+    "our_bank": 52406.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6675938803894298,
+    "family_size": 2
+  },
+  {
+    "episode": 110143916,
+    "seat": 0,
+    "team": "Terry Luo",
+    "bank": 134536.0,
+    "our_bank": 136132.0,
+    "submission": "56212576",
+    "vs_shipped": 0.717663421418637,
+    "family_size": 1
+  },
+  {
+    "episode": 107758224,
+    "seat": 0,
+    "team": "NiA Farms",
+    "bank": 134256.0,
+    "our_bank": 138968.0,
+    "submission": "56159091",
+    "vs_shipped": 0.20723226703755215,
+    "family_size": 1
+  },
+  {
+    "episode": 105940728,
+    "seat": 1,
+    "team": "Kaggriculture Agent",
+    "bank": 133474.0,
+    "our_bank": 92988.0,
+    "submission": "55948314",
+    "vs_shipped": 0.015299026425591099,
+    "family_size": 1
+  },
+  {
+    "episode": 104960576,
+    "seat": 0,
+    "team": "LLE",
+    "bank": 132460.0,
+    "our_bank": 115546.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 104650099,
+    "seat": 1,
+    "team": "Kole Duncan Robertson",
+    "bank": 131980.0,
+    "our_bank": 118202.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107760367,
+    "seat": 1,
+    "team": "Ayodeji",
+    "bank": 131769.0,
+    "our_bank": 134861.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5632823365785814,
+    "family_size": 14
+  },
+  {
+    "episode": 106955878,
+    "seat": 1,
+    "team": "Toheeb Ogunade",
+    "bank": 131767.0,
+    "our_bank": 48939.0,
+    "submission": "56063196",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 104656754,
+    "seat": 0,
+    "team": "The Grower",
+    "bank": 131221.0,
+    "our_bank": 165052.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107859757,
+    "seat": 0,
+    "team": "Saifuddin",
+    "bank": 131104.0,
+    "our_bank": 128932.0,
+    "submission": "56159091",
+    "vs_shipped": 0.13212795549374132,
+    "family_size": 1
+  },
+  {
+    "episode": 108102152,
+    "seat": 0,
+    "team": "Amer Alkhalili",
+    "bank": 130263.0,
+    "our_bank": 141515.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5660639777468707,
+    "family_size": 1
+  },
+  {
+    "episode": 110098571,
+    "seat": 0,
+    "team": "Radiance",
+    "bank": 130094.0,
+    "our_bank": 124937.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6759388038942976,
+    "family_size": 3
+  },
+  {
+    "episode": 110032016,
+    "seat": 0,
+    "team": "TERMINUS",
+    "bank": 129915.0,
+    "our_bank": 126619.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6954102920723226,
+    "family_size": 3
+  },
+  {
+    "episode": 105358438,
+    "seat": 1,
+    "team": "\u306d\u306d\u306d",
+    "bank": 129543.0,
+    "our_bank": 86015.0,
+    "submission": "55969317",
+    "vs_shipped": 0.02364394993045897,
+    "family_size": 3
+  },
+  {
+    "episode": 110209337,
+    "seat": 0,
+    "team": "Follow Me Gradient",
+    "bank": 129064.0,
+    "our_bank": 114340.0,
+    "submission": "56212576",
+    "vs_shipped": 0.26564673157162727,
+    "family_size": 1
+  },
+  {
+    "episode": 107034331,
+    "seat": 0,
+    "team": "Pengchao Zheng",
+    "bank": 129000.0,
+    "our_bank": 117456.0,
+    "submission": "56063196",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 19
+  },
+  {
+    "episode": 106249080,
+    "seat": 1,
+    "team": "qiuqiu",
+    "bank": 128845.0,
+    "our_bank": 169506.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110000384,
+    "seat": 0,
+    "team": "\u30a2\u30eb\u30e2\u30f3\u30c9",
+    "bank": 128711.0,
+    "our_bank": 70306.0,
+    "submission": "56212576",
+    "vs_shipped": 0.3282336578581363,
+    "family_size": 1
+  },
+  {
+    "episode": 107958640,
+    "seat": 1,
+    "team": "Stanislav Tsepa",
+    "bank": 127803.0,
+    "our_bank": 64566.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5048678720445062,
+    "family_size": 2
+  },
+  {
+    "episode": 107736492,
+    "seat": 1,
+    "team": "Pico",
+    "bank": 127793.0,
+    "our_bank": 133092.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106455447,
+    "seat": 0,
+    "team": "One Zero001",
+    "bank": 127563.0,
+    "our_bank": 124297.0,
+    "submission": "56063196",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 104830757,
+    "seat": 1,
+    "team": "Sinh Nguy\u1ec5n \u0110\u1ee9c",
+    "bank": 127540.0,
+    "our_bank": 108332.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 2
+  },
+  {
+    "episode": 110156937,
+    "seat": 0,
+    "team": "Matsu",
+    "bank": 126728.0,
+    "our_bank": 125115.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6230876216968011,
+    "family_size": 1
+  },
+  {
+    "episode": 107773322,
+    "seat": 0,
+    "team": "cracker_1_war",
+    "bank": 126544.0,
+    "our_bank": 130156.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5577190542420027,
+    "family_size": 13
+  },
+  {
+    "episode": 107899392,
+    "seat": 0,
+    "team": "Lonnie",
+    "bank": 126332.0,
+    "our_bank": 130406.0,
+    "submission": "56159091",
+    "vs_shipped": 0.49235048678720444,
+    "family_size": 2
+  },
+  {
+    "episode": 107923196,
+    "seat": 1,
+    "team": "Nealdarkdarkdark",
+    "bank": 126323.0,
+    "our_bank": 138815.0,
+    "submission": "56159091",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 6
+  },
+  {
+    "episode": 110137365,
+    "seat": 1,
+    "team": "Semyon Epanov",
+    "bank": 125430.0,
+    "our_bank": 112561.0,
+    "submission": "56212576",
+    "vs_shipped": 0.5006954102920723,
+    "family_size": 1
+  },
+  {
+    "episode": 104779259,
+    "seat": 1,
+    "team": "nixotrix",
+    "bank": 125376.0,
+    "our_bank": 109577.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107746474,
+    "seat": 1,
+    "team": "Erlik Khan",
+    "bank": 125353.0,
+    "our_bank": 144310.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105585119,
+    "seat": 1,
+    "team": "Lumberjacks",
+    "bank": 125323.0,
+    "our_bank": 80773.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 105217131,
+    "seat": 0,
+    "team": "suminshim",
+    "bank": 125104.0,
+    "our_bank": 125612.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105566484,
+    "seat": 0,
+    "team": "RMS Danaraj",
+    "bank": 124829.0,
+    "our_bank": 93978.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 10
+  },
+  {
+    "episode": 106030535,
+    "seat": 1,
+    "team": "crasal",
+    "bank": 124809.0,
+    "our_bank": 114023.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110115225,
+    "seat": 0,
+    "team": "marching_zzz",
+    "bank": 124516.0,
+    "our_bank": 52319.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6620305980528511,
+    "family_size": 1
+  },
+  {
+    "episode": 106479002,
+    "seat": 1,
+    "team": "Howon Kang",
+    "bank": 124343.0,
+    "our_bank": 118924.0,
+    "submission": "56063196",
+    "vs_shipped": 0.05006954102920723,
+    "family_size": 1
+  },
+  {
+    "episode": 106565301,
+    "seat": 1,
+    "team": "mhiro2",
+    "bank": 124333.0,
+    "our_bank": 128310.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104585962,
+    "seat": 1,
+    "team": "Densike",
+    "bank": 123936.0,
+    "our_bank": 127008.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107723096,
+    "seat": 0,
+    "team": "\u00dcmit An\u0131k",
+    "bank": 123446.0,
+    "our_bank": 135888.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0,
+    "family_size": 6
+  },
+  {
+    "episode": 107856710,
+    "seat": 1,
+    "team": "sue124",
+    "bank": 123318.0,
+    "our_bank": 120056.0,
+    "submission": "56159091",
+    "vs_shipped": 0.25312934631432543,
+    "family_size": 1
+  },
+  {
+    "episode": 104894819,
+    "seat": 0,
+    "team": "Saravanan Jaichandaran",
+    "bank": 123020.0,
+    "our_bank": 89794.0,
+    "submission": "55948314",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 108067550,
+    "seat": 1,
+    "team": "Chris Deotte",
+    "bank": 122217.0,
+    "our_bank": 116640.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6912378303198887,
+    "family_size": 1
+  },
+  {
+    "episode": 110111923,
+    "seat": 1,
+    "team": "XiaoXiaoJ",
+    "bank": 122194.0,
+    "our_bank": 120711.0,
+    "submission": "56212576",
+    "vs_shipped": 0.2906815020862309,
+    "family_size": 1
+  },
+  {
+    "episode": 104822706,
+    "seat": 1,
+    "team": "YASH JAIN",
+    "bank": 122119.0,
+    "our_bank": 109972.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 106871004,
+    "seat": 0,
+    "team": "nickyl",
+    "bank": 121606.0,
+    "our_bank": 124104.0,
+    "submission": "56063196",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 104740087,
+    "seat": 1,
+    "team": "Ryan Triplett",
+    "bank": 121194.0,
+    "our_bank": 134028.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106354336,
+    "seat": 1,
+    "team": "GURU Prasaatha S",
+    "bank": 121118.0,
+    "our_bank": 115796.0,
+    "submission": "56063196",
+    "vs_shipped": 0.016689847009735744,
+    "family_size": 1
+  },
+  {
+    "episode": 106049903,
+    "seat": 1,
+    "team": "Enshi Zhang",
+    "bank": 120396.0,
+    "our_bank": 131518.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 2
+  },
+  {
+    "episode": 110145672,
+    "seat": 1,
+    "team": "kaito ide 31",
+    "bank": 120341.0,
+    "our_bank": 115460.0,
+    "submission": "56212576",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 105361363,
+    "seat": 0,
+    "team": "MOHAMMADJAFAR ZAMANI",
+    "bank": 120308.0,
+    "our_bank": 109019.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 14
+  },
+  {
+    "episode": 104665859,
+    "seat": 1,
+    "team": "Furina",
+    "bank": 120218.0,
+    "our_bank": 111304.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 2
+  },
+  {
+    "episode": 109982922,
+    "seat": 0,
+    "team": "wbcrypto abrams",
+    "bank": 119869.0,
+    "our_bank": 117522.0,
+    "submission": "56212576",
+    "vs_shipped": 0.545201668984701,
+    "family_size": 1
+  },
+  {
+    "episode": 110064089,
+    "seat": 0,
+    "team": "junxing peng",
+    "bank": 118846.0,
+    "our_bank": 103386.0,
+    "submission": "56212576",
+    "vs_shipped": 0.29902642559109877,
+    "family_size": 1
+  },
+  {
+    "episode": 107861685,
+    "seat": 0,
+    "team": "Timothee Henry",
+    "bank": 118433.0,
+    "our_bank": 124011.0,
+    "submission": "56159091",
+    "vs_shipped": 0.12239221140472879,
+    "family_size": 1
+  },
+  {
+    "episode": 106748870,
+    "seat": 0,
+    "team": "SOUTA Sakurai",
+    "bank": 117838.0,
+    "our_bank": 117101.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 14
+  },
+  {
+    "episode": 110018401,
+    "seat": 1,
+    "team": "lime0001",
+    "bank": 117788.0,
+    "our_bank": 94706.0,
+    "submission": "56212576",
+    "vs_shipped": 0.4631432545201669,
+    "family_size": 1
+  },
+  {
+    "episode": 110070490,
+    "seat": 0,
+    "team": "RB25det",
+    "bank": 117701.0,
+    "our_bank": 113115.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6703755215577191,
+    "family_size": 1
+  },
+  {
+    "episode": 105151426,
+    "seat": 0,
+    "team": "Pascal",
+    "bank": 117148.0,
+    "our_bank": 82368.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 2
+  },
+  {
+    "episode": 104528664,
+    "seat": 1,
+    "team": "goh",
+    "bank": 117070.0,
+    "our_bank": 87943.0,
+    "submission": "55935528",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 8
+  },
+  {
+    "episode": 106929781,
+    "seat": 1,
+    "team": "wiffany",
+    "bank": 116891.0,
+    "our_bank": 112249.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 3
+  },
+  {
+    "episode": 107752416,
+    "seat": 0,
+    "team": "ruizhichen",
+    "bank": 116784.0,
+    "our_bank": 126994.0,
+    "submission": "56159091",
+    "vs_shipped": 0.1933240611961057,
+    "family_size": 2
+  },
+  {
+    "episode": 110185773,
+    "seat": 0,
+    "team": "Saber #2",
+    "bank": 116723.0,
+    "our_bank": 87909.0,
+    "submission": "56212576",
+    "vs_shipped": 0.20027816411682892,
+    "family_size": 1
+  },
+  {
+    "episode": 105221193,
+    "seat": 0,
+    "team": "Doug",
+    "bank": 116669.0,
+    "our_bank": 103657.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104993085,
+    "seat": 1,
+    "team": "Raphdraft",
+    "bank": 116163.0,
+    "our_bank": 77428.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106389830,
+    "seat": 1,
+    "team": "lvisdd",
+    "bank": 115433.0,
+    "our_bank": 114922.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 104590633,
+    "seat": 0,
+    "team": "ziheng",
+    "bank": 115043.0,
+    "our_bank": 99724.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 110125482,
+    "seat": 0,
+    "team": "Michael Shihong Zhang",
+    "bank": 114441.0,
+    "our_bank": 79183.0,
+    "submission": "56212576",
+    "vs_shipped": 0.19610570236439498,
+    "family_size": 1
+  },
+  {
+    "episode": 104657574,
+    "seat": 0,
+    "team": "m&m",
+    "bank": 114275.0,
+    "our_bank": 100487.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 104534801,
+    "seat": 0,
+    "team": "Team Rot-Wei\u00df",
+    "bank": 113982.0,
+    "our_bank": 109500.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 104961408,
+    "seat": 1,
+    "team": "Albert Wang",
+    "bank": 113817.0,
+    "our_bank": 115589.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107756551,
+    "seat": 0,
+    "team": "Sathwik Chinthakayala",
+    "bank": 113035.0,
+    "our_bank": 118054.0,
+    "submission": "56159091",
+    "vs_shipped": 0.2211404728789986,
+    "family_size": 1
+  },
+  {
+    "episode": 110028944,
+    "seat": 1,
+    "team": "fuxi",
+    "bank": 112665.0,
+    "our_bank": 92451.0,
+    "submission": "56212576",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107786365,
+    "seat": 0,
+    "team": "Yuyannnn",
+    "bank": 112601.0,
+    "our_bank": 109489.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5521557719054242,
+    "family_size": 1
+  },
+  {
+    "episode": 104529519,
+    "seat": 0,
+    "team": "Vincent Debout",
+    "bank": 111906.0,
+    "our_bank": 102978.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106350415,
+    "seat": 1,
+    "team": "Scott Willis",
+    "bank": 111479.0,
+    "our_bank": 103138.0,
+    "submission": "56063196",
+    "vs_shipped": 0.011126564673157162,
+    "family_size": 1
+  },
+  {
+    "episode": 107996389,
+    "seat": 1,
+    "team": "icelemon2004",
+    "bank": 111339.0,
+    "our_bank": 50263.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6703755215577191,
+    "family_size": 1
+  },
+  {
+    "episode": 105503644,
+    "seat": 0,
+    "team": "MrGS",
+    "bank": 111226.0,
+    "our_bank": 101811.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 105683961,
+    "seat": 1,
+    "team": "Shivam Shrivastava",
+    "bank": 111129.0,
+    "our_bank": 118728.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110070183,
+    "seat": 0,
+    "team": "wanghaozhi",
+    "bank": 111081.0,
+    "our_bank": 76252.0,
+    "submission": "56212576",
+    "vs_shipped": 0.4478442280945758,
+    "family_size": 1
+  },
+  {
+    "episode": 110007162,
+    "seat": 1,
+    "team": "Revanth Tambisetty",
+    "bank": 110964.0,
+    "our_bank": 108044.0,
+    "submission": "56212576",
+    "vs_shipped": 0.5493741307371349,
+    "family_size": 1
+  },
+  {
+    "episode": 106679706,
+    "seat": 0,
+    "team": "Kobe BRYANT",
+    "bank": 110755.0,
+    "our_bank": 81648.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104527765,
+    "seat": 1,
+    "team": "Charles Mills",
+    "bank": 110657.0,
+    "our_bank": 110660.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 4
+  },
+  {
+    "episode": 105754357,
+    "seat": 0,
+    "team": "O\u011fuz Karabulut",
+    "bank": 110653.0,
+    "our_bank": 115221.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 104951209,
+    "seat": 1,
+    "team": "MaxChen303",
+    "bank": 110209.0,
+    "our_bank": 88105.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105256797,
+    "seat": 1,
+    "team": "Akhil Chinta",
+    "bank": 110078.0,
+    "our_bank": 50597.0,
+    "submission": "55948314",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 106338008,
+    "seat": 1,
+    "team": "Matsu",
+    "bank": 110073.0,
+    "our_bank": 102983.0,
+    "submission": "56063196",
+    "vs_shipped": 0.011126564673157162,
+    "family_size": 2
+  },
+  {
+    "episode": 107121199,
+    "seat": 1,
+    "team": "hongzhouzhou",
+    "bank": 109506.0,
+    "our_bank": 109269.0,
+    "submission": "56119603",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 5
+  },
+  {
+    "episode": 105440458,
+    "seat": 0,
+    "team": "haruo_tensai",
+    "bank": 109021.0,
+    "our_bank": 119241.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107813174,
+    "seat": 0,
+    "team": "sime_saba",
+    "bank": 108940.0,
+    "our_bank": 92401.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5438108484005564,
+    "family_size": 1
+  },
+  {
+    "episode": 106475846,
+    "seat": 1,
+    "team": "linyifangzhenshuai",
+    "bank": 108852.0,
+    "our_bank": 141818.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 3
+  },
+  {
+    "episode": 106260877,
+    "seat": 0,
+    "team": "esis_ai",
+    "bank": 108618.0,
+    "our_bank": 113193.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 104729263,
+    "seat": 1,
+    "team": "jannchie",
+    "bank": 108588.0,
+    "our_bank": 112021.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104530850,
+    "seat": 1,
+    "team": "clora",
+    "bank": 108532.0,
+    "our_bank": 75939.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110051707,
+    "seat": 1,
+    "team": "Whyme Labs",
+    "bank": 108403.0,
+    "our_bank": 106613.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6564673157162726,
+    "family_size": 1
+  },
+  {
+    "episode": 110001855,
+    "seat": 0,
+    "team": "ketterking",
+    "bank": 107960.0,
+    "our_bank": 75161.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6662030598052852,
+    "family_size": 1
+  },
+  {
+    "episode": 106659289,
+    "seat": 1,
+    "team": "BayramAnnakov",
+    "bank": 107748.0,
+    "our_bank": 99684.0,
+    "submission": "56063196",
+    "vs_shipped": 0.016689847009735744,
+    "family_size": 1
+  },
+  {
+    "episode": 108017279,
+    "seat": 0,
+    "team": "suk1yak1",
+    "bank": 107353.0,
+    "our_bank": 53893.0,
+    "submission": "56159091",
+    "vs_shipped": 0.43115438108484005,
+    "family_size": 1
+  },
+  {
+    "episode": 108047083,
+    "seat": 0,
+    "team": "Skibidi Six Seven",
+    "bank": 107262.0,
+    "our_bank": 114097.0,
+    "submission": "56159091",
+    "vs_shipped": 0.11265646731571627,
+    "family_size": 1
+  },
+  {
+    "episode": 108071790,
+    "seat": 1,
+    "team": "Piggy Piggy",
+    "bank": 106341.0,
+    "our_bank": 92025.0,
+    "submission": "56159091",
+    "vs_shipped": 0.34214186369958277,
+    "family_size": 1
+  },
+  {
+    "episode": 107118235,
+    "seat": 0,
+    "team": "Dennis HT",
+    "bank": 106306.0,
+    "our_bank": 93591.0,
+    "submission": "56119603",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 107100726,
+    "seat": 0,
+    "team": "Dear Shark",
+    "bank": 106217.0,
+    "our_bank": 91294.0,
+    "submission": "56119603",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 107739482,
+    "seat": 1,
+    "team": "MtN",
+    "bank": 106076.0,
+    "our_bank": 90587.0,
+    "submission": "56159091",
+    "vs_shipped": 0.10570236439499305,
+    "family_size": 1
+  },
+  {
+    "episode": 106532848,
+    "seat": 0,
+    "team": "yukino",
+    "bank": 106069.0,
+    "our_bank": 11123.0,
+    "submission": "56063196",
+    "vs_shipped": 0.06258692628650904,
+    "family_size": 1
+  },
+  {
+    "episode": 106285641,
+    "seat": 0,
+    "team": "Les 2 oies",
+    "bank": 106028.0,
+    "our_bank": 118864.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 106773363,
+    "seat": 1,
+    "team": "Baran Aky\u0131ld\u0131z",
+    "bank": 105885.0,
+    "our_bank": 88475.0,
+    "submission": "56063196",
+    "vs_shipped": 0.40611961057023643,
+    "family_size": 1
+  },
+  {
+    "episode": 105101631,
+    "seat": 1,
+    "team": "Zhong Zinmin",
+    "bank": 105304.0,
+    "our_bank": 113985.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107837749,
+    "seat": 0,
+    "team": "vkhydras",
+    "bank": 105266.0,
+    "our_bank": 103441.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6383866481223922,
+    "family_size": 1
+  },
+  {
+    "episode": 106397155,
+    "seat": 0,
+    "team": "Inzilb\u00eath",
+    "bank": 105238.0,
+    "our_bank": 105853.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 20
+  },
+  {
+    "episode": 105724873,
+    "seat": 1,
+    "team": "boatlee",
+    "bank": 105185.0,
+    "our_bank": 59678.0,
+    "submission": "55948314",
+    "vs_shipped": 0.055632823365785816,
+    "family_size": 2
+  },
+  {
+    "episode": 107831310,
+    "seat": 0,
+    "team": "JeovaAnderson",
+    "bank": 104378.0,
+    "our_bank": 85929.0,
+    "submission": "56159091",
+    "vs_shipped": 0.33240611961057026,
+    "family_size": 1
+  },
+  {
+    "episode": 107774320,
+    "seat": 1,
+    "team": "Matsu",
+    "bank": 104270.0,
+    "our_bank": 107159.0,
+    "submission": "56159091",
+    "vs_shipped": 0.4951321279554937,
+    "family_size": 1
+  },
+  {
+    "episode": 105865381,
+    "seat": 1,
+    "team": "kulukkuluu",
+    "bank": 104237.0,
+    "our_bank": 75340.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 108116334,
+    "seat": 1,
+    "team": "Grim Reaper",
+    "bank": 104138.0,
+    "our_bank": 105132.0,
+    "submission": "56159091",
+    "vs_shipped": 0.1168289290681502,
+    "family_size": 1
+  },
+  {
+    "episode": 107796262,
+    "seat": 1,
+    "team": "Sybery_AI",
+    "bank": 103603.0,
+    "our_bank": 112284.0,
+    "submission": "56159091",
+    "vs_shipped": 0.015299026425591099,
+    "family_size": 2
+  },
+  {
+    "episode": 110132390,
+    "seat": 1,
+    "team": "Cliffton",
+    "bank": 103580.0,
+    "our_bank": 104509.0,
+    "submission": "56212576",
+    "vs_shipped": 0.7190542420027817,
+    "family_size": 1
+  },
+  {
+    "episode": 104670096,
+    "seat": 1,
+    "team": "Bugra0",
+    "bank": 103366.0,
+    "our_bank": 101946.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 4
+  },
+  {
+    "episode": 107014501,
+    "seat": 0,
+    "team": "pensukesan",
+    "bank": 103230.0,
+    "our_bank": 89012.0,
+    "submission": "56063196",
+    "vs_shipped": 0.016689847009735744,
+    "family_size": 1
+  },
+  {
+    "episode": 107779242,
+    "seat": 0,
+    "team": "Slirche",
+    "bank": 102532.0,
+    "our_bank": 105660.0,
+    "submission": "56159091",
+    "vs_shipped": 0.21835883171070933,
+    "family_size": 2
+  },
+  {
+    "episode": 106945554,
+    "seat": 0,
+    "team": "\ub3cc",
+    "bank": 102387.0,
+    "our_bank": 92652.0,
+    "submission": "56063196",
+    "vs_shipped": 0.022253129346314324,
+    "family_size": 1
+  },
+  {
+    "episode": 104690562,
+    "seat": 1,
+    "team": "datnt114",
+    "bank": 102319.0,
+    "our_bank": 60659.0,
+    "submission": "55935528",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 105066090,
+    "seat": 1,
+    "team": "tc-al",
+    "bank": 101848.0,
+    "our_bank": 70602.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 107876971,
+    "seat": 1,
+    "team": "Yi Lu",
+    "bank": 101798.0,
+    "our_bank": 98244.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6954102920723226,
+    "family_size": 1
+  },
+  {
+    "episode": 108096405,
+    "seat": 1,
+    "team": "marching_zzz",
+    "bank": 101749.0,
+    "our_bank": 95335.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6397774687065368,
+    "family_size": 1
+  },
+  {
+    "episode": 107136756,
+    "seat": 0,
+    "team": "pend_ts19",
+    "bank": 101598.0,
+    "our_bank": 91322.0,
+    "submission": "56119603",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 108093143,
+    "seat": 1,
+    "team": "Variiiiiii",
+    "bank": 101573.0,
+    "our_bank": 91636.0,
+    "submission": "56159091",
+    "vs_shipped": 0.33240611961057026,
+    "family_size": 1
+  },
+  {
+    "episode": 107886278,
+    "seat": 1,
+    "team": "woldy",
+    "bank": 101134.0,
+    "our_bank": 99213.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6968011126564673,
+    "family_size": 1
+  },
+  {
+    "episode": 110205307,
+    "seat": 0,
+    "team": "linmumu009",
+    "bank": 100988.0,
+    "our_bank": 82278.0,
+    "submission": "56212576",
+    "vs_shipped": 0.3226703755215577,
+    "family_size": 1
+  },
+  {
+    "episode": 106003725,
+    "seat": 0,
+    "team": "CLJY_2026",
+    "bank": 100967.0,
+    "our_bank": 55008.0,
+    "submission": "55948314",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 105218684,
+    "seat": 0,
+    "team": "ertu",
+    "bank": 100882.0,
+    "our_bank": 73384.0,
+    "submission": "55969317",
+    "vs_shipped": 0.005563282336578581,
+    "family_size": 1
+  },
+  {
+    "episode": 106685128,
+    "seat": 1,
+    "team": "yw8837",
+    "bank": 100869.0,
+    "our_bank": 104450.0,
+    "submission": "56063196",
+    "vs_shipped": 0.06397774687065369,
+    "family_size": 3
+  },
+  {
+    "episode": 104522912,
+    "seat": 1,
+    "team": "kawanot",
+    "bank": 100799.0,
+    "our_bank": 108188.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105485898,
+    "seat": 1,
+    "team": "\u5f8c\u85e4\u5c06\u6597",
+    "bank": 100775.0,
+    "our_bank": 79877.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110168095,
+    "seat": 0,
+    "team": "Ilya Usmanov",
+    "bank": 100753.0,
+    "our_bank": 98268.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6634214186369958,
+    "family_size": 1
+  },
+  {
+    "episode": 105011410,
+    "seat": 0,
+    "team": "SanggeunParrk",
+    "bank": 100744.0,
+    "our_bank": 93723.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 3
+  },
+  {
+    "episode": 105311674,
+    "seat": 1,
+    "team": "Harris Bashir",
+    "bank": 100617.0,
+    "our_bank": 71259.0,
+    "submission": "55969317",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 107107546,
+    "seat": 1,
+    "team": "Max Bloom",
+    "bank": 100354.0,
+    "our_bank": 100894.0,
+    "submission": "56119603",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 105343869,
+    "seat": 1,
+    "team": "Thomas Deng",
+    "bank": 100292.0,
+    "our_bank": 121331.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107725451,
+    "seat": 1,
+    "team": "yiwen hou",
+    "bank": 100185.0,
+    "our_bank": 105085.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110190969,
+    "seat": 1,
+    "team": "Anhad Mahajan",
+    "bank": 99992.0,
+    "our_bank": 96676.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6300417246175244,
+    "family_size": 1
+  },
+  {
+    "episode": 107766202,
+    "seat": 1,
+    "team": "Charles Backman on LinkedIn",
+    "bank": 99978.0,
+    "our_bank": 95412.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6133518776077886,
+    "family_size": 1
+  },
+  {
+    "episode": 104806035,
+    "seat": 0,
+    "team": "keith70",
+    "bank": 99960.0,
+    "our_bank": 112074.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104839642,
+    "seat": 0,
+    "team": "bf01",
+    "bank": 99924.0,
+    "our_bank": 116613.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104965692,
+    "seat": 1,
+    "team": "Aman Bihari",
+    "bank": 99684.0,
+    "our_bank": 109673.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 107870736,
+    "seat": 0,
+    "team": "SCNU",
+    "bank": 99681.0,
+    "our_bank": 76516.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5479833101529903,
+    "family_size": 1
+  },
+  {
+    "episode": 105806682,
+    "seat": 0,
+    "team": "SireeshLimbu",
+    "bank": 99437.0,
+    "our_bank": 78980.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110123161,
+    "seat": 1,
+    "team": "Rahul vats",
+    "bank": 99424.0,
+    "our_bank": 102348.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6731571627260083,
+    "family_size": 1
+  },
+  {
+    "episode": 107120212,
+    "seat": 1,
+    "team": "AggriTrader",
+    "bank": 99326.0,
+    "our_bank": 99118.0,
+    "submission": "56119603",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 2
+  },
+  {
+    "episode": 110155682,
+    "seat": 1,
+    "team": "shane18",
+    "bank": 99323.0,
+    "our_bank": 106870.0,
+    "submission": "56212576",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106708264,
+    "seat": 0,
+    "team": "Fih",
+    "bank": 99276.0,
+    "our_bank": 61675.0,
+    "submission": "56063196",
+    "vs_shipped": 0.16133518776077885,
+    "family_size": 1
+  },
+  {
+    "episode": 108027412,
+    "seat": 1,
+    "team": "Benjamin H Pepper",
+    "bank": 99184.0,
+    "our_bank": 99183.0,
+    "submission": "56159091",
+    "vs_shipped": 0.4951321279554937,
+    "family_size": 1
+  },
+  {
+    "episode": 105127966,
+    "seat": 1,
+    "team": "O\u011fuz Karabulut",
+    "bank": 99075.0,
+    "our_bank": 99733.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106249981,
+    "seat": 1,
+    "team": "Arya Mazloomi",
+    "bank": 99039.0,
+    "our_bank": 141929.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 2
+  },
+  {
+    "episode": 105657286,
+    "seat": 1,
+    "team": "Ahmet Abdullah G\u00fcltekin",
+    "bank": 98822.0,
+    "our_bank": 110906.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104744941,
+    "seat": 0,
+    "team": "Esperanza",
+    "bank": 98565.0,
+    "our_bank": 117514.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107777277,
+    "seat": 1,
+    "team": "dasfds",
+    "bank": 97557.0,
+    "our_bank": 79453.0,
+    "submission": "56159091",
+    "vs_shipped": 0.3337969401947149,
+    "family_size": 1
+  },
+  {
+    "episode": 107111453,
+    "seat": 0,
+    "team": "Sripad Modali",
+    "bank": 97500.0,
+    "our_bank": 93769.0,
+    "submission": "56119603",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 106793912,
+    "seat": 0,
+    "team": "mhiro2",
+    "bank": 97475.0,
+    "our_bank": 91375.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107104648,
+    "seat": 1,
+    "team": "htnhtn",
+    "bank": 97153.0,
+    "our_bank": 87663.0,
+    "submission": "56119603",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 106419776,
+    "seat": 1,
+    "team": "LH-and-FPGA",
+    "bank": 96638.0,
+    "our_bank": 98763.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 106976039,
+    "seat": 1,
+    "team": "ikevayansky",
+    "bank": 96557.0,
+    "our_bank": 99420.0,
+    "submission": "56063196",
+    "vs_shipped": 0.011126564673157162,
+    "family_size": 1
+  },
+  {
+    "episode": 107742492,
+    "seat": 0,
+    "team": "Claude Fable 5.1",
+    "bank": 96457.0,
+    "our_bank": 102690.0,
+    "submission": "56159091",
+    "vs_shipped": 0.14186369958275383,
+    "family_size": 1
+  },
+  {
+    "episode": 110173410,
+    "seat": 1,
+    "team": "HAL",
+    "bank": 96015.0,
+    "our_bank": 95111.0,
+    "submission": "56212576",
+    "vs_shipped": 0.5493741307371349,
+    "family_size": 1
+  },
+  {
+    "episode": 110076844,
+    "seat": 0,
+    "team": "Chahat Mehra",
+    "bank": 95800.0,
+    "our_bank": 93979.0,
+    "submission": "56212576",
+    "vs_shipped": 0.5938803894297635,
+    "family_size": 1
+  },
+  {
+    "episode": 106253592,
+    "seat": 1,
+    "team": "Tom3",
+    "bank": 95613.0,
+    "our_bank": 122808.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 107726440,
+    "seat": 0,
+    "team": "Aura Farming",
+    "bank": 95434.0,
+    "our_bank": 76054.0,
+    "submission": "56159091",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 106307973,
+    "seat": 0,
+    "team": "Komi ShouKo",
+    "bank": 95393.0,
+    "our_bank": 109908.0,
+    "submission": "56063196",
+    "vs_shipped": 0.005563282336578581,
+    "family_size": 1
+  },
+  {
+    "episode": 105843284,
+    "seat": 1,
+    "team": "Umkaaa",
+    "bank": 95210.0,
+    "our_bank": 101414.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107770836,
+    "seat": 1,
+    "team": "pupen_o",
+    "bank": 95195.0,
+    "our_bank": 90231.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6286509040333796,
+    "family_size": 1
+  },
+  {
+    "episode": 104523338,
+    "seat": 0,
+    "team": "neurlog",
+    "bank": 95042.0,
+    "our_bank": 55356.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106540404,
+    "seat": 0,
+    "team": "\u30a2\u30eb\u30e2\u30f3\u30c9",
+    "bank": 94500.0,
+    "our_bank": 87477.0,
+    "submission": "56063196",
+    "vs_shipped": 0.005563282336578581,
+    "family_size": 1
+  },
+  {
+    "episode": 104962269,
+    "seat": 1,
+    "team": "Qimra1729",
+    "bank": 94043.0,
+    "our_bank": 88478.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 108069408,
+    "seat": 0,
+    "team": "atl132",
+    "bank": 94030.0,
+    "our_bank": 98057.0,
+    "submission": "56159091",
+    "vs_shipped": 0.47983310152990266,
+    "family_size": 1
+  },
+  {
+    "episode": 106276369,
+    "seat": 0,
+    "team": "Yunioshi",
+    "bank": 93688.0,
+    "our_bank": 102650.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 106254496,
+    "seat": 0,
+    "team": "tanzaku",
+    "bank": 93415.0,
+    "our_bank": 105074.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 105256789,
+    "seat": 1,
+    "team": "l'rug",
+    "bank": 92974.0,
+    "our_bank": 51814.0,
+    "submission": "55969317",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 106282863,
+    "seat": 1,
+    "team": "sword3522",
+    "bank": 92804.0,
+    "our_bank": 90708.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 4
+  },
+  {
+    "episode": 105591195,
+    "seat": 1,
+    "team": "Nevska",
+    "bank": 92721.0,
+    "our_bank": 75098.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 104898650,
+    "seat": 1,
+    "team": "Thu Nguyen",
+    "bank": 92619.0,
+    "our_bank": 114637.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 104977898,
+    "seat": 0,
+    "team": "smlcr",
+    "bank": 92467.0,
+    "our_bank": 75737.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 7
+  },
+  {
+    "episode": 107776579,
+    "seat": 1,
+    "team": "Yichi",
+    "bank": 92336.0,
+    "our_bank": 71721.0,
+    "submission": "56159091",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 104584774,
+    "seat": 0,
+    "team": "\u6728\u4e0b\u967d\u5e73",
+    "bank": 92301.0,
+    "our_bank": 85875.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 7
+  },
+  {
+    "episode": 107740493,
+    "seat": 1,
+    "team": "pan6628",
+    "bank": 92193.0,
+    "our_bank": 93072.0,
+    "submission": "56159091",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 106316126,
+    "seat": 1,
+    "team": "xfhdh1",
+    "bank": 91921.0,
+    "our_bank": 89873.0,
+    "submission": "56063196",
+    "vs_shipped": 0.054242002781641166,
+    "family_size": 5
+  },
+  {
+    "episode": 107129971,
+    "seat": 1,
+    "team": "-Beterraba",
+    "bank": 91774.0,
+    "our_bank": 89658.0,
+    "submission": "56119603",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 106375863,
+    "seat": 1,
+    "team": "Erfan Eshratifar",
+    "bank": 91614.0,
+    "our_bank": 80118.0,
+    "submission": "56063196",
+    "vs_shipped": 0.01808066759388039,
+    "family_size": 1
+  },
+  {
+    "episode": 104533926,
+    "seat": 1,
+    "team": "Schwifty",
+    "bank": 91560.0,
+    "our_bank": 157202.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107755372,
+    "seat": 1,
+    "team": "quantara.cv",
+    "bank": 91315.0,
+    "our_bank": 90010.0,
+    "submission": "56159091",
+    "vs_shipped": 0.7065368567454798,
+    "family_size": 1
+  },
+  {
+    "episode": 106246402,
+    "seat": 1,
+    "team": "Naveen Venu Bagadi",
+    "bank": 91314.0,
+    "our_bank": 133985.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104527899,
+    "seat": 0,
+    "team": "edwinis",
+    "bank": 91171.0,
+    "our_bank": 53433.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110115917,
+    "seat": 1,
+    "team": "Kosuke.T",
+    "bank": 90519.0,
+    "our_bank": 86483.0,
+    "submission": "56212576",
+    "vs_shipped": 0.5132127955493742,
+    "family_size": 1
+  },
+  {
+    "episode": 106259954,
+    "seat": 0,
+    "team": "YUK",
+    "bank": 90496.0,
+    "our_bank": 85270.0,
+    "submission": "56063196",
+    "vs_shipped": 0.15577190542420027,
+    "family_size": 1
+  },
+  {
+    "episode": 107749454,
+    "seat": 1,
+    "team": "Takahiro Katsumata (tkatsuma)",
+    "bank": 90442.0,
+    "our_bank": 100257.0,
+    "submission": "56159091",
+    "vs_shipped": 0.015299026425591099,
+    "family_size": 1
+  },
+  {
+    "episode": 104959722,
+    "seat": 1,
+    "team": "Robot Farm",
+    "bank": 90286.0,
+    "our_bank": 91591.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105733128,
+    "seat": 1,
+    "team": "SHOUHEI IKEDA",
+    "bank": 90271.0,
+    "our_bank": 65281.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105639837,
+    "seat": 0,
+    "team": "O\u011fuz Karabulut",
+    "bank": 90235.0,
+    "our_bank": 93950.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107115311,
+    "seat": 1,
+    "team": "Gleb",
+    "bank": 90078.0,
+    "our_bank": 99319.0,
+    "submission": "56119603",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 2
+  },
+  {
+    "episode": 105088316,
+    "seat": 0,
+    "team": "Durian",
+    "bank": 90040.0,
+    "our_bank": 48542.0,
+    "submission": "55969317",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 2
+  },
+  {
+    "episode": 110096200,
+    "seat": 0,
+    "team": "elren",
+    "bank": 89979.0,
+    "our_bank": 93865.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6995827538247567,
+    "family_size": 1
+  },
+  {
+    "episode": 107738496,
+    "seat": 0,
+    "team": "MtN",
+    "bank": 89953.0,
+    "our_bank": 87169.0,
+    "submission": "56159091",
+    "vs_shipped": 0.19471488178025034,
+    "family_size": 1
+  },
+  {
+    "episode": 107803418,
+    "seat": 0,
+    "team": "yukiZ",
+    "bank": 89931.0,
+    "our_bank": 81524.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5521557719054242,
+    "family_size": 1
+  },
+  {
+    "episode": 104648439,
+    "seat": 0,
+    "team": "black hole sun",
+    "bank": 89749.0,
+    "our_bank": 99570.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 105900243,
+    "seat": 1,
+    "team": "Artem Garbart",
+    "bank": 89590.0,
+    "our_bank": 90860.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106281944,
+    "seat": 1,
+    "team": "Theo Venturian",
+    "bank": 89586.0,
+    "our_bank": 91246.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 110001008,
+    "seat": 1,
+    "team": "Marko Rupnik",
+    "bank": 89327.0,
+    "our_bank": 86326.0,
+    "submission": "56212576",
+    "vs_shipped": 0.4172461752433936,
+    "family_size": 1
+  },
+  {
+    "episode": 106906723,
+    "seat": 0,
+    "team": "qihuaz",
+    "bank": 89312.0,
+    "our_bank": 76109.0,
+    "submission": "56063196",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 105074617,
+    "seat": 0,
+    "team": "graceyunliu",
+    "bank": 89231.0,
+    "our_bank": 59281.0,
+    "submission": "55948314",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 107099340,
+    "seat": 1,
+    "team": "Akash Chanran",
+    "bank": 89224.0,
+    "our_bank": 91801.0,
+    "submission": "56119603",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 106301009,
+    "seat": 1,
+    "team": "kwa",
+    "bank": 89107.0,
+    "our_bank": 79043.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105565369,
+    "seat": 0,
+    "team": "Eesh saxena",
+    "bank": 89013.0,
+    "our_bank": 43187.0,
+    "submission": "55948314",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 106953304,
+    "seat": 1,
+    "team": "Rohan Kishibe",
+    "bank": 88868.0,
+    "our_bank": 85608.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 108057762,
+    "seat": 0,
+    "team": "Arthurs Torres24",
+    "bank": 88765.0,
+    "our_bank": 90294.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6912378303198887,
+    "family_size": 1
+  },
+  {
+    "episode": 104183266,
+    "seat": 0,
+    "team": "Viraj Bakshi",
+    "bank": 88708.0,
+    "our_bank": 12746.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104937357,
+    "seat": 1,
+    "team": "SeshuRaju \ud83e\uddd8\u200d\u2642\ufe0f",
+    "bank": 88256.0,
+    "our_bank": 90156.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 3
+  },
+  {
+    "episode": 106270931,
+    "seat": 0,
+    "team": "Ray Roberts",
+    "bank": 88086.0,
+    "our_bank": 90492.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 107743480,
+    "seat": 0,
+    "team": "Harshit Raj #2",
+    "bank": 88065.0,
+    "our_bank": 88083.0,
+    "submission": "56159091",
+    "vs_shipped": 0.016689847009735744,
+    "family_size": 3
+  },
+  {
+    "episode": 106010123,
+    "seat": 1,
+    "team": "tellurium_rrr",
+    "bank": 88039.0,
+    "our_bank": 39609.0,
+    "submission": "55948314",
+    "vs_shipped": 0.17385257301808066,
+    "family_size": 1
+  },
+  {
+    "episode": 106251790,
+    "seat": 1,
+    "team": "Grigorii IU",
+    "bank": 88015.0,
+    "our_bank": 108422.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110197777,
+    "seat": 0,
+    "team": "\u6817\u3054\u98ef",
+    "bank": 87812.0,
+    "our_bank": 88613.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6842837273991655,
+    "family_size": 1
+  },
+  {
+    "episode": 107962914,
+    "seat": 1,
+    "team": "Devansh3007",
+    "bank": 87794.0,
+    "our_bank": 91021.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5521557719054242,
+    "family_size": 1
+  },
+  {
+    "episode": 107826555,
+    "seat": 1,
+    "team": "BlueSky_sora",
+    "bank": 87670.0,
+    "our_bank": 89210.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6801112656467315,
+    "family_size": 1
+  },
+  {
+    "episode": 108005471,
+    "seat": 0,
+    "team": "heinado",
+    "bank": 87616.0,
+    "our_bank": 76964.0,
+    "submission": "56159091",
+    "vs_shipped": 0.282336578581363,
+    "family_size": 1
+  },
+  {
+    "episode": 104574301,
+    "seat": 1,
+    "team": "datatuu",
+    "bank": 87466.0,
+    "our_bank": 51378.0,
+    "submission": "55935528",
+    "vs_shipped": 0.01808066759388039,
+    "family_size": 1
+  },
+  {
+    "episode": 106302126,
+    "seat": 1,
+    "team": "Shoko",
+    "bank": 87448.0,
+    "our_bank": 102884.0,
+    "submission": "56063196",
+    "vs_shipped": 0.15855354659248957,
+    "family_size": 1
+  },
+  {
+    "episode": 106248184,
+    "seat": 1,
+    "team": "Pelamovic ",
+    "bank": 87154.0,
+    "our_bank": 119416.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 104185514,
+    "seat": 1,
+    "team": "itsraininnnn",
+    "bank": 86557.0,
+    "our_bank": 14002.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106690815,
+    "seat": 1,
+    "team": "Paarthpowa",
+    "bank": 86409.0,
+    "our_bank": 86053.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 104532172,
+    "seat": 1,
+    "team": "assssstnuar",
+    "bank": 86065.0,
+    "our_bank": 81291.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 4
+  },
+  {
+    "episode": 105818530,
+    "seat": 1,
+    "team": "Tatsuhito Yoshikawa",
+    "bank": 86052.0,
+    "our_bank": 83145.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106435797,
+    "seat": 1,
+    "team": "ibr mo sal",
+    "bank": 85777.0,
+    "our_bank": 87358.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 107737498,
+    "seat": 0,
+    "team": "Ignat",
+    "bank": 85678.0,
+    "our_bank": 81949.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6773296244784422,
+    "family_size": 1
+  },
+  {
+    "episode": 104625983,
+    "seat": 1,
+    "team": "ZZfancy",
+    "bank": 85620.0,
+    "our_bank": 87650.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 2
+  },
+  {
+    "episode": 106722510,
+    "seat": 1,
+    "team": "\ub3cc",
+    "bank": 85594.0,
+    "our_bank": 82696.0,
+    "submission": "56063196",
+    "vs_shipped": 0.022253129346314324,
+    "family_size": 1
+  },
+  {
+    "episode": 106754357,
+    "seat": 0,
+    "team": "\u30a2\u30eb\u30e2\u30f3\u30c9",
+    "bank": 85556.0,
+    "our_bank": 81311.0,
+    "submission": "56063196",
+    "vs_shipped": 0.005563282336578581,
+    "family_size": 1
+  },
+  {
+    "episode": 106304868,
+    "seat": 1,
+    "team": "UjjwalPardeshi",
+    "bank": 85551.0,
+    "our_bank": 95144.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 106762862,
+    "seat": 1,
+    "team": "vkhydras",
+    "bank": 85488.0,
+    "our_bank": 90788.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 2
+  },
+  {
+    "episode": 106664482,
+    "seat": 0,
+    "team": "i3",
+    "bank": 84945.0,
+    "our_bank": 77600.0,
+    "submission": "56063196",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 104964833,
+    "seat": 1,
+    "team": "TheDigitalCK",
+    "bank": 84933.0,
+    "our_bank": 70294.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104956362,
+    "seat": 1,
+    "team": "lin qiy",
+    "bank": 84869.0,
+    "our_bank": 87065.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110019303,
+    "seat": 0,
+    "team": "arminhej96",
+    "bank": 84717.0,
+    "our_bank": 85476.0,
+    "submission": "56212576",
+    "vs_shipped": 0.650904033379694,
+    "family_size": 2
+  },
+  {
+    "episode": 110057791,
+    "seat": 0,
+    "team": "Deepseek\u7684\u6069\u60c5\u8fd8\u4e0d\u5b8c",
+    "bank": 84717.0,
+    "our_bank": 86986.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6133518776077886,
+    "family_size": 1
+  },
+  {
+    "episode": 107720573,
+    "seat": 0,
+    "team": "draven",
+    "bank": 84675.0,
+    "our_bank": 129010.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107849693,
+    "seat": 0,
+    "team": "Ignat",
+    "bank": 84629.0,
+    "our_bank": 72674.0,
+    "submission": "56159091",
+    "vs_shipped": 0.19193324061196107,
+    "family_size": 1
+  },
+  {
+    "episode": 110180866,
+    "seat": 0,
+    "team": "Mr.NoT_GaMeR",
+    "bank": 84614.0,
+    "our_bank": 84721.0,
+    "submission": "56212576",
+    "vs_shipped": 0.5938803894297635,
+    "family_size": 1
+  },
+  {
+    "episode": 104644297,
+    "seat": 0,
+    "team": "EveryJust",
+    "bank": 84560.0,
+    "our_bank": 99409.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 2
+  },
+  {
+    "episode": 107717689,
+    "seat": 0,
+    "team": "Aquaflame",
+    "bank": 84481.0,
+    "our_bank": 164280.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107763914,
+    "seat": 0,
+    "team": "ansheng jhang",
+    "bank": 84478.0,
+    "our_bank": 78646.0,
+    "submission": "56159091",
+    "vs_shipped": 0.3226703755215577,
+    "family_size": 2
+  },
+  {
+    "episode": 107751438,
+    "seat": 0,
+    "team": "borealisalastor",
+    "bank": 84330.0,
+    "our_bank": 99341.0,
+    "submission": "56159091",
+    "vs_shipped": 0.015299026425591099,
+    "family_size": 2
+  },
+  {
+    "episode": 107775316,
+    "seat": 0,
+    "team": "Nikita Biryukov",
+    "bank": 83899.0,
+    "our_bank": 80718.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6286509040333796,
+    "family_size": 1
+  },
+  {
+    "episode": 106438700,
+    "seat": 1,
+    "team": "katya barzova",
+    "bank": 83700.0,
+    "our_bank": 84872.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 2
+  },
+  {
+    "episode": 106499182,
+    "seat": 1,
+    "team": "Gordeev Max",
+    "bank": 83674.0,
+    "our_bank": 88499.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 107872177,
+    "seat": 1,
+    "team": "xder",
+    "bank": 83489.0,
+    "our_bank": 81545.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6356050069541029,
+    "family_size": 1
+  },
+  {
+    "episode": 107097722,
+    "seat": 1,
+    "team": "wzyxp_123",
+    "bank": 83313.0,
+    "our_bank": 80528.0,
+    "submission": "56119603",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 2
+  },
+  {
+    "episode": 107094858,
+    "seat": 0,
+    "team": "JSON_Voorhees",
+    "bank": 83145.0,
+    "our_bank": 88960.0,
+    "submission": "56119603",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106303049,
+    "seat": 0,
+    "team": "simmons1025",
+    "bank": 83107.0,
+    "our_bank": 76932.0,
+    "submission": "56063196",
+    "vs_shipped": 0.015299026425591099,
+    "family_size": 1
+  },
+  {
+    "episode": 106448212,
+    "seat": 1,
+    "team": "east",
+    "bank": 83089.0,
+    "our_bank": 72499.0,
+    "submission": "56063196",
+    "vs_shipped": 0.005563282336578581,
+    "family_size": 1
+  },
+  {
+    "episode": 104979622,
+    "seat": 0,
+    "team": "phibkro",
+    "bank": 83005.0,
+    "our_bank": 66490.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 105089164,
+    "seat": 0,
+    "team": "mandgeee",
+    "bank": 82824.0,
+    "our_bank": 42279.0,
+    "submission": "55948314",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 104525117,
+    "seat": 1,
+    "team": "Moroz Roman",
+    "bank": 82544.0,
+    "our_bank": 75437.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 2
+  },
+  {
+    "episode": 104829983,
+    "seat": 1,
+    "team": "Prema Ananda",
+    "bank": 82209.0,
+    "our_bank": 89241.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104645135,
+    "seat": 1,
+    "team": "Nagahama",
+    "bank": 81905.0,
+    "our_bank": 89962.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105961224,
+    "seat": 1,
+    "team": "VictorAndrew",
+    "bank": 81902.0,
+    "our_bank": 75523.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106396928,
+    "seat": 1,
+    "team": "Densike",
+    "bank": 81546.0,
+    "our_bank": 84460.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 104681217,
+    "seat": 1,
+    "team": "Johan BONILLA MENDIETA",
+    "bank": 81495.0,
+    "our_bank": 83500.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105547901,
+    "seat": 0,
+    "team": "agniii",
+    "bank": 81452.0,
+    "our_bank": 74988.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 2
+  },
+  {
+    "episode": 105216134,
+    "seat": 1,
+    "team": "EiMengLove",
+    "bank": 81283.0,
+    "our_bank": 88270.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107719624,
+    "seat": 1,
+    "team": "Pradeep Kumar Mahato",
+    "bank": 81257.0,
+    "our_bank": 127802.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104646783,
+    "seat": 1,
+    "team": "Rohit Kumar Sahoo",
+    "bank": 81114.0,
+    "our_bank": 76836.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106252689,
+    "seat": 1,
+    "team": "pend_ts19",
+    "bank": 81034.0,
+    "our_bank": 119191.0,
+    "submission": "56063196",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 3
+  },
+  {
+    "episode": 106823436,
+    "seat": 0,
+    "team": "Kucing Garong",
+    "bank": 81023.0,
+    "our_bank": 94591.0,
+    "submission": "56063196",
+    "vs_shipped": 0.13212795549374132,
+    "family_size": 1
+  },
+  {
+    "episode": 106935964,
+    "seat": 1,
+    "team": "DOM-VASCONCELOS",
+    "bank": 80951.0,
+    "our_bank": 86921.0,
+    "submission": "56063196",
+    "vs_shipped": 0.055632823365785816,
+    "family_size": 1
+  },
+  {
+    "episode": 105220013,
+    "seat": 0,
+    "team": "O\u011fuz Karabulut",
+    "bank": 80762.0,
+    "our_bank": 83619.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107144545,
+    "seat": 0,
+    "team": "kazusw",
+    "bank": 80733.0,
+    "our_bank": 78757.0,
+    "submission": "56119603",
+    "vs_shipped": 0.005563282336578581,
+    "family_size": 1
+  },
+  {
+    "episode": 107111604,
+    "seat": 1,
+    "team": "mou mou",
+    "bank": 80681.0,
+    "our_bank": 47358.0,
+    "submission": "56063196",
+    "vs_shipped": 0.10987482614742698,
+    "family_size": 1
+  },
+  {
+    "episode": 106647915,
+    "seat": 1,
+    "team": "htnhtn",
+    "bank": 80583.0,
+    "our_bank": 92581.0,
+    "submission": "56063196",
+    "vs_shipped": 0.011126564673157162,
+    "family_size": 1
+  },
+  {
+    "episode": 106608859,
+    "seat": 0,
+    "team": "Gordeev Max",
+    "bank": 80524.0,
+    "our_bank": 92133.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 107047057,
+    "seat": 0,
+    "team": "shawloong",
+    "bank": 80333.0,
+    "our_bank": 51129.0,
+    "submission": "56063196",
+    "vs_shipped": 0.5744089012517385,
+    "family_size": 1
+  },
+  {
+    "episode": 104950376,
+    "seat": 1,
+    "team": "lxh unbound",
+    "bank": 80252.0,
+    "our_bank": 80476.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104534350,
+    "seat": 1,
+    "team": "kanzaler ensemble",
+    "bank": 80224.0,
+    "our_bank": 81896.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106713756,
+    "seat": 0,
+    "team": "Takamichi Toda",
+    "bank": 80139.0,
+    "our_bank": 89155.0,
+    "submission": "56063196",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 107124129,
+    "seat": 1,
+    "team": "Luvsh81",
+    "bank": 79983.0,
+    "our_bank": 86837.0,
+    "submission": "56119603",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 107824668,
+    "seat": 0,
+    "team": "DI27 RF",
+    "bank": 79789.0,
+    "our_bank": 75391.0,
+    "submission": "56159091",
+    "vs_shipped": 0.27816411682892905,
+    "family_size": 1
+  },
+  {
+    "episode": 105383549,
+    "seat": 0,
+    "team": "Adilson Eduardo Tostes Carmo",
+    "bank": 79751.0,
+    "our_bank": 117411.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110103670,
+    "seat": 1,
+    "team": "m&m",
+    "bank": 79616.0,
+    "our_bank": 79923.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6453407510431154,
+    "family_size": 1
+  },
+  {
+    "episode": 108000586,
+    "seat": 0,
+    "team": "rz cao",
+    "bank": 79321.0,
+    "our_bank": 85227.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5563282336578581,
+    "family_size": 1
+  },
+  {
+    "episode": 106540737,
+    "seat": 0,
+    "team": "t3l3k3n3sis",
+    "bank": 79307.0,
+    "our_bank": 79676.0,
+    "submission": "56063196",
+    "vs_shipped": 0.16133518776077885,
+    "family_size": 2
+  },
+  {
+    "episode": 106536512,
+    "seat": 1,
+    "team": "Gaston Zarate",
+    "bank": 79301.0,
+    "our_bank": 79963.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105056528,
+    "seat": 1,
+    "team": "Demir Durbakay\u0131m",
+    "bank": 79208.0,
+    "our_bank": 100322.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110162653,
+    "seat": 1,
+    "team": "stargazer7c",
+    "bank": 79165.0,
+    "our_bank": 80329.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6662030598052852,
+    "family_size": 1
+  },
+  {
+    "episode": 106291117,
+    "seat": 0,
+    "team": "Koba",
+    "bank": 78991.0,
+    "our_bank": 85398.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 106325361,
+    "seat": 0,
+    "team": "Gleb Tumanov",
+    "bank": 78632.0,
+    "our_bank": 79154.0,
+    "submission": "56063196",
+    "vs_shipped": 0.10570236439499305,
+    "family_size": 1
+  },
+  {
+    "episode": 104524233,
+    "seat": 1,
+    "team": "ideal_m99",
+    "bank": 78522.0,
+    "our_bank": 79522.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 3
+  },
+  {
+    "episode": 107135072,
+    "seat": 1,
+    "team": "Georgy Mamarin",
+    "bank": 78133.0,
+    "our_bank": 79380.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 2
+  },
+  {
+    "episode": 105341299,
+    "seat": 0,
+    "team": "Lobato MBA IA Big Data",
+    "bank": 77799.0,
+    "our_bank": 129410.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105562220,
+    "seat": 0,
+    "team": "Prajwal Dongre",
+    "bank": 77501.0,
+    "our_bank": 81098.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105849375,
+    "seat": 1,
+    "team": "THUNDER THUNDER",
+    "bank": 77444.0,
+    "our_bank": 78470.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 104641816,
+    "seat": 1,
+    "team": "ayman elamin",
+    "bank": 77156.0,
+    "our_bank": 84370.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105910195,
+    "seat": 0,
+    "team": "Oriol Pi Morell",
+    "bank": 77114.0,
+    "our_bank": 94182.0,
+    "submission": "55969317",
+    "vs_shipped": 0.011126564673157162,
+    "family_size": 1
+  },
+  {
+    "episode": 105060606,
+    "seat": 1,
+    "team": "yuto083",
+    "bank": 77057.0,
+    "our_bank": 80723.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104977033,
+    "seat": 0,
+    "team": "Sakthei",
+    "bank": 76945.0,
+    "our_bank": 60086.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 104772650,
+    "seat": 0,
+    "team": "Nerijus Areska",
+    "bank": 76943.0,
+    "our_bank": 79494.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104904199,
+    "seat": 0,
+    "team": "bpbpbpbpb",
+    "bank": 76878.0,
+    "our_bank": 115199.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107769358,
+    "seat": 1,
+    "team": "Aleksey SCHUKIN",
+    "bank": 76771.0,
+    "our_bank": 83099.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5605006954102921,
+    "family_size": 2
+  },
+  {
+    "episode": 104955465,
+    "seat": 1,
+    "team": "PersistentLife",
+    "bank": 76519.0,
+    "our_bank": 80990.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104978761,
+    "seat": 1,
+    "team": "keith70",
+    "bank": 75998.0,
+    "our_bank": 88016.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104642631,
+    "seat": 0,
+    "team": "jrcjrcjrc",
+    "bank": 75916.0,
+    "our_bank": 63927.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104669247,
+    "seat": 0,
+    "team": "htnhtn",
+    "bank": 75881.0,
+    "our_bank": 71155.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106406993,
+    "seat": 1,
+    "team": "mountainbob",
+    "bank": 75303.0,
+    "our_bank": 77387.0,
+    "submission": "56063196",
+    "vs_shipped": 0.17385257301808066,
+    "family_size": 1
+  },
+  {
+    "episode": 105989045,
+    "seat": 1,
+    "team": "Jun_value",
+    "bank": 75153.0,
+    "our_bank": 16464.0,
+    "submission": "55948314",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 107724471,
+    "seat": 0,
+    "team": "XU XUXIANG",
+    "bank": 74745.0,
+    "our_bank": 104257.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 106290205,
+    "seat": 1,
+    "team": "LuanHengYu",
+    "bank": 74709.0,
+    "our_bank": 66903.0,
+    "submission": "56063196",
+    "vs_shipped": 0.01808066759388039,
+    "family_size": 1
+  },
+  {
+    "episode": 110083460,
+    "seat": 1,
+    "team": "Slirche",
+    "bank": 74383.0,
+    "our_bank": 71079.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6383866481223922,
+    "family_size": 1
+  },
+  {
+    "episode": 104651769,
+    "seat": 0,
+    "team": "Malte Bories",
+    "bank": 74345.0,
+    "our_bank": 74563.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107076055,
+    "seat": 1,
+    "team": "Ahmed Alhassan",
+    "bank": 74331.0,
+    "our_bank": 73568.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107139683,
+    "seat": 0,
+    "team": "Dmitriy Ulybin",
+    "bank": 74118.0,
+    "our_bank": 72371.0,
+    "submission": "56119603",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 107102690,
+    "seat": 1,
+    "team": "Refrain 1",
+    "bank": 73980.0,
+    "our_bank": 79127.0,
+    "submission": "56119603",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 104947879,
+    "seat": 1,
+    "team": "MackTen",
+    "bank": 73502.0,
+    "our_bank": 113697.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104643476,
+    "seat": 0,
+    "team": "Milkomeda",
+    "bank": 73487.0,
+    "our_bank": 79390.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104880109,
+    "seat": 1,
+    "team": "Tianrun Liao",
+    "bank": 73039.0,
+    "our_bank": 64754.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 2
+  },
+  {
+    "episode": 106013908,
+    "seat": 1,
+    "team": "Eduardo Molina",
+    "bank": 73002.0,
+    "our_bank": 83586.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104977274,
+    "seat": 0,
+    "team": "marinxbt",
+    "bank": 72937.0,
+    "our_bank": 66709.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 105256255,
+    "seat": 1,
+    "team": "Artem Garbart",
+    "bank": 72539.0,
+    "our_bank": 78164.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104523895,
+    "seat": 0,
+    "team": "ghostiee11",
+    "bank": 72438.0,
+    "our_bank": 100994.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 110002149,
+    "seat": 1,
+    "team": "Chahat Mehra",
+    "bank": 72401.0,
+    "our_bank": 74513.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6383866481223922,
+    "family_size": 1
+  },
+  {
+    "episode": 107091082,
+    "seat": 1,
+    "team": "Aditya109",
+    "bank": 72366.0,
+    "our_bank": 102647.0,
+    "submission": "56119603",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104953751,
+    "seat": 0,
+    "team": "tongmian1314",
+    "bank": 72002.0,
+    "our_bank": 64331.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 104663356,
+    "seat": 1,
+    "team": "Speedrun retirement",
+    "bank": 71966.0,
+    "our_bank": 56893.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106250887,
+    "seat": 0,
+    "team": "Paul Pawletta",
+    "bank": 71966.0,
+    "our_bank": 84284.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 106732138,
+    "seat": 1,
+    "team": "peikopon",
+    "bank": 71705.0,
+    "our_bank": 53074.0,
+    "submission": "56063196",
+    "vs_shipped": 0.048678720445062586,
+    "family_size": 1
+  },
+  {
+    "episode": 106860482,
+    "seat": 0,
+    "team": "\uc548\ub155\ud558\uc138\uc694\uc774\uc138\uc785\ub2c8\ub2e4\uc798\ubd80\ud0c1\ub4dc\ub9bd\ub2c8\ub2e4",
+    "bank": 71316.0,
+    "our_bank": 59754.0,
+    "submission": "56063196",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 108022998,
+    "seat": 1,
+    "team": "Hak",
+    "bank": 71270.0,
+    "our_bank": 65463.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5591098748261474,
+    "family_size": 1
+  },
+  {
+    "episode": 104864996,
+    "seat": 0,
+    "team": "shuaiqiyang",
+    "bank": 71097.0,
+    "our_bank": 69822.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 106797407,
+    "seat": 0,
+    "team": "hatata",
+    "bank": 70924.0,
+    "our_bank": 65110.0,
+    "submission": "56063196",
+    "vs_shipped": 0.11543810848400557,
+    "family_size": 1
+  },
+  {
+    "episode": 104668414,
+    "seat": 0,
+    "team": "phibkro",
+    "bank": 70741.0,
+    "our_bank": 65488.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 104944767,
+    "seat": 0,
+    "team": "JeremyLIU1997",
+    "bank": 70415.0,
+    "our_bank": 87046.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107770332,
+    "seat": 0,
+    "team": "wbcrypto abrams",
+    "bank": 69946.0,
+    "our_bank": 64389.0,
+    "submission": "56159091",
+    "vs_shipped": 0.33240611961057026,
+    "family_size": 1
+  },
+  {
+    "episode": 107942082,
+    "seat": 0,
+    "team": "Kirderf",
+    "bank": 69604.0,
+    "our_bank": 69381.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6286509040333796,
+    "family_size": 1
+  },
+  {
+    "episode": 107125092,
+    "seat": 0,
+    "team": "woldy",
+    "bank": 69499.0,
+    "our_bank": 64188.0,
+    "submission": "56119603",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 107761362,
+    "seat": 0,
+    "team": "smsxgz",
+    "bank": 69363.0,
+    "our_bank": 72362.0,
+    "submission": "56159091",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 107771328,
+    "seat": 1,
+    "team": "Muhammad Mirza Darma Putra",
+    "bank": 69262.0,
+    "our_bank": 68245.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5507649513212796,
+    "family_size": 1
+  },
+  {
+    "episode": 105058791,
+    "seat": 1,
+    "team": "Shutong Hou",
+    "bank": 69203.0,
+    "our_bank": 57696.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105390501,
+    "seat": 1,
+    "team": "bf01",
+    "bank": 69178.0,
+    "our_bank": 78389.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104976170,
+    "seat": 0,
+    "team": "Sutee",
+    "bank": 68856.0,
+    "our_bank": 73037.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104655924,
+    "seat": 0,
+    "team": "TomoyaM",
+    "bank": 68805.0,
+    "our_bank": 59385.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107065564,
+    "seat": 1,
+    "team": "ketterking",
+    "bank": 68718.0,
+    "our_bank": 61037.0,
+    "submission": "56063196",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 107787043,
+    "seat": 0,
+    "team": "RngRng",
+    "bank": 68601.0,
+    "our_bank": 62826.0,
+    "submission": "56159091",
+    "vs_shipped": 0.7051460361613352,
+    "family_size": 1
+  },
+  {
+    "episode": 107951167,
+    "seat": 1,
+    "team": "\u5927\u5c71",
+    "bank": 68559.0,
+    "our_bank": 70227.0,
+    "submission": "56159091",
+    "vs_shipped": 0.015299026425591099,
+    "family_size": 1
+  },
+  {
+    "episode": 104918761,
+    "seat": 0,
+    "team": "Steven Liu",
+    "bank": 68260.0,
+    "our_bank": 74372.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 104791812,
+    "seat": 1,
+    "team": "harmo-miu",
+    "bank": 68074.0,
+    "our_bank": 65057.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107721551,
+    "seat": 0,
+    "team": "TTANE",
+    "bank": 67987.0,
+    "our_bank": 102813.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 106349017,
+    "seat": 1,
+    "team": "cocoaAI",
+    "bank": 67754.0,
+    "our_bank": 59734.0,
+    "submission": "56063196",
+    "vs_shipped": 0.2141863699582754,
+    "family_size": 1
+  },
+  {
+    "episode": 104804188,
+    "seat": 0,
+    "team": "S. B.",
+    "bank": 67134.0,
+    "our_bank": 85499.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106263647,
+    "seat": 0,
+    "team": "chupaletas",
+    "bank": 66744.0,
+    "our_bank": 60663.0,
+    "submission": "56063196",
+    "vs_shipped": 0.030598052851182198,
+    "family_size": 1
+  },
+  {
+    "episode": 110112566,
+    "seat": 0,
+    "team": "Mr.NoT_GaMeR",
+    "bank": 66728.0,
+    "our_bank": 66108.0,
+    "submission": "56212576",
+    "vs_shipped": 0.5716272600834492,
+    "family_size": 1
+  },
+  {
+    "episode": 107058600,
+    "seat": 1,
+    "team": "Ahmed Alhassan",
+    "bank": 66696.0,
+    "our_bank": 69866.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 106292029,
+    "seat": 0,
+    "team": "AlekseiProvorov",
+    "bank": 66373.0,
+    "our_bank": 66084.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 104664188,
+    "seat": 1,
+    "team": "Chonghao Peng",
+    "bank": 66343.0,
+    "our_bank": 52726.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 108062410,
+    "seat": 1,
+    "team": "Skibidi Six Seven",
+    "bank": 66081.0,
+    "our_bank": 62630.0,
+    "submission": "56159091",
+    "vs_shipped": 0.11404728789986092,
+    "family_size": 1
+  },
+  {
+    "episode": 106366364,
+    "seat": 1,
+    "team": "Zimin Zhong",
+    "bank": 66057.0,
+    "our_bank": 84788.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 2
+  },
+  {
+    "episode": 106368971,
+    "seat": 0,
+    "team": "Revanth Tambisetty",
+    "bank": 65942.0,
+    "our_bank": 65518.0,
+    "submission": "56063196",
+    "vs_shipped": 0.06397774687065369,
+    "family_size": 1
+  },
+  {
+    "episode": 104647612,
+    "seat": 0,
+    "team": "Larfii",
+    "bank": 65881.0,
+    "our_bank": 55290.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 109998027,
+    "seat": 0,
+    "team": "Gracie",
+    "bank": 65721.0,
+    "our_bank": 61039.0,
+    "submission": "56212576",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107118686,
+    "seat": 0,
+    "team": "EmmaL09",
+    "bank": 65719.0,
+    "our_bank": 71267.0,
+    "submission": "56119603",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 107114424,
+    "seat": 0,
+    "team": "Piyal Chowdhury",
+    "bank": 65304.0,
+    "our_bank": 71021.0,
+    "submission": "56063196",
+    "vs_shipped": 0.031988873435326845,
+    "family_size": 1
+  },
+  {
+    "episode": 110047029,
+    "seat": 0,
+    "team": "weihao huang2004",
+    "bank": 65224.0,
+    "our_bank": 66803.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6620305980528511,
+    "family_size": 1
+  },
+  {
+    "episode": 106387409,
+    "seat": 0,
+    "team": "edward1503",
+    "bank": 64387.0,
+    "our_bank": 66779.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 104952054,
+    "seat": 0,
+    "team": "AgroByte-dev",
+    "bank": 64345.0,
+    "our_bank": 52406.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104975308,
+    "seat": 0,
+    "team": "kaggle_bbgg",
+    "bank": 64200.0,
+    "our_bank": 66674.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104521648,
+    "seat": 0,
+    "team": "Javier P\u00e9rez Robles",
+    "bank": 64166.0,
+    "our_bank": 135828.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106595876,
+    "seat": 0,
+    "team": "Makus",
+    "bank": 64155.0,
+    "our_bank": 77560.0,
+    "submission": "56063196",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 107734496,
+    "seat": 0,
+    "team": "PyJa",
+    "bank": 64106.0,
+    "our_bank": 75147.0,
+    "submission": "56159091",
+    "vs_shipped": 0.015299026425591099,
+    "family_size": 1
+  },
+  {
+    "episode": 107140562,
+    "seat": 1,
+    "team": "Psyrax",
+    "bank": 63855.0,
+    "our_bank": 63710.0,
+    "submission": "56119603",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 106599309,
+    "seat": 1,
+    "team": "zzx Hee",
+    "bank": 63628.0,
+    "our_bank": 62837.0,
+    "submission": "56063196",
+    "vs_shipped": 0.015299026425591099,
+    "family_size": 1
+  },
+  {
+    "episode": 108108072,
+    "seat": 0,
+    "team": "Alexander Shahramanyan",
+    "bank": 62904.0,
+    "our_bank": 60893.0,
+    "submission": "56159091",
+    "vs_shipped": 0.5869262865090403,
+    "family_size": 1
+  },
+  {
+    "episode": 107768334,
+    "seat": 0,
+    "team": "sime_saba",
+    "bank": 62785.0,
+    "our_bank": 60036.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6717663421418637,
+    "family_size": 1
+  },
+  {
+    "episode": 107126074,
+    "seat": 1,
+    "team": "Jin Niu",
+    "bank": 62698.0,
+    "our_bank": 83454.0,
+    "submission": "56119603",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 108053903,
+    "seat": 1,
+    "team": "ultimatum_game",
+    "bank": 62511.0,
+    "our_bank": 53148.0,
+    "submission": "56159091",
+    "vs_shipped": 0.44645340751043117,
+    "family_size": 1
+  },
+  {
+    "episode": 105403318,
+    "seat": 0,
+    "team": "TakahiroHon",
+    "bank": 62321.0,
+    "our_bank": 53873.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107718591,
+    "seat": 1,
+    "team": "james nazareth",
+    "bank": 62164.0,
+    "our_bank": 129341.0,
+    "submission": "56159091",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104989071,
+    "seat": 1,
+    "team": "mannogun",
+    "bank": 61865.0,
+    "our_bank": 64021.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106412943,
+    "seat": 0,
+    "team": "Vibe Farmer",
+    "bank": 61502.0,
+    "our_bank": 66974.0,
+    "submission": "56063196",
+    "vs_shipped": 0.06397774687065369,
+    "family_size": 1
+  },
+  {
+    "episode": 105454199,
+    "seat": 0,
+    "team": "haruo_tensai",
+    "bank": 61391.0,
+    "our_bank": 81464.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106762383,
+    "seat": 0,
+    "team": "nanare",
+    "bank": 61243.0,
+    "our_bank": 46884.0,
+    "submission": "56063196",
+    "vs_shipped": 0.016689847009735744,
+    "family_size": 1
+  },
+  {
+    "episode": 110077426,
+    "seat": 0,
+    "team": "Revanth Tambisetty",
+    "bank": 60699.0,
+    "our_bank": 59461.0,
+    "submission": "56212576",
+    "vs_shipped": 0.5591098748261474,
+    "family_size": 1
+  },
+  {
+    "episode": 104939777,
+    "seat": 1,
+    "team": "Micha\u0142 \u0141api\u0144ski",
+    "bank": 60649.0,
+    "our_bank": 65534.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107108506,
+    "seat": 1,
+    "team": "Captainuknow",
+    "bank": 60571.0,
+    "our_bank": 60499.0,
+    "submission": "56119603",
+    "vs_shipped": 0.005563282336578581,
+    "family_size": 1
+  },
+  {
+    "episode": 106284295,
+    "seat": 0,
+    "team": "An V1",
+    "bank": 60400.0,
+    "our_bank": 59382.0,
+    "submission": "56063196",
+    "vs_shipped": 0.06397774687065369,
+    "family_size": 1
+  },
+  {
+    "episode": 105018869,
+    "seat": 1,
+    "team": "Nathan Thor",
+    "bank": 60222.0,
+    "our_bank": 97145.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106358119,
+    "seat": 1,
+    "team": "Abish Pius",
+    "bank": 59837.0,
+    "our_bank": 61362.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 105154580,
+    "seat": 1,
+    "team": "Balram Gupta",
+    "bank": 59407.0,
+    "our_bank": 74920.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106779655,
+    "seat": 1,
+    "team": "yqz",
+    "bank": 59157.0,
+    "our_bank": 55500.0,
+    "submission": "56063196",
+    "vs_shipped": 0.055632823365785816,
+    "family_size": 1
+  },
+  {
+    "episode": 105307011,
+    "seat": 0,
+    "team": "Accayo14",
+    "bank": 59132.0,
+    "our_bank": 52234.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 106245502,
+    "seat": 0,
+    "team": "Alberto MV",
+    "bank": 58620.0,
+    "our_bank": 111725.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107747451,
+    "seat": 1,
+    "team": "Scott Willis",
+    "bank": 58539.0,
+    "our_bank": 58765.0,
+    "submission": "56159091",
+    "vs_shipped": 0.011126564673157162,
+    "family_size": 1
+  },
+  {
+    "episode": 107090127,
+    "seat": 1,
+    "team": "harmo-miu",
+    "bank": 58506.0,
+    "our_bank": 114187.0,
+    "submission": "56119603",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105900859,
+    "seat": 1,
+    "team": "Eli Ziv",
+    "bank": 58253.0,
+    "our_bank": 47334.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107793258,
+    "seat": 1,
+    "team": "Lujia Liang",
+    "bank": 58222.0,
+    "our_bank": 60038.0,
+    "submission": "56159091",
+    "vs_shipped": 0.29207232267037553,
+    "family_size": 1
+  },
+  {
+    "episode": 104639373,
+    "seat": 1,
+    "team": "jiten_topiwala",
+    "bank": 57807.0,
+    "our_bank": 142193.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106259958,
+    "seat": 1,
+    "team": "Poor farmer",
+    "bank": 57667.0,
+    "our_bank": 55731.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 104672340,
+    "seat": 1,
+    "team": "Lev Neganov",
+    "bank": 57484.0,
+    "our_bank": 22309.0,
+    "submission": "55935528",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 104963972,
+    "seat": 1,
+    "team": "KawattaTaido",
+    "bank": 56975.0,
+    "our_bank": 52521.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 109991546,
+    "seat": 0,
+    "team": "kitsada",
+    "bank": 56871.0,
+    "our_bank": 56926.0,
+    "submission": "56212576",
+    "vs_shipped": 0.6564673157162726,
+    "family_size": 1
+  },
+  {
+    "episode": 107745474,
+    "seat": 0,
+    "team": "Trupen Patel",
+    "bank": 56822.0,
+    "our_bank": 62912.0,
+    "submission": "56159091",
+    "vs_shipped": 0.015299026425591099,
+    "family_size": 1
+  },
+  {
+    "episode": 107131912,
+    "seat": 0,
+    "team": "Gaddam Shiva Teja",
+    "bank": 56737.0,
+    "our_bank": 67579.0,
+    "submission": "56119603",
+    "vs_shipped": 0.005563282336578581,
+    "family_size": 1
+  },
+  {
+    "episode": 107823096,
+    "seat": 1,
+    "team": "Alexander Gremyakov",
+    "bank": 56478.0,
+    "our_bank": 58762.0,
+    "submission": "56159091",
+    "vs_shipped": 0.44506258692628653,
+    "family_size": 1
+  },
+  {
+    "episode": 104703481,
+    "seat": 0,
+    "team": "Johan BONILLA MENDIETA",
+    "bank": 55159.0,
+    "our_bank": 55126.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104572640,
+    "seat": 1,
+    "team": "Jeremy",
+    "bank": 54915.0,
+    "our_bank": 44506.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 106257206,
+    "seat": 0,
+    "team": "Aura Farming",
+    "bank": 54324.0,
+    "our_bank": 52308.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 107116295,
+    "seat": 0,
+    "team": "Jesse",
+    "bank": 53731.0,
+    "our_bank": 52785.0,
+    "submission": "56119603",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 107099750,
+    "seat": 1,
+    "team": "MoZayed",
+    "bank": 52860.0,
+    "our_bank": 66492.0,
+    "submission": "56119603",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 106891093,
+    "seat": 1,
+    "team": "OceFFFF",
+    "bank": 52642.0,
+    "our_bank": 71719.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 106005533,
+    "seat": 1,
+    "team": "william950615",
+    "bank": 52432.0,
+    "our_bank": 50689.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106955840,
+    "seat": 0,
+    "team": "LK30",
+    "bank": 52307.0,
+    "our_bank": 37338.0,
+    "submission": "56063196",
+    "vs_shipped": 0.009735744089012517,
+    "family_size": 1
+  },
+  {
+    "episode": 104192308,
+    "seat": 0,
+    "team": "Anish",
+    "bank": 52057.0,
+    "our_bank": 13497.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107096767,
+    "seat": 0,
+    "team": "Howon Kang",
+    "bank": 51075.0,
+    "our_bank": 38448.0,
+    "submission": "56119603",
+    "vs_shipped": 0.04728789986091794,
+    "family_size": 1
+  },
+  {
+    "episode": 104528204,
+    "seat": 0,
+    "team": "\u6881\u5723\u7684\u6069\u60c5\u8fd8\u4e0d\u5b8c",
+    "bank": 50897.0,
+    "our_bank": 46425.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 104529962,
+    "seat": 1,
+    "team": "Wei_Chance",
+    "bank": 50789.0,
+    "our_bank": 53034.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104593110,
+    "seat": 1,
+    "team": "MatiasMG",
+    "bank": 50437.0,
+    "our_bank": 17865.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104549183,
+    "seat": 0,
+    "team": "Dante Dyches-Chandler",
+    "bank": 49861.0,
+    "our_bank": 61344.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104522493,
+    "seat": 1,
+    "team": "Jeel Gajera",
+    "bank": 49746.0,
+    "our_bank": 72748.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104660876,
+    "seat": 0,
+    "team": "B A S E L #",
+    "bank": 49485.0,
+    "our_bank": 80364.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 108033686,
+    "seat": 1,
+    "team": "bono",
+    "bank": 49016.0,
+    "our_bank": 48443.0,
+    "submission": "56159091",
+    "vs_shipped": 0.4102920723226704,
+    "family_size": 1
+  },
+  {
+    "episode": 106283773,
+    "seat": 1,
+    "team": "Mark Baushenko",
+    "bank": 48971.0,
+    "our_bank": 58563.0,
+    "submission": "56063196",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 104851034,
+    "seat": 0,
+    "team": "get some fries",
+    "bank": 48099.0,
+    "our_bank": 43311.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 106244606,
+    "seat": 0,
+    "team": "Kai-Shih Chiu",
+    "bank": 48093.0,
+    "our_bank": 106256.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 104774481,
+    "seat": 0,
+    "team": "assssstnuar",
+    "bank": 48082.0,
+    "our_bank": 43093.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104641002,
+    "seat": 1,
+    "team": "Vignesh Nehru",
+    "bank": 47812.0,
+    "our_bank": 65593.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 110038301,
+    "seat": 0,
+    "team": "try",
+    "bank": 47299.0,
+    "our_bank": 50030.0,
+    "submission": "56212576",
+    "vs_shipped": 0.4603616133518776,
+    "family_size": 1
+  },
+  {
+    "episode": 106013509,
+    "seat": 0,
+    "team": "pwxc00",
+    "bank": 46749.0,
+    "our_bank": 65922.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105828670,
+    "seat": 1,
+    "team": "nattapon nakakong",
+    "bank": 46703.0,
+    "our_bank": 48374.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105514897,
+    "seat": 1,
+    "team": "Rahul vats",
+    "bank": 46677.0,
+    "our_bank": 51287.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107089200,
+    "seat": 0,
+    "team": "rigsutra",
+    "bank": 46432.0,
+    "our_bank": 140509.0,
+    "submission": "56119603",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104670171,
+    "seat": 0,
+    "team": "Krishnan CS",
+    "bank": 46106.0,
+    "our_bank": 42442.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104530466,
+    "seat": 0,
+    "team": "nubx",
+    "bank": 45854.0,
+    "our_bank": 62988.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 106558720,
+    "seat": 1,
+    "team": "Cindy Meng90",
+    "bank": 45572.0,
+    "our_bank": 53537.0,
+    "submission": "56063196",
+    "vs_shipped": 0.05146036161335188,
+    "family_size": 1
+  },
+  {
+    "episode": 104190032,
+    "seat": 1,
+    "team": "D Mohith",
+    "bank": 45120.0,
+    "our_bank": 12892.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107132883,
+    "seat": 1,
+    "team": "SuperZero11",
+    "bank": 44752.0,
+    "our_bank": 45974.0,
+    "submission": "56119603",
+    "vs_shipped": 0.008344923504867872,
+    "family_size": 1
+  },
+  {
+    "episode": 104640191,
+    "seat": 0,
+    "team": "Starumi",
+    "bank": 44616.0,
+    "our_bank": 132114.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107883590,
+    "seat": 0,
+    "team": "Oriol Pi Morell",
+    "bank": 44363.0,
+    "our_bank": 44656.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6898470097357441,
+    "family_size": 1
+  },
+  {
+    "episode": 104948714,
+    "seat": 1,
+    "team": "Pelayo Fern\u00e1ndez",
+    "bank": 43934.0,
+    "our_bank": 97165.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107124875,
+    "seat": 1,
+    "team": "saitamad",
+    "bank": 42936.0,
+    "our_bank": 41816.0,
+    "submission": "56063196",
+    "vs_shipped": 0.0737134909596662,
+    "family_size": 1
+  },
+  {
+    "episode": 105033331,
+    "seat": 0,
+    "team": "Kobe BRYANT",
+    "bank": 42735.0,
+    "our_bank": 24673.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0027816411682892906,
+    "family_size": 1
+  },
+  {
+    "episode": 108032404,
+    "seat": 0,
+    "team": "Giordano Dolenz",
+    "bank": 42458.0,
+    "our_bank": 44914.0,
+    "submission": "56159091",
+    "vs_shipped": 0.6467315716272601,
+    "family_size": 1
+  },
+  {
+    "episode": 104888912,
+    "seat": 0,
+    "team": "\u6251\u6652\u5927\u8857",
+    "bank": 42096.0,
+    "our_bank": 24716.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 105848700,
+    "seat": 1,
+    "team": "Hawkeye",
+    "bank": 41191.0,
+    "our_bank": 30314.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107135796,
+    "seat": 1,
+    "team": "LE4VES",
+    "bank": 39737.0,
+    "our_bank": 40578.0,
+    "submission": "56119603",
+    "vs_shipped": 0.013908205841446454,
+    "family_size": 1
+  },
+  {
+    "episode": 104971872,
+    "seat": 0,
+    "team": "Shivam Shrivastava",
+    "bank": 39607.0,
+    "our_bank": 43155.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104531795,
+    "seat": 1,
+    "team": "R^2 negative",
+    "bank": 39597.0,
+    "our_bank": 41982.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 106912904,
+    "seat": 1,
+    "team": "xinwang",
+    "bank": 38778.0,
+    "our_bank": 40505.0,
+    "submission": "56063196",
+    "vs_shipped": 0.012517385257301807,
+    "family_size": 1
+  },
+  {
+    "episode": 104543110,
+    "seat": 0,
+    "team": "Ph\u00fac Ph\u1ea1m",
+    "bank": 38283.0,
+    "our_bank": 10751.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104947055,
+    "seat": 0,
+    "team": "TemperaryT",
+    "bank": 36207.0,
+    "our_bank": 149137.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104532561,
+    "seat": 0,
+    "team": "mech_39",
+    "bank": 35740.0,
+    "our_bank": 42185.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104946210,
+    "seat": 1,
+    "team": "s_a_ai_enginner",
+    "bank": 34376.0,
+    "our_bank": 106041.0,
+    "submission": "55969317",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 104254910,
+    "seat": 1,
+    "team": "onlytimeknows",
+    "bank": 34023.0,
+    "our_bank": 6196.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104522087,
+    "seat": 0,
+    "team": "Ich Benavides",
+    "bank": 33032.0,
+    "our_bank": 71708.0,
+    "submission": "55935528",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104194589,
+    "seat": 0,
+    "team": "sravan Tirumala",
+    "bank": 30053.0,
+    "our_bank": 29929.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 107096770,
+    "seat": 1,
+    "team": "YanXiaohan666",
+    "bank": 29941.0,
+    "our_bank": 38973.0,
+    "submission": "56119603",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104196823,
+    "seat": 0,
+    "team": "Yuankun Liu",
+    "bank": 29384.0,
+    "our_bank": 35270.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104187803,
+    "seat": 1,
+    "team": "Shiva Neshan yuva",
+    "bank": 27241.0,
+    "our_bank": 38118.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104201297,
+    "seat": 0,
+    "team": "BJ Kim",
+    "bank": 26693.0,
+    "our_bank": 18551.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104205809,
+    "seat": 1,
+    "team": "Daniel",
+    "bank": 22920.0,
+    "our_bank": 47620.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104203574,
+    "seat": 1,
+    "team": "anton leyn",
+    "bank": 20986.0,
+    "our_bank": 39950.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104368622,
+    "seat": 1,
+    "team": "Manaswi Bansal",
+    "bank": 19607.0,
+    "our_bank": 14153.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104511169,
+    "seat": 1,
+    "team": "PincheCabr\u00f3n",
+    "bank": 19356.0,
+    "our_bank": 41702.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104499356,
+    "seat": 1,
+    "team": "ORiginators",
+    "bank": 18798.0,
+    "our_bank": 7961.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107088228,
+    "seat": 0,
+    "team": "D Rithika",
+    "bank": 15624.0,
+    "our_bank": 164967.0,
+    "submission": "56119603",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104467108,
+    "seat": 0,
+    "team": "Abhishek Mishra",
+    "bank": 15531.0,
+    "our_bank": 24814.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 104268322,
+    "seat": 1,
+    "team": "Shuvam Swapnil Dash",
+    "bank": 15160.0,
+    "our_bank": 14721.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 105948103,
+    "seat": 1,
+    "team": "AkiraIshikawa",
+    "bank": 14691.0,
+    "our_bank": 109487.0,
+    "submission": "55948314",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  },
+  {
+    "episode": 107101717,
+    "seat": 1,
+    "team": "Vordax",
+    "bank": 10391.0,
+    "our_bank": 168973.0,
+    "submission": "56119603",
+    "vs_shipped": 0.0013908205841446453,
+    "family_size": 1
+  },
+  {
+    "episode": 104199122,
+    "seat": 0,
+    "team": "Andy Andy",
+    "bank": 6815.0,
+    "our_bank": 19158.0,
+    "submission": "55918619",
+    "vs_shipped": 0.0,
+    "family_size": 1
+  }
+]

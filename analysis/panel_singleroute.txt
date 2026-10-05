@@ -1,0 +1,10 @@
+band 56063196: submissions 56063196  (87 records)
+  candidate   55W 0T 32L   winrate  63.2% [52.7, 72.6]
+  margin      mean +6026 [+2334, +9718]
+    seat 0: 30/48 wins
+    seat 1: 25/39 wins
+    106260877  vs esis_ai                      seat 1     88170 vs   104953  (-16783)
+    106301009  vs kwa                          seat 0     79726 vs    93489  (-13763)
+    106290205  vs LuanHengYu                   seat 0     52444 vs    63345  (-10901)
+    106252689  vs pend_ts19                    seat 0     95872 vs   105126  (-9254)
+    106293870  vs Oleksandr Parfionov          seat 0     57816 vs    65749  (-7933)

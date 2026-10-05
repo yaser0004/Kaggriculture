@@ -1,0 +1,42 @@
+[
+  {
+    "episode_id": "107046935",
+    "seat": 0,
+    "record": "data/episodes/107046935.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Sufi Afifi",
+    "stream": "dfac8637e495ac1c",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107109643",
+    "seat": 0,
+    "record": "data/episodes/107109643.json",
+    "day": null,
+    "source": "harvested",
+    "team": "faye",
+    "stream": "deb6d3da1b65350a",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107065542",
+    "seat": 1,
+    "record": "data/episodes/107065542.json",
+    "day": null,
+    "source": "harvested",
+    "team": "Max Podd",
+    "stream": "50639e1d56e75183",
+    "family_size": 1
+  },
+  {
+    "episode_id": "107112419",
+    "seat": 1,
+    "record": "data/episodes/107112419.json",
+    "day": null,
+    "source": "harvested",
+    "team": "team_fn",
+    "stream": "152f63c3f2e5bbc4",
+    "family_size": 1
+  }
+]

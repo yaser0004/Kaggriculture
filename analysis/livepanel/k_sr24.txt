@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/variants/k_sr24.py  |  120 panel games in 301s (3 workers)
+
+  candidate   70W 0T 50L   winrate  58.3% [49.4, 66.8]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean -212 [-845, +421]
+  delta       mean +244 [-219, +707]   sign p=0.215
+    seat 0: 26/51 wins
+    seat 1: 44/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   48.3%  margin      +65  delta +430
+    56503654  n=  60   68.3%  margin     -489  delta +59
+
+  worst 5 matchups:
+    112789411  vs Chaoqi Luo                   seat 1     93395 vs   106514  (-13119)
+    112722984  vs LS                           seat 0     88193 vs   101131  (-12938)
+    112663546  vs Quantum Farm                 seat 1     89621 vs   100899  (-11278)
+    112744290  vs kaggricodex                  seat 1     85536 vs    94844  (-9308)
+    112697272  vs akmr                         seat 1    135059 vs   143024  (-7965)
+
+wrote ../ai/analysis/livepanel/k_sr24.json

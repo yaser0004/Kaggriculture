@@ -1,0 +1,12 @@
+[
+  {
+    "episode_id": "104521648",
+    "seat": 1,
+    "day": null,
+    "record": "data/episodes/104521648.json",
+    "team": "Javier P\u00e9rez Robles",
+    "bank": 64166.0,
+    "opp_bank": 135828.0,
+    "source": "harvested"
+  }
+]

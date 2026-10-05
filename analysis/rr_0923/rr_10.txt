@@ -1,0 +1,9 @@
+
+../ai/generated/public_agents/the-shepherds-ledger-herd-safe-sovereign/main.py  |  24 episodes in 56s (4 workers)
+
+vs main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 108109 vs 91381
+    paired   fired 12/12 seeds (100%)   mean +33455 [+19600, +47310]   sign p=0.000
+    verdict  ACCEPT
+
+wrote ../ai/analysis/rr_0923/rr_10.json

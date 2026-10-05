@@ -1,0 +1,429 @@
+
+main.py  |  1020 episodes in 4645s (2 workers)
+
+vs ../ai/generated/public_agents/103-128-fresh-public-v43-sparse-shop-hybrid/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93350 vs 62875
+    paired   fired 6/6 seeds (100%)   mean +60948 [+45106, +76791]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/159-160-vs-frontier-v20-weed-slip-recovery/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 133421 vs 77352
+    paired   fired 6/6 seeds (100%)   mean +112139 [+84426, +139851]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/177-180-fresh-top-30-v21-1-conditional-memory/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 114256 vs 53732
+    paired   fired 6/6 seeds (100%)   mean +121050 [+99186, +142913]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/238-238-known-streams-v58-minimax-closed-loop/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 94133 vs 68112
+    paired   fired 6/6 seeds (100%)   mean +52042 [+33658, +70426]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/25-27-strict-future-v27-midgame-meta-reset/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 100308 vs 66227
+    paired   fired 6/6 seeds (100%)   mean +68163 [+48826, +87500]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/2780-beyond-48-0-128-128-worlds-with-95-cis/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 96486 vs 90984
+    paired   fired 6/6 seeds (100%)   mean +11004 [+6595, +15413]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/2802-two-identical-agents-90-points-apart/main.py
+    winrate    0.0% [  0.0,  24.3]   W 0 T 0 L 12   bank 89616 vs 103867
+    paired   fired 6/6 seeds (100%)   mean -28502 [-37686, -19319]   sign p=0.031
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/40-40-early-floor-39-46-top-10-v48-fast-routes/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 96505 vs 66924
+    paired   fired 6/6 seeds (100%)   mean +59161 [+42855, +75467]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/84-84-base-public-holdout-v14-clone-preemption/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 111891 vs 62865
+    paired   fired 6/6 seeds (100%)   mean +98053 [+78820, +117285]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/a-song-of-ice-and-fire-fixed-flexible/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 89659 vs 88885
+    paired   fired 6/6 seeds (100%)   mean +1548 [+847, +2249]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/a-wonderful-life/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 90409 vs 88156
+    paired   fired 6/6 seeds (100%)   mean +4506 [+2910, +6103]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/adaptive-farming-strategy-for-kaggriculture/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 82559 vs 44729
+    paired   fired 6/6 seeds (100%)   mean +75660 [+71408, +79911]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/agent-analytics-tool-agent/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 90237 vs 88250
+    paired   fired 6/6 seeds (100%)   mean +3975 [+2529, +5421]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/beat-v48-100-0-your-herd-is-decided-on-day-6/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 92534 vs 87511
+    paired   fired 6/6 seeds (100%)   mean +10046 [+5171, +14920]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/beyond-v43-what-the-top-clusters-do-on-turn-1/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 92987 vs 87543
+    paired   fired 6/6 seeds (100%)   mean +10888 [+6407, +15369]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/countering-the-big-3-meta/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 90431 vs 88119
+    paired   fired 6/6 seeds (100%)   mean +4625 [+2992, +6258]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/cropsense-the-adaptive-farm-ai/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 169763 vs 2970
+    paired   fired 6/6 seeds (100%)   mean +333586 [+301615, +365558]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/farming-score-a-mathematical-approach/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 96044 vs 82040
+    paired   fired 6/6 seeds (100%)   mean +28009 [+18701, +37317]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/farming-score-v3-replay-revised/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 100134 vs 78656
+    paired   fired 6/6 seeds (100%)   mean +42955 [+37216, +48694]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/farming-score-v4-a-better-shop/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93690 vs 87739
+    paired   fired 6/6 seeds (100%)   mean +11904 [+6957, +16850]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/farmpilot-ai/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 169763 vs 2970
+    paired   fired 6/6 seeds (100%)   mean +333586 [+301615, +365558]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/fieldbook-commit-for-three-days/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 90723 vs 74990
+    paired   fired 6/6 seeds (100%)   mean +31468 [+18535, +44400]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/flyfarmer-connectome-plays-kaggriculture/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 165522 vs 7456
+    paired   fired 6/6 seeds (100%)   mean +316134 [+283943, +348324]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/graph-reinforcement-learning/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 108848 vs 73591
+    paired   fired 6/6 seeds (100%)   mean +70514 [+46140, +94888]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/harvest-kaggriculture/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 85240 vs 44801
+    paired   fired 6/6 seeds (100%)   mean +80878 [+77407, +84350]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/herd-safe-v3-experimental-risk-aware-feed/main.py
+    winrate   50.0% [ 25.4,  74.6]   W 6 T 0 L 6   bank 89113 vs 89416
+    paired   fired 6/6 seeds (100%)   mean -606 [-2550, +1339]   sign p=1.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggle-frontier-lab-strategy-improvement/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 124388 vs 68475
+    paired   fired 6/6 seeds (100%)   mean +111827 [+88879, +134775]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-2887-score-fieldcraft-agent/main.py
+    winrate   91.7% [ 64.6,  98.5]   W 11 T 0 L 1   bank 91561 vs 88486
+    paired   fired 6/6 seeds (100%)   mean +6150 [+1424, +10876]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-2900/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 108746 vs 73631
+    paired   fired 6/6 seeds (100%)   mean +70231 [+45708, +94754]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-93-8-win-rate-public-state-router/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 108868 vs 77453
+    paired   fired 6/6 seeds (100%)   mean +62829 [+54217, +71441]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-95-5-win-rate-via-replay-routing/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 99523 vs 74155
+    paired   fired 6/6 seeds (100%)   mean +50735 [+46650, +54820]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-a-smaller-market-shock/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 90410 vs 88155
+    paired   fired 6/6 seeds (100%)   mean +4509 [+2913, +6106]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-a1-t31-guard/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93037 vs 85835
+    paired   fired 6/6 seeds (100%)   mean +14403 [+8976, +19830]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-adaptive-shop-guard/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93349 vs 62882
+    paired   fired 6/6 seeds (100%)   mean +60934 [+45091, +76777]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-auto-top1/main.py
+    winrate   91.7% [ 64.6,  98.5]   W 11 T 0 L 1   bank 89724 vs 88835
+    paired   fired 6/6 seeds (100%)   mean +1778 [+793, +2764]   sign p=0.219
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-autonomous-ai-farming-agent/main.py
+    winrate   83.3% [ 55.2,  95.3]   W 10 T 0 L 2   bank 89618 vs 89027
+    paired   fired 6/6 seeds (100%)   mean +1182 [+121, +2242]   sign p=0.219
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-breaking-the-tie/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 88741 vs 51726
+    paired   fired 6/6 seeds (100%)   mean +74030 [+70464, +77596]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-cloning-agent/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 90606 vs 84795
+    paired   fired 6/6 seeds (100%)   mean +11622 [+3681, +19563]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-findings-from-zero-to-top-meta/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 97743 vs 61074
+    paired   fired 6/6 seeds (100%)   mean +73338 [+61014, +85661]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-first-in-line-stock-into-income/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 91800 vs 87008
+    paired   fired 6/6 seeds (100%)   mean +9584 [+5342, +13826]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-frontier-lab-high-score-visuals/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 130005 vs 60876
+    paired   fired 6/6 seeds (100%)   mean +138258 [+121244, +155271]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-frontier-the-moon-counts-melons/main.py
+    winrate   33.3% [ 13.8,  60.9]   W 4 T 0 L 8   bank 89041 vs 89421
+    paired   fired 6/6 seeds (100%)   mean -761 [-1847, +325]   sign p=0.688
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-hack/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93396 vs 87151
+    paired   fired 6/6 seeds (100%)   mean +12490 [+7533, +17447]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-hamburger/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 128231 vs 77722
+    paired   fired 6/6 seeds (100%)   mean +101018 [+80723, +121313]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-harvest-ledger/main.py
+    winrate   33.3% [ 13.8,  60.9]   W 4 T 0 L 8   bank 89041 vs 89421
+    paired   fired 6/6 seeds (100%)   mean -761 [-1847, +325]   sign p=0.688
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-herd-safe-sale-window-race-ca20/main.py
+    winrate   66.7% [ 39.1,  86.2]   W 8 T 0 L 4   bank 89529 vs 89006
+    paired   fired 6/6 seeds (100%)   mean +1047 [+141, +1952]   sign p=0.688
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-hybu-submit/main.py
+    winrate   50.0% [ 25.4,  74.6]   W 6 T 0 L 6   bank 89202 vs 89039
+    paired   fired 6/6 seeds (100%)   mean +326 [-604, +1255]   sign p=1.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-idle-workers/main.py
+    winrate   91.7% [ 64.6,  98.5]   W 11 T 0 L 1   bank 89731 vs 88818
+    paired   fired 6/6 seeds (100%)   mean +1826 [+838, +2813]   sign p=0.219
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-k0013-v46-advance6/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 92099 vs 86757
+    paired   fired 6/6 seeds (100%)   mean +10683 [+6046, +15320]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-late-purchase-v16-submit/main.py
+    winrate   50.0% [ 25.4,  74.6]   W 6 T 0 L 6   bank 89217 vs 89037
+    paired   fired 6/6 seeds (100%)   mean +362 [-561, +1284]   sign p=1.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-m4a-metav4-sr18-2690-1/main.py
+    winrate   83.3% [ 55.2,  95.3]   W 10 T 0 L 2   bank 89621 vs 88865
+    paired   fired 6/6 seeds (100%)   mean +1512 [+300, +2725]   sign p=0.219
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-market-rhythm-sale-policy/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 91835 vs 86182
+    paired   fired 6/6 seeds (100%)   mean +11306 [+7082, +15531]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-melon-threshold-squeeze-2749/main.py
+    winrate    0.0% [  0.0,  24.3]   W 0 T 0 L 12   bank 89587 vs 103842
+    paired   fired 6/6 seeds (100%)   mean -28511 [-37623, -19399]   sign p=0.031
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-most-powerfull-route/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93258 vs 84960
+    paired   fired 6/6 seeds (100%)   mean +16596 [+10302, +22889]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-night-harvest/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 121150 vs 70167
+    paired   fired 6/6 seeds (100%)   mean +101967 [+71448, +132485]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-pipe-7-wheat-microstructure/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 92778 vs 87601
+    paired   fired 6/6 seeds (100%)   mean +10354 [+5540, +15168]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-pipe15-two-layers/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 90409 vs 88156
+    paired   fired 6/6 seeds (100%)   mean +4506 [+2910, +6103]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-pipe18-six-layers/main.py
+    winrate   83.3% [ 55.2,  95.3]   W 10 T 0 L 2   bank 89631 vs 89008
+    paired   fired 6/6 seeds (100%)   mean +1246 [+191, +2302]   sign p=0.219
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-public-state-router-74-5-win-rate/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 96506 vs 81139
+    paired   fired 6/6 seeds (100%)   mean +30733 [+23408, +38057]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-rank-your-agent/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93390 vs 87155
+    paired   fired 6/6 seeds (100%)   mean +12470 [+7513, +17427]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-reactive-router/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 94869 vs 84960
+    paired   fired 6/6 seeds (100%)   mean +19818 [+13072, +26565]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-shop-router-reactive-v5/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93690 vs 87734
+    paired   fired 6/6 seeds (100%)   mean +11914 [+6968, +16859]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-smart-farm-strategy-lab/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 108868 vs 77453
+    paired   fired 6/6 seeds (100%)   mean +62829 [+54217, +71441]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-structured-economic-policy/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93383 vs 84907
+    paired   fired 6/6 seeds (100%)   mean +16952 [+10958, +22945]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-top-2-master-engine-v4/main.py
+    winrate   91.7% [ 64.6,  98.5]   W 11 T 0 L 1   bank 89724 vs 88835
+    paired   fired 6/6 seeds (100%)   mean +1778 [+793, +2764]   sign p=0.219
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-utils-v1/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93000 vs 87529
+    paired   fired 6/6 seeds (100%)   mean +10942 [+6461, +15423]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-v41-review-candidate/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93690 vs 87739
+    paired   fired 6/6 seeds (100%)   mean +11904 [+6957, +16850]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-v46-first-turn-microstructure-and-s/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 92600 vs 87373
+    paired   fired 6/6 seeds (100%)   mean +10455 [+5756, +15153]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-v8/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 92578 vs 87445
+    paired   fired 6/6 seeds (100%)   mean +10268 [+5282, +15253]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-visualized-what-every-crop-pays/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 171654 vs 7043
+    paired   fired 6/6 seeds (100%)   mean +329222 [+284965, +373479]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/market-smart-farming-kaggriculture/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 92600 vs 87373
+    paired   fired 6/6 seeds (100%)   mean +10455 [+5756, +15153]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/more-yield-smarter-labor/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 93304 vs 86006
+    paired   fired 6/6 seeds (100%)   mean +14595 [+9169, +20021]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/order-book-v3-response-improvement/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 89642 vs 88895
+    paired   fired 6/6 seeds (100%)   mean +1493 [+809, +2177]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/pioneers-of-kaggle-town-candidate-2/main.py
+    winrate   16.7% [  4.7,  44.8]   W 2 T 0 L 10   bank 89317 vs 89344
+    paired   fired 6/6 seeds (100%)   mean -54 [-90, -18]   sign p=0.031
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/pioneers-of-kaggle-town/main.py
+    winrate   50.0% [ 25.4,  74.6]   W 6 T 0 L 6   bank 89325 vs 89335
+    paired   fired 6/6 seeds (100%)   mean -21 [-56, +14]   sign p=1.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/shape-the-shop-work-the-pasture-kaggriculture/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 96044 vs 82040
+    paired   fired 6/6 seeds (100%)   mean +28009 [+18701, +37317]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/shape-the-shop-work-the-pasture-top-10/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 95848 vs 74204
+    paired   fired 6/6 seeds (100%)   mean +43288 [+25478, +61098]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/shop-router-0909/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 97404 vs 88400
+    paired   fired 6/6 seeds (100%)   mean +18008 [+11597, +24420]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/strong-barnyard-economist/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 111891 vs 62865
+    paired   fired 6/6 seeds (100%)   mean +98053 [+78820, +117285]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/the-metav4-farm-submission-v13/main.py
+    winrate   91.7% [ 64.6,  98.5]   W 11 T 0 L 1   bank 89747 vs 88789
+    paired   fired 6/6 seeds (100%)   mean +1916 [+924, +2907]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/v111-8c4s-economic-core-premium-lead/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 108746 vs 73631
+    paired   fired 6/6 seeds (100%)   mean +70231 [+45708, +94754]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/v16-rc2-high-score-near-mirror-market-relay/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 99491 vs 67291
+    paired   fired 6/6 seeds (100%)   mean +64400 [+49233, +79566]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/v16-rc5-r5a-high-score-8c-4s-recovery/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 108746 vs 73631
+    paired   fired 6/6 seeds (100%)   mean +70231 [+45708, +94754]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/v20-adaptive-r1-multi-route-agent/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 82559 vs 44729
+    paired   fired 6/6 seeds (100%)   mean +75660 [+71408, +79911]   sign p=0.031
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/v29-r1-adaptive-market-hysteresis/main.py
+    winrate  100.0% [ 75.7, 100.0]   W 12 T 0 L 0   bank 114996 vs 85152
+    paired   fired 6/6 seeds (100%)   mean +59689 [+34684, +84693]   sign p=0.031
+    verdict  ACCEPT
+
+wrote ../ai/analysis/screen_0924.json

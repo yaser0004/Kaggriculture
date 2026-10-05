@@ -1,0 +1,1 @@
+{"cmd": ["tools/run_panel.py", "--a", "kaggriculture_agent/route_variant.py", "--json-out", "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/ai/analysis/screen_work/stage2/107046935_s0.json", "--band", "56063196", "--seat", "0", "--sample", "40"], "record": "data/episodes/107046935.json"}

@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/demand-preserving-turn-sale-timing/main.py  |  120 panel games in 295s (3 workers)
+
+  candidate   59W 0T 61L   winrate  49.2% [40.4, 58.0]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean +90 [-500, +681]
+  delta       mean +547 [-233, +1326]   sign p=1.000
+    seat 0: 26/51 wins
+    seat 1: 33/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   53.3%  margin     -318  delta +46
+    56503654  n=  60   45.0%  margin     +499  delta +1047
+
+  worst 5 matchups:
+    112697272  vs akmr                         seat 1    133223 vs   146730  (-13507)
+    112744290  vs kaggricodex                  seat 1     86943 vs    97246  (-10303)
+    112681871  vs Tariq Alyami                 seat 0    109078 vs   117883  (-8805)
+    112746682  vs yjshyfy                      seat 0     89021 vs    96413  (-7392)
+    112653031  vs Munshi-PremChand             seat 1     86410 vs    91912  (-5502)
+
+wrote ../ai/analysis/livepanel/demand-preserving-turn-sale-timing.json

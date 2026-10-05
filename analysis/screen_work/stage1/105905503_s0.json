@@ -1,0 +1,68 @@
+[
+  {
+    "episode_id": 106246402,
+    "submission": "56063196",
+    "opponent": "Naveen Venu Bagadi",
+    "our_seat": 0,
+    "me": 128463.0,
+    "opp": 54982.0,
+    "recorded_me": 133985.0,
+    "recorded_opp": 91314.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106475846,
+    "submission": "56063196",
+    "opponent": "linyifangzhenshuai",
+    "our_seat": 0,
+    "me": 133417.0,
+    "opp": 113552.0,
+    "recorded_me": 141818.0,
+    "recorded_opp": 108852.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106354336,
+    "submission": "56063196",
+    "opponent": "GURU Prasaatha S",
+    "our_seat": 0,
+    "me": 65011.0,
+    "opp": 72635.0,
+    "recorded_me": 115796.0,
+    "recorded_opp": 121118.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106636781,
+    "submission": "56063196",
+    "opponent": "Bardia Bahadori",
+    "our_seat": 0,
+    "me": 92862.0,
+    "opp": 39758.0,
+    "recorded_me": 58074.0,
+    "recorded_opp": 55623.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106865752,
+    "submission": "56063196",
+    "opponent": "Dev Rath",
+    "our_seat": 0,
+    "me": 72528.0,
+    "opp": 72981.0,
+    "recorded_me": 88641.0,
+    "recorded_opp": 95652.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106283773,
+    "submission": "56063196",
+    "opponent": "Mark Baushenko",
+    "our_seat": 0,
+    "me": 121647.0,
+    "opp": 140711.0,
+    "recorded_me": 58563.0,
+    "recorded_opp": 48971.0,
+    "status": "DONE"
+  }
+]

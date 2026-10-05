@@ -1,0 +1,34 @@
+
+../ai/generated/variants/c_melon.py  |  144 episodes in 387s (3 workers)
+
+vs ../ai/generated/public_agents/kaggriculture-more-wheat-smarter-sales/main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 109716 vs 95307
+    paired   fired 12/12 seeds (100%)   mean +28817 [+18538, +39095]   sign p=0.000
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-master-engine-v3/main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 107887 vs 96261
+    paired   fired 12/12 seeds (100%)   mean +23252 [+15181, +31323]   sign p=0.000
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-7-turn-rescue-historical-lb-2800/main.py
+    winrate    8.3% [  2.3,  25.8]   W 2 T 0 L 22   bank 92769 vs 96487
+    paired   fired 12/12 seeds (100%)   mean -7435 [-10747, -4123]   sign p=0.006
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-herd-safe-sale-window-race-ca25/main.py
+    winrate    8.3% [  2.3,  25.8]   W 2 T 0 L 22   bank 92840 vs 96517
+    paired   fired 12/12 seeds (100%)   mean -7353 [-10669, -4036]   sign p=0.006
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py
+    winrate   91.7% [ 74.2,  97.7]   W 22 T 0 L 2   bank 109718 vs 95386
+    paired   fired 12/12 seeds (100%)   mean +28663 [+18286, +39040]   sign p=0.006
+    verdict  ACCEPT
+
+vs main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 109683 vs 95311
+    paired   fired 12/12 seeds (100%)   mean +28744 [+18435, +39053]   sign p=0.000
+    verdict  ACCEPT
+
+wrote ../ai/analysis/sweep_0923/c_melon_s91000.json

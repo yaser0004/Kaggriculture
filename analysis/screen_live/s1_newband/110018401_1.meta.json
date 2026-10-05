@@ -1,0 +1,22 @@
+{
+  "cmd": [
+    "tools/run_league.py",
+    "--a",
+    "kaggriculture_agent/route_variant.py",
+    "--pool",
+    "main.py",
+    "--games",
+    "12",
+    "--seeds",
+    "9000",
+    "--workers",
+    "4",
+    "--json-out",
+    "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/ai/analysis/screen_live/s1_newband/110018401_1.json"
+  ],
+  "env": {
+    "RV_RECORD": "data/episodes/110018401.json",
+    "RV_SEAT": "1",
+    "RV_SET": "_RACE_WEIGHT=0.0"
+  }
+}

@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/kaggriculture-market-rhythm-sale-policy/main.py  |  120 panel games in 265s (3 workers)
+
+  candidate   20W 0T 100L   winrate  16.7% [11.1, 24.3]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean -2797 [-3695, -1898]
+  delta       mean -2340 [-3371, -1310]   sign p=0.000
+    seat 0: 8/51 wins
+    seat 1: 12/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   16.7%  margin    -2726  delta -2362
+    56503654  n=  60   16.7%  margin    -2867  delta -2319
+
+  worst 5 matchups:
+    112746682  vs yjshyfy                      seat 0     84576 vs   101567  (-16991)
+    112667034  vs pig7selene                   seat 1     92882 vs   106989  (-14107)
+    112670965  vs t07_noma                     seat 0     77493 vs    90736  (-13243)
+    112663546  vs Quantum Farm                 seat 1     88372 vs   101125  (-12753)
+    112666041  vs Carson Zhang                 seat 1    149632 vs   160844  (-11212)
+
+wrote ../ai/analysis/livepanel/rhythm.json

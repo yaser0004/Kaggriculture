@@ -1,0 +1,29 @@
+
+../ai/generated/variants/y_nosheep_only.py  |  120 episodes in 294s (4 workers)
+
+vs ../ai/generated/public_agents/kaggriculture-more-wheat-smarter-sales/main.py
+    winrate   33.3% [ 18.0,  53.3]   W 8 T 4 L 12   bank 86763 vs 87647
+    paired   fired 10/12 seeds (83%)   mean -2121 [-6860, +2619]   sign p=0.754
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-master-engine-v3/main.py
+    winrate   50.0% [ 31.4,  68.6]   W 12 T 0 L 12   bank 86755 vs 87815
+    paired   fired 12/12 seeds (100%)   mean -2120 [-6524, +2283]   sign p=1.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-7-turn-rescue-historical-lb-2800/main.py
+    winrate   50.0% [ 31.4,  68.6]   W 12 T 0 L 12   bank 86942 vs 87649
+    paired   fired 12/12 seeds (100%)   mean -1414 [-5576, +2748]   sign p=1.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-herd-safe-sale-window-race-ca25/main.py
+    winrate   50.0% [ 31.4,  68.6]   W 12 T 0 L 12   bank 86879 vs 87613
+    paired   fired 12/12 seeds (100%)   mean -1469 [-5665, +2727]   sign p=1.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py
+    winrate   50.0% [ 31.4,  68.6]   W 12 T 0 L 12   bank 86939 vs 87651
+    paired   fired 12/12 seeds (100%)   mean -1424 [-5585, +2738]   sign p=1.000
+    verdict  not separated from zero
+
+wrote ../ai/analysis/sweep_0923/y_nosheep_only_s70000.json

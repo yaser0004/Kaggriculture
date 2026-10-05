@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/kaggriculture-7-turn-rescue-historical-lb-2800/main.py  |  120 panel games in 301s (3 workers)
+
+  candidate   63W 1T 56L   winrate  52.5% [43.6, 61.2]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean +190 [-563, +943]
+  delta       mean +646 [-224, +1516]   sign p=0.171
+    seat 0: 26/51 wins
+    seat 1: 37/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   41.7%  margin      +84  delta +449
+    56503654  n=  60   63.3%  margin     +295  delta +843
+
+  worst 5 matchups:
+    112663546  vs Quantum Farm                 seat 1     89743 vs   100891  (-11148)
+    112744290  vs kaggricodex                  seat 1     85586 vs    95018  (-9432)
+    112697272  vs akmr                         seat 1    135053 vs   143031  (-7978)
+    112746682  vs yjshyfy                      seat 0     87457 vs    93595  (-6138)
+    112649482  vs mandgeee                     seat 0    118667 vs   123014  (-4347)
+
+wrote ../ai/analysis/livepanel/kaggriculture-7-turn-rescue-historical-lb-2800.json

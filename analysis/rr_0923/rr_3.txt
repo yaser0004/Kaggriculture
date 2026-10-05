@@ -1,0 +1,44 @@
+
+../ai/generated/public_agents/kaggriculture-master-engine-v3/main.py  |  192 episodes in 564s (4 workers)
+
+vs ../ai/generated/public_agents/kaggriculture-more-wheat-smarter-sales/main.py
+    winrate   58.3% [ 38.8,  75.5]   W 14 T 0 L 10   bank 95535 vs 95570
+    paired   fired 12/12 seeds (100%)   mean -70 [-856, +715]   sign p=0.774
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-multi-route-farming-agent/main.py
+    winrate   91.7% [ 74.2,  97.7]   W 22 T 0 L 2   bank 103960 vs 88609
+    paired   fired 12/12 seeds (100%)   mean +30702 [+11680, +49723]   sign p=0.006
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-thomas-2944-candidate/main.py
+    winrate   66.7% [ 46.7,  82.0]   W 16 T 0 L 8   bank 96677 vs 96417
+    paired   fired 12/12 seeds (100%)   mean +519 [-1078, +2116]   sign p=0.388
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-v15stack-submit/main.py
+    winrate    0.0% [  0.0,  13.8]   W 0 T 24 L 0   bank 95301 vs 95301
+    paired   fired 0/12 seeds (0%)   mean +0 [+0, +0]   sign p=1.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-v40-challenger/main.py
+    winrate   58.3% [ 38.8,  75.5]   W 14 T 0 L 10   bank 95535 vs 95570
+    paired   fired 12/12 seeds (100%)   mean -70 [-856, +715]   sign p=0.774
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py
+    winrate   58.3% [ 38.8,  75.5]   W 14 T 0 L 10   bank 95637 vs 95516
+    paired   fired 12/12 seeds (100%)   mean +242 [-495, +980]   sign p=0.774
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/the-shepherds-ledger-herd-safe-sovereign/main.py
+    winrate   58.3% [ 38.8,  75.5]   W 14 T 0 L 10   bank 95641 vs 95514
+    paired   fired 12/12 seeds (100%)   mean +254 [-483, +992]   sign p=0.774
+    verdict  not separated from zero
+
+vs main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 122491 vs 91427
+    paired   fired 12/12 seeds (100%)   mean +62127 [+43958, +80297]   sign p=0.000
+    verdict  ACCEPT
+
+wrote ../ai/analysis/rr_0923/rr_3.json

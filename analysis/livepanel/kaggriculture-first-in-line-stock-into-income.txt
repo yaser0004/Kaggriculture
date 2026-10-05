@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/kaggriculture-first-in-line-stock-into-income/main.py  |  120 panel games in 263s (3 workers)
+
+  candidate   19W 0T 101L   winrate  15.8% [10.4, 23.4]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean -2086 [-3138, -1035]
+  delta       mean -1630 [-2830, -430]   sign p=0.000
+    seat 0: 9/51 wins
+    seat 1: 10/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   15.0%  margin    -2227  delta -1862
+    56503654  n=  60   16.7%  margin    -1945  delta -1398
+
+  worst 5 matchups:
+    112746682  vs yjshyfy                      seat 0     85411 vs   101682  (-16271)
+    112663546  vs Quantum Farm                 seat 1     88501 vs   101426  (-12925)
+    112670965  vs t07_noma                     seat 0     77970 vs    90376  (-12406)
+    112666041  vs Carson Zhang                 seat 1    149645 vs   161136  (-11491)
+    112772436  vs taiseiu                      seat 0    105190 vs   115629  (-10439)
+
+wrote ../ai/analysis/livepanel/kaggriculture-first-in-line-stock-into-income.json

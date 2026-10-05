@@ -1,0 +1,70 @@
+
+########## BASELINE main.py  split a  seat 0
+band 56063196 split a: submissions 56063196  (24 records)
+  candidate   13W 0T 11L   winrate  54.2% [35.1, 72.1]
+  margin      mean +5438 [-1087, +11964]
+
+########## BASELINE main.py  split a  seat 1
+band 56063196 split a: submissions 56063196  (20 records)
+  candidate   11W 0T 9L   winrate  55.0% [34.2, 74.2]
+  margin      mean +3508 [-2637, +9654]
+
+########## candidate 105183038 seat 1  (family meanRating 2438, Ryoya Tsuruoka)
+band 56063196 split a: submissions 56063196  (20 records)
+  candidate   13W 0T 7L   winrate  65.0% [43.3, 81.9]
+  margin      mean +7202 [+429, +13975]
+
+########## candidate 105162285 seat 0  (family meanRating 2416, Ryoya Tsuruoka)
+band 56063196 split a: submissions 56063196  (24 records)
+  candidate   10W 0T 14L   winrate  41.7% [24.5, 61.2]
+  margin      mean +3843 [-4008, +11695]
+
+########## candidate 105701937 seat 1  (family meanRating 2394, hiros)
+band 56063196 split a: submissions 56063196  (20 records)
+  candidate   10W 0T 10L   winrate  50.0% [29.9, 70.1]
+  margin      mean +4442 [-4204, +13089]
+
+########## candidate 105586881 seat 0  (family meanRating 2390, BorisV)
+band 56063196 split a: submissions 56063196  (24 records)
+  candidate   7W 0T 17L   winrate  29.2% [14.9, 49.2]
+  margin      mean -1185 [-8036, +5666]
+
+########## candidate 105609862 seat 1  (family meanRating 2388, BorisV)
+band 56063196 split a: submissions 56063196  (20 records)
+  candidate   10W 0T 10L   winrate  50.0% [29.9, 70.1]
+  margin      mean +4106 [-4922, +13134]
+
+########## candidate 105637434 seat 0  (family meanRating 2385, BorisV)
+band 56063196 split a: submissions 56063196  (24 records)
+  candidate   8W 0T 16L   winrate  33.3% [18.0, 53.3]
+  margin      mean -972 [-7769, +5824]
+
+########## candidate 105134324 seat 0  (family meanRating 2385, Ryoya Tsuruoka)
+band 56063196 split a: submissions 56063196  (24 records)
+  candidate   15W 0T 9L   winrate  62.5% [42.7, 78.8]
+  margin      mean +6089 [-1935, +14113]
+
+########## candidate 105695059 seat 1  (family meanRating 2368, BorisV)
+band 56063196 split a: submissions 56063196  (20 records)
+  candidate   9W 0T 11L   winrate  45.0% [25.8, 65.8]
+  margin      mean +2607 [-6454, +11669]
+
+########## candidate 105711393 seat 0  (family meanRating 2367, BorisV)
+band 56063196 split a: submissions 56063196  (24 records)
+  candidate   8W 0T 16L   winrate  33.3% [18.0, 53.3]
+  margin      mean -982 [-7792, +5829]
+
+########## candidate 105712481 seat 0  (family meanRating 2365, BorisV)
+band 56063196 split a: submissions 56063196  (24 records)
+  candidate   8W 0T 16L   winrate  33.3% [18.0, 53.3]
+  margin      mean -1443 [-8375, +5489]
+
+########## candidate 105671120 seat 0  (family meanRating 2362, BorisV)
+band 56063196 split a: submissions 56063196  (24 records)
+  candidate   9W 0T 15L   winrate  37.5% [21.2, 57.3]
+  margin      mean -1034 [-7682, +5613]
+
+########## candidate 105508986 seat 1  (family meanRating 2341, yjshyfy)
+band 56063196 split a: submissions 56063196  (20 records)
+  candidate   4W 0T 16L   winrate  20.0% [8.1, 41.6]
+  margin      mean -876 [-7964, +6211]

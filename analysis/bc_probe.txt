@@ -1,0 +1,10 @@
+=== BC agent, our seat 0 ===
+  candidate   0W 0T 35L   winrate   0.0% [0.0, 9.9]
+  as shipped  19W 16L   winrate  54.3%   (recorded on the ladder)
+  margin      mean -126367 [-137392, -115343]
+  delta       mean -134590 [-142627, -126554]   sign p=0.000
+=== BC agent, our seat 1 ===
+  candidate   1W 0T 28L   winrate   3.4% [0.6, 17.2]
+  as shipped  15W 14L   winrate  51.7%   (recorded on the ladder)
+  margin      mean -127188 [-141858, -112519]
+  delta       mean -135650 [-147206, -124094]   sign p=0.000

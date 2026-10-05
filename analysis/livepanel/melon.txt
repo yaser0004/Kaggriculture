@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/kaggriculture-melon-threshold-squeeze-2749/main.py  |  120 panel games in 256s (3 workers)
+
+  candidate   88W 0T 32L   winrate  73.3% [64.8, 80.4]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean +21426 [+17711, +25140]
+  delta       mean +21882 [+18187, +25577]   sign p=0.000
+    seat 0: 33/51 wins
+    seat 1: 55/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   81.7%  margin   +23251  delta +23615
+    56503654  n=  60   65.0%  margin   +19600  delta +20148
+
+  worst 5 matchups:
+    112746682  vs yjshyfy                      seat 0     85296 vs   101612  (-16316)
+    112772436  vs taiseiu                      seat 0    104459 vs   115730  (-11271)
+    112620023  vs NineThree                    seat 0     60983 vs    70689  (-9706)
+    112619413  vs Surya Bhattiprol             seat 1     59388 vs    65941  (-6553)
+    112753373  vs ss                           seat 0    109976 vs   116204  (-6228)
+
+wrote ../ai/analysis/livepanel/melon.json

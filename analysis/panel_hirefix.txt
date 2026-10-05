@@ -1,0 +1,19 @@
+band 56063196: submissions 56063196  (87 records)
+
+main.py  |  87 panel games in 230s (2 workers)
+
+  candidate   40W 0T 47L   winrate  46.0% [35.9, 56.4]
+  as shipped  42W 45L   winrate  48.3%   (recorded on the ladder)
+  margin      mean +8409 [+2210, +14609]
+  delta       mean +2659 [-1110, +6429]   sign p=0.727
+    seat 0: 23/48 wins
+    seat 1: 17/39 wins
+
+  worst 5 matchups:
+    106262732  vs RyutoKeshi                   seat 0    101780 vs   120555  (-18775)
+    106299373  vs icelemon2004                 seat 0     72128 vs    83608  (-11480)
+    106301009  vs kwa                          seat 0     79043 vs    89107  (-10064)
+    106290205  vs LuanHengYu                   seat 0     66903 vs    74709  (-7806)
+    106259741  vs Gekkotron                    seat 1    108607 vs   116243  (-7636)
+
+wrote ../ai/analysis/panel_56063196_hirefix.json

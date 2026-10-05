@@ -1,0 +1,57 @@
+[
+  {
+    "episode_id": 104521648,
+    "submission": "55935528",
+    "opponent": "Javier P\u00e9rez Robles",
+    "our_seat": 1,
+    "me": 153023.0,
+    "opp": 53147.0,
+    "recorded_me": 135828.0,
+    "recorded_opp": 64166.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 104526010,
+    "submission": "55935528",
+    "opponent": "Raj Aryan",
+    "our_seat": 1,
+    "me": 75792.0,
+    "opp": 42311.0,
+    "recorded_me": 58458.0,
+    "recorded_opp": 71199.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 104531291,
+    "submission": "55935528",
+    "opponent": "Agola_dasacic",
+    "our_seat": 1,
+    "me": 70217.0,
+    "opp": 29780.0,
+    "recorded_me": 64991.0,
+    "recorded_opp": 62277.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 104584774,
+    "submission": "55935528",
+    "opponent": "\u6728\u4e0b\u967d\u5e73",
+    "our_seat": 1,
+    "me": 86989.0,
+    "opp": 61773.0,
+    "recorded_me": 85875.0,
+    "recorded_opp": 92301.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 104772650,
+    "submission": "55935528",
+    "opponent": "Nerijus Areska",
+    "our_seat": 1,
+    "me": 101854.0,
+    "opp": 72475.0,
+    "recorded_me": 79494.0,
+    "recorded_opp": 76943.0,
+    "status": "DONE"
+  }
+]

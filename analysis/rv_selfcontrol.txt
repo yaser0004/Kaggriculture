@@ -1,0 +1,16 @@
+band all: submissions corpus  (70 records)
+
+kaggriculture_agent/route_variant.py  |  70 panel games in 433s (1 workers)
+
+  candidate   65W 0T 5L   winrate  92.9% [84.3, 96.9]
+  as shipped  25W 45L   winrate  35.7%   (recorded on the ladder)
+  margin      mean +22586 [+19039, +26133]
+  delta       mean +25612 [+20050, +31175]   sign p=0.000
+    seat 1: 65/70 wins
+
+  worst 5 matchups:
+    105671120  vs BorisV                       seat 1     52706 vs    69642  (-16936)
+    105712481  vs BorisV                       seat 1    109608 vs   115725  (-6117)
+    105711393  vs BorisV                       seat 1     64542 vs    67323  (-2781)
+    105695059  vs KouFu                        seat 1     76670 vs    78405  (-1735)
+    105701937  vs 老乡                           seat 1     52795 vs    52851  (-56)

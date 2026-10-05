@@ -1,0 +1,19 @@
+band latest sample 200: submissions top10  (200 records)
+
+../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py  |  200 panel games in 871s (2 workers)
+
+  candidate   169W 0T 31L   winrate  84.5% [78.8, 88.9]
+  as shipped  86W 114L   winrate  43.0%   (recorded on the ladder)
+  margin      mean +46427 [+40046, +52808]
+  delta       mean +47483 [+40893, +54073]   sign p=0.000
+    seat 0: 22/29 wins
+    seat 1: 147/171 wins
+
+  worst 5 matchups:
+    111658626  vs SpaTaro                      seat 0     66689 vs    78645  (-11956)
+    111858394  vs DSM                          seat 1     84638 vs    96331  (-11693)
+    111558991  vs ymg_aq                       seat 1     67599 vs    76585  (-8986)
+    111557262  vs THIRD FARM CLUB              seat 1     65905 vs    74762  (-8857)
+    111482556  vs Majkel1337                   seat 1     99969 vs   108019  (-8050)
+
+wrote ../ai/analysis/rr_0923/top10_panel_2965.json

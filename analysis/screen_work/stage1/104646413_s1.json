@@ -1,0 +1,68 @@
+[
+  {
+    "episode_id": 106244606,
+    "submission": "56063196",
+    "opponent": "Kai-Shih Chiu",
+    "our_seat": 1,
+    "me": 80506.0,
+    "opp": 50496.0,
+    "recorded_me": 106256.0,
+    "recorded_opp": 48093.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106696384,
+    "submission": "56063196",
+    "opponent": "mohui666",
+    "our_seat": 1,
+    "me": 125170.0,
+    "opp": 140577.0,
+    "recorded_me": 101001.0,
+    "recorded_opp": 98553.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106569363,
+    "submission": "56063196",
+    "opponent": "syouya tobita",
+    "our_seat": 1,
+    "me": 103502.0,
+    "opp": 117591.0,
+    "recorded_me": 81798.0,
+    "recorded_opp": 101323.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106285615,
+    "submission": "56063196",
+    "opponent": "Harvest Sun",
+    "our_seat": 1,
+    "me": 66797.0,
+    "opp": 82216.0,
+    "recorded_me": 70526.0,
+    "recorded_opp": 70628.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106856465,
+    "submission": "56063196",
+    "opponent": "Jordi Corbilla",
+    "our_seat": 1,
+    "me": 95402.0,
+    "opp": 97911.0,
+    "recorded_me": 88925.0,
+    "recorded_opp": 95069.0,
+    "status": "DONE"
+  },
+  {
+    "episode_id": 106400889,
+    "submission": "56063196",
+    "opponent": "NineThree",
+    "our_seat": 1,
+    "me": 48407.0,
+    "opp": 46891.0,
+    "recorded_me": 92574.0,
+    "recorded_opp": 91855.0,
+    "status": "DONE"
+  }
+]

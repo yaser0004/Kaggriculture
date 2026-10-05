@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/kaggriculture-shop-router-reactive-v5/main.py  |  120 panel games in 261s (3 workers)
+
+  candidate   6W 0T 114L   winrate   5.0% [2.3, 10.5]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean -4294 [-5295, -3294]
+  delta       mean -3838 [-4923, -2753]   sign p=0.000
+    seat 0: 2/51 wins
+    seat 1: 4/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60    1.7%  margin    -5365  delta -5000
+    56503654  n=  60    8.3%  margin    -3224  delta -2676
+
+  worst 5 matchups:
+    112596091  vs yok                          seat 0     82274 vs   106579  (-24305)
+    112746682  vs yjshyfy                      seat 0     77659 vs    93840  (-16181)
+    112620023  vs NineThree                    seat 0     57086 vs    72312  (-15226)
+    112663546  vs Quantum Farm                 seat 1     88064 vs   101967  (-13903)
+    112670965  vs t07_noma                     seat 0     79741 vs    92560  (-12819)
+
+wrote ../ai/analysis/livepanel/reactive5.json

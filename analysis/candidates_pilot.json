@@ -1,0 +1,202 @@
+[
+  {
+    "episode_id": "104466518",
+    "seat": 0,
+    "day": "2026-09-01",
+    "record": "data/corpus_sept/104466518.json",
+    "team": "16729192",
+    "bank": 80915.0,
+    "opp_bank": 84735.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "104524548",
+    "seat": 1,
+    "day": "2026-09-01",
+    "record": "data/corpus_sept/104524548.json",
+    "team": "16662949",
+    "bank": 96665.0,
+    "opp_bank": 97505.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "104599910",
+    "seat": 0,
+    "day": "2026-09-01",
+    "record": "data/corpus_sept/104599910.json",
+    "team": "16723379",
+    "bank": 107126.0,
+    "opp_bank": 101220.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "104634111",
+    "seat": 1,
+    "day": "2026-09-01",
+    "record": "data/corpus_sept/104634111.json",
+    "team": "16779321",
+    "bank": 75314.0,
+    "opp_bank": 64327.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "104665767",
+    "seat": 0,
+    "day": "2026-09-02",
+    "record": "data/corpus_sept/104665767.json",
+    "team": "16668756",
+    "bank": 33973.0,
+    "opp_bank": 47935.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "104736655",
+    "seat": 1,
+    "day": "2026-09-02",
+    "record": "data/corpus_sept/104736655.json",
+    "team": "16695695",
+    "bank": 92969.0,
+    "opp_bank": 75045.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "104818566",
+    "seat": 0,
+    "day": "2026-09-02",
+    "record": "data/corpus_sept/104818566.json",
+    "team": "16662949",
+    "bank": 92200.0,
+    "opp_bank": 95022.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "104909334",
+    "seat": 1,
+    "day": "2026-09-02",
+    "record": "data/corpus_sept/104909334.json",
+    "team": "16804863",
+    "bank": 89057.0,
+    "opp_bank": 49076.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "104965526",
+    "seat": 0,
+    "day": "2026-09-03",
+    "record": "data/corpus_sept/104965526.json",
+    "team": "16811247",
+    "bank": 85582.0,
+    "opp_bank": 60883.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "105017414",
+    "seat": 1,
+    "day": "2026-09-03",
+    "record": "data/corpus_sept/105017414.json",
+    "team": "16662914",
+    "bank": 57612.0,
+    "opp_bank": 60801.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "105115071",
+    "seat": 0,
+    "day": "2026-09-03",
+    "record": "data/corpus_sept/105115071.json",
+    "team": "16621315",
+    "bank": 74777.0,
+    "opp_bank": 64869.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "105327889",
+    "seat": 1,
+    "day": "2026-09-04",
+    "record": "data/corpus_sept/105327889.json",
+    "team": "16784561",
+    "bank": 80356.0,
+    "opp_bank": 82264.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "105425049",
+    "seat": 0,
+    "day": "2026-09-04",
+    "record": "data/corpus_sept/105425049.json",
+    "team": "16666805",
+    "bank": 94212.0,
+    "opp_bank": 93289.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "105529064",
+    "seat": 1,
+    "day": "2026-09-04",
+    "record": "data/corpus_sept/105529064.json",
+    "team": "16654403",
+    "bank": 82405.0,
+    "opp_bank": 69880.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "105621569",
+    "seat": 0,
+    "day": "2026-09-05",
+    "record": "data/corpus_sept/105621569.json",
+    "team": "16764431",
+    "bank": 44035.0,
+    "opp_bank": 50332.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "105729380",
+    "seat": 1,
+    "day": "2026-09-05",
+    "record": "data/corpus_sept/105729380.json",
+    "team": "16691867",
+    "bank": 93590.0,
+    "opp_bank": 90385.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "105831052",
+    "seat": 0,
+    "day": "2026-09-05",
+    "record": "data/corpus_sept/105831052.json",
+    "team": "16669911",
+    "bank": 102680.0,
+    "opp_bank": 107618.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "105950009",
+    "seat": 1,
+    "day": "2026-09-06",
+    "record": "data/corpus_sept/105950009.json",
+    "team": "16726889",
+    "bank": 110956.0,
+    "opp_bank": 110804.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "106010853",
+    "seat": 0,
+    "day": "2026-09-06",
+    "record": "data/corpus_sept/106010853.json",
+    "team": "16680172",
+    "bank": 81042.0,
+    "opp_bank": 80997.0,
+    "source": "september"
+  },
+  {
+    "episode_id": "106118037",
+    "seat": 1,
+    "day": "2026-09-06",
+    "record": "data/corpus_sept/106118037.json",
+    "team": "16677810",
+    "bank": 51366.0,
+    "opp_bank": 49853.0,
+    "source": "september"
+  }
+]

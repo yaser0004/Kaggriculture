@@ -1,0 +1,29 @@
+
+../ai/generated/variants/k_sr12.py  |  400 episodes in 1070s (4 workers)
+
+vs ../ai/generated/public_agents/kaggriculture-more-wheat-smarter-sales/main.py
+    winrate   62.5% [ 51.5,  72.3]   W 50 T 18 L 12   bank 98971 vs 98948
+    paired   fired 30/40 seeds (75%)   mean +63 [-71, +196]   sign p=0.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-master-engine-v3/main.py
+    winrate   46.2% [ 35.7,  57.1]   W 37 T 0 L 43   bank 98438 vs 98655
+    paired   fired 40/40 seeds (100%)   mean -433 [-1054, +189]   sign p=0.636
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-7-turn-rescue-historical-lb-2800/main.py
+    winrate   66.2% [ 55.4,  75.7]   W 53 T 0 L 27   bank 99002 vs 98825
+    paired   fired 40/40 seeds (100%)   mean +355 [+69, +642]   sign p=0.038
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-herd-safe-sale-window-race-ca25/main.py
+    winrate   56.2% [ 45.3,  66.6]   W 45 T 0 L 35   bank 98850 vs 98762
+    paired   fired 40/40 seeds (100%)   mean +175 [-150, +500]   sign p=0.636
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py
+    winrate   72.5% [ 61.9,  81.1]   W 58 T 2 L 20   bank 99010 vs 98815
+    paired   fired 39/40 seeds (98%)   mean +400 [+83, +717]   sign p=0.000
+    verdict  ACCEPT
+
+wrote ../ai/analysis/sweep_0923/k_sr12_s80000.json

@@ -1,0 +1,19 @@
+band latest sample 200: submissions top10  (200 records)
+
+../ai/generated/public_agents/kaggriculture-more-wheat-smarter-sales/main.py  |  200 panel games in 919s (2 workers)
+
+  candidate   172W 0T 28L   winrate  86.0% [80.5, 90.1]
+  as shipped  86W 114L   winrate  43.0%   (recorded on the ladder)
+  margin      mean +47218 [+40772, +53664]
+  delta       mean +48275 [+41648, +54902]   sign p=0.000
+    seat 0: 23/29 wins
+    seat 1: 149/171 wins
+
+  worst 5 matchups:
+    111658626  vs SpaTaro                      seat 0     66651 vs    78443  (-11792)
+    111858394  vs DSM                          seat 1     84597 vs    96299  (-11702)
+    111558991  vs ymg_aq                       seat 1     67611 vs    76581  (-8970)
+    111557262  vs THIRD FARM CLUB              seat 1     65870 vs    74762  (-8892)
+    111566826  vs ymg_aq                       seat 0    109780 vs   117774  (-7994)
+
+wrote ../ai/analysis/rr_0923/top10_panel_morewheat.json

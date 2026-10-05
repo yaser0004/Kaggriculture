@@ -1,0 +1,29 @@
+
+../ai/generated/public_agents/kaggriculture-thomas-2944-candidate/main.py  |  120 episodes in 403s (4 workers)
+
+vs ../ai/generated/public_agents/kaggriculture-v15stack-submit/main.py
+    winrate   33.3% [ 18.0,  53.3]   W 8 T 0 L 16   bank 96417 vs 96677
+    paired   fired 12/12 seeds (100%)   mean -519 [-2116, +1078]   sign p=0.388
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-v40-challenger/main.py
+    winrate    0.0% [  0.0,  13.8]   W 0 T 0 L 24   bank 94885 vs 95874
+    paired   fired 12/12 seeds (100%)   mean -1979 [-2761, -1196]   sign p=0.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py
+    winrate    0.0% [  0.0,  13.8]   W 0 T 0 L 24   bank 95346 vs 95999
+    paired   fired 12/12 seeds (100%)   mean -1306 [-1925, -688]   sign p=0.000
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/the-shepherds-ledger-herd-safe-sovereign/main.py
+    winrate    0.0% [  0.0,  13.8]   W 0 T 0 L 24   bank 95312 vs 96028
+    paired   fired 12/12 seeds (100%)   mean -1431 [-2054, -808]   sign p=0.000
+    verdict  not separated from zero
+
+vs main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 122033 vs 91549
+    paired   fired 12/12 seeds (100%)   mean +60966 [+42749, +79184]   sign p=0.000
+    verdict  ACCEPT
+
+wrote ../ai/analysis/rr_0923/rr_6.json

@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/kaggriculture-thomas-2944-candidate/main.py  |  120 panel games in 381s (3 workers)
+
+  candidate   30W 0T 90L   winrate  25.0% [18.1, 33.4]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean -533 [-1326, +261]
+  delta       mean -76 [-975, +822]   sign p=0.000
+    seat 0: 13/51 wins
+    seat 1: 17/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   21.7%  margin     -496  delta -131
+    56503654  n=  60   28.3%  margin     -570  delta -22
+
+  worst 5 matchups:
+    112744290  vs kaggricodex                  seat 1     82407 vs    95380  (-12973)
+    112663546  vs Quantum Farm                 seat 1     89374 vs   101080  (-11706)
+    112675507  vs SN                           seat 1     84003 vs    93510  (-9507)
+    112697272  vs akmr                         seat 1    134711 vs   143237  (-8526)
+    112746682  vs yjshyfy                      seat 0     87519 vs    94692  (-7173)
+
+wrote ../ai/analysis/livepanel/kaggriculture-thomas-2944-candidate.json

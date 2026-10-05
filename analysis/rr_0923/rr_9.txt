@@ -1,0 +1,14 @@
+
+../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py  |  48 episodes in 123s (4 workers)
+
+vs ../ai/generated/public_agents/the-shepherds-ledger-herd-safe-sovereign/main.py
+    winrate   25.0% [ 12.0,  44.9]   W 6 T 0 L 18   bank 94874 vs 94951
+    paired   fired 12/12 seeds (100%)   mean -156 [-413, +101]   sign p=0.146
+    verdict  not separated from zero
+
+vs main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 122239 vs 91431
+    paired   fired 12/12 seeds (100%)   mean +61616 [+43644, +79588]   sign p=0.000
+    verdict  ACCEPT
+
+wrote ../ai/analysis/rr_0923/rr_9.json

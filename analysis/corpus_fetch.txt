@@ -1,0 +1,67 @@
+58 candidates, 2 shard(s)
+
+replays_2026-08b.parquet:
+
+replays_2026-09.parquet:
+
+fetching 58 episode(s) not held in any shard:
+  [1/58] 90577207: fetched
+  [2/58] 90599107: fetched
+  [3/58] 90614683: fetched
+  [4/58] 90640778: fetched
+  [5/58] 90722021: fetched
+  [6/58] 90779661: fetched
+  [7/58] 90827069: fetched
+  [8/58] 90837801: fetched
+  [9/58] 90895757: fetched
+  [10/58] 90919357: fetched
+  [11/58] 90956006: fetched
+  [12/58] 90960988: fetched
+  [13/58] 90961817: fetched
+  [14/58] 90961823: fetched
+  [15/58] 90962661: fetched
+  [16/58] 91002691: fetched
+  [17/58] 91005180: fetched
+  [18/58] 91019393: fetched
+  [19/58] 91028594: fetched
+  [20/58] 91033710: fetched
+  [21/58] 91062426: fetched
+  [22/58] 91065944: fetched
+  [23/58] 91071154: fetched
+  [24/58] 91105121: fetched
+  [25/58] 91112075: fetched
+  [26/58] 91112970: fetched
+  [27/58] 91125145: fetched
+  [28/58] 91127807: fetched
+  [29/58] 91129557: fetched
+  [30/58] 91133038: fetched
+  [31/58] 91135717: fetched
+  [32/58] 91138192: fetched
+  [33/58] 91139149: fetched
+  [34/58] 91141783: fetched
+  [35/58] 91145253: fetched
+  [36/58] 91157764: fetched
+  [37/58] 91164788: fetched
+  [38/58] 91169131: fetched
+  [39/58] 91402225: fetched
+  [40/58] 91488096: fetched
+  [41/58] 91499164: fetched
+  [42/58] 91764740: fetched
+  [43/58] 91806432: fetched
+  [44/58] 92061709: fetched
+  [45/58] 92078760: fetched
+  [46/58] 92266234: fetched
+  [47/58] 92478400: fetched
+  [48/58] 92484203: fetched
+  [49/58] 92494234: fetched
+  [50/58] 92502675: fetched
+  [51/58] 92571596: fetched
+  [52/58] 92775281: fetched
+  [53/58] 92865450: fetched
+  [54/58] 93060682: fetched
+  [55/58] 93063540: fetched
+  [56/58] 93167814: fetched
+  [57/58] 93243664: fetched
+  [58/58] 93511698: fetched
+
+wrote 58, already present 0, not found 0

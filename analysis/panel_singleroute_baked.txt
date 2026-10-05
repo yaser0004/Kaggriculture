@@ -1,0 +1,19 @@
+band 56063196: submissions 56063196  (87 records)
+
+main.py  |  87 panel games in 266s (2 workers)
+
+  candidate   59W 0T 28L   winrate  67.8% [57.4, 76.7]
+  as shipped  42W 45L   winrate  48.3%   (recorded on the ladder)
+  margin      mean +6513 [+3039, +9986]
+  delta       mean +763 [-6785, +8310]   sign p=0.018
+    seat 0: 34/48 wins
+    seat 1: 25/39 wins
+
+  worst 5 matchups:
+    106260877  vs esis_ai                      seat 1     88170 vs   104953  (-16783)
+    106290205  vs LuanHengYu                   seat 0     40003 vs    53731  (-13728)
+    106293870  vs Oleksandr Parfionov          seat 0     82984 vs    90132  (-7148)
+    106311474  vs FarmGoose                    seat 0     72416 vs    79051  (-6635)
+    106296611  vs Francesco Montone            seat 1     74671 vs    80193  (-5522)
+
+wrote ../ai/analysis/panel_singleroute_baked.json

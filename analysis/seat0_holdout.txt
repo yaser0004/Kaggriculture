@@ -1,0 +1,9 @@
+########## HOLDOUT split b, seat 0 -- BASELINE main.py
+band 56063196 split b: submissions 56063196  (24 records)
+  candidate   10W 0T 14L   winrate  41.7% [24.5, 61.2]
+  margin      mean +11143 [-2245, +24532]
+
+########## HOLDOUT split b, seat 0 -- CANDIDATE 105134324 (Ryoya Tsuruoka, family 2385)
+band 56063196 split b: submissions 56063196  (24 records)
+  candidate   15W 0T 9L   winrate  62.5% [42.7, 78.8]
+  margin      mean +6509 [-1613, +14632]

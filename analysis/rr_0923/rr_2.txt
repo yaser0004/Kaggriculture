@@ -1,0 +1,49 @@
+
+../ai/generated/public_agents/kaggriculture-herd-safe-sale-window-race-ca25/main.py  |  216 episodes in 623s (4 workers)
+
+vs ../ai/generated/public_agents/kaggriculture-master-engine-v3/main.py
+    winrate   33.3% [ 18.0,  53.3]   W 8 T 0 L 16   bank 95434 vs 95604
+    paired   fired 12/12 seeds (100%)   mean -340 [-1010, +330]   sign p=0.388
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-more-wheat-smarter-sales/main.py
+    winrate   33.3% [ 18.0,  53.3]   W 8 T 0 L 16   bank 94170 vs 94324
+    paired   fired 12/12 seeds (100%)   mean -309 [-904, +286]   sign p=0.388
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-multi-route-farming-agent/main.py
+    winrate   91.7% [ 74.2,  97.7]   W 22 T 0 L 2   bank 101859 vs 87832
+    paired   fired 12/12 seeds (100%)   mean +28055 [+14015, +42094]   sign p=0.006
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-thomas-2944-candidate/main.py
+    winrate   91.7% [ 74.2,  97.7]   W 22 T 0 L 2   bank 95855 vs 95248
+    paired   fired 12/12 seeds (100%)   mean +1214 [+559, +1870]   sign p=0.006
+    verdict  ACCEPT
+
+vs ../ai/generated/public_agents/kaggriculture-v15stack-submit/main.py
+    winrate   33.3% [ 18.0,  53.3]   W 8 T 0 L 16   bank 95434 vs 95604
+    paired   fired 12/12 seeds (100%)   mean -340 [-1010, +330]   sign p=0.388
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/kaggriculture-v40-challenger/main.py
+    winrate   33.3% [ 18.0,  53.3]   W 8 T 0 L 16   bank 94170 vs 94324
+    paired   fired 12/12 seeds (100%)   mean -309 [-904, +286]   sign p=0.388
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/the-2965-master-hybrid-engine/main.py
+    winrate   75.0% [ 55.1,  88.0]   W 18 T 0 L 6   bank 94571 vs 94410
+    paired   fired 12/12 seeds (100%)   mean +323 [-47, +692]   sign p=0.146
+    verdict  not separated from zero
+
+vs ../ai/generated/public_agents/the-shepherds-ledger-herd-safe-sovereign/main.py
+    winrate   25.0% [ 12.0,  44.9]   W 6 T 10 L 8   bank 94540 vs 94448
+    paired   fired 7/12 seeds (58%)   mean +313 [-246, +873]   sign p=1.000
+    verdict  not separated from zero
+
+vs main.py
+    winrate  100.0% [ 86.2, 100.0]   W 24 T 0 L 0   bank 107689 vs 91202
+    paired   fired 12/12 seeds (100%)   mean +32973 [+19103, +46844]   sign p=0.000
+    verdict  ACCEPT
+
+wrote ../ai/analysis/rr_0923/rr_2.json

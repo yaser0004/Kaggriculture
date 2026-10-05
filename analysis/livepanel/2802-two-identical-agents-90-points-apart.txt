@@ -1,0 +1,23 @@
+band all: submissions 56498876, 56503654  (120 records)
+
+../ai/generated/public_agents/2802-two-identical-agents-90-points-apart/main.py  |  120 panel games in 249s (3 workers)
+
+  candidate   86W 0T 34L   winrate  71.7% [63.0, 79.0]
+  as shipped  65W 55L   winrate  54.2%   (recorded on the ladder)
+  margin      mean +20473 [+16797, +24148]
+  delta       mean +20929 [+17268, +24589]   sign p=0.000
+    seat 0: 33/51 wins
+    seat 1: 53/69 wins
+
+  by source submission (rating bands differ -- do not pool blindly):
+    56498876  n=  60   81.7%  margin   +22898  delta +23263
+    56503654  n=  60   61.7%  margin   +18047  delta +18595
+
+  worst 5 matchups:
+    112746682  vs yjshyfy                      seat 0     85445 vs   101621  (-16176)
+    112772436  vs taiseiu                      seat 0    104468 vs   115724  (-11256)
+    112620023  vs NineThree                    seat 0     61084 vs    70648  (-9564)
+    112649482  vs mandgeee                     seat 0    119049 vs   126619  (-7570)
+    112652386  vs Dhayaney Vijayan             seat 1    137170 vs   144080  (-6910)
+
+wrote ../ai/analysis/livepanel/2802-two-identical-agents-90-points-apart.json

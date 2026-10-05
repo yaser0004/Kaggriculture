@@ -1,0 +1,1 @@
+{"cmd": ["tools/run_panel.py", "--a", "main.py", "--workers", "3", "--json-out", "/media/yaser/Drive300GB/PC_Projects/Kaggriculture/ai/analysis/screen_work/stage0/baseline_seat1.json", "--band", "56063196", "--seat", "1"], "record": null}

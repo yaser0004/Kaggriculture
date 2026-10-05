@@ -1,0 +1,33 @@
+shipped route 105940728 seat 1
+  stream_h24   32a336d25af3ffb5   corpus rows sharing it: 2
+  stream_h100  2047806e0adf1ceb   corpus rows sharing it: 2
+  stream_h200  31b6b661b25f6151   corpus rows sharing it: 1
+  stream_h400  6d29d06d20d6c9e1   corpus rows sharing it: 1
+  stream_h719  299e90bd3c44e9e2   corpus rows sharing it: 0
+
+pool: 92342 seat-games (post-cutover, full 719)
+
+=== how rare is our line? ===
+  stream_h24   ours n=2      | largest family n=30255  (2108 distinct families)
+  stream_h100  ours n=2      | largest family n=14032  (4474 distinct families)
+  stream_h200  ours n=1      | largest family n=5639   (13446 distinct families)
+  stream_h400  ours n=1      | largest family n=1652   (46993 distinct families)
+
+=== best-rated families (n>=40) -- the pool a future route sweep draws from ===
+  stream_h100:
+    a65b8f51235313b8 n=90    subs=2    meanRating=  2383 meanBank= 120627
+    524de9879761e7de n=243   subs=12   meanRating=  2368 meanBank=  79729
+    487af087b4f358ec n=52    subs=5    meanRating=  2324 meanBank=  80415
+    326664bc212d1169 n=338   subs=30   meanRating=  2232 meanBank=  81594
+    f3241d210817cf18 n=442   subs=2    meanRating=  2184 meanBank=  85104
+  stream_h400:
+    1aceaa41b09a1ab7 n=209   subs=1    meanRating=  2394 meanBank=  79630
+    a9064f50224cb207 n=68    subs=1    meanRating=  2385 meanBank= 127736
+    1d08b262c8e5223a n=78    subs=4    meanRating=  2318 meanBank=  85993
+    06a13ca4649147d0 n=61    subs=3    meanRating=  2213 meanBank=  69158
+    a0cc061c7b4c3912 n=78    subs=2    meanRating=  2195 meanBank=  86954
+
+=== is the team we copied frozen or reactive? ===
+  team Kaggriculture Agent (16644724): 25 seat-games in corpus, 10 with hashes
+    sub 56015190: distinct streams per cut -- 24 1/4 100 1/4 200 1/4 400 2/4 719 4/4
+  (a cut reading 1/N is frozen through that turn; N/N is a distinct stream every game)
